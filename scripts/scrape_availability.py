@@ -390,12 +390,14 @@ def _emit_provisional_capture(html, page_date, today, poll_count, stale_reason):
     advanced to today. The pipeline records the day so we never miss one, but
     the result is flagged stale_stamp=True so run_daily can alert for review.
     """
-    site_time = parse_time_from_page(html)
+    # The stamp is stale by definition here, so its time belongs to a prior day.
+    # Never carry it into today's row: the header/FAQ would show yesterday's time
+    # as if it were today's. None -> header falls back to the date, FAQ omits it.
     availability = parse_availability(html)
     output = {
         "success": True,
         "date": today.isoformat(),
-        "last_site_update": site_time,
+        "last_site_update": None,
         "stale_stamp": True,
         "page_date": str(page_date) if page_date else "unknown",
         "note": (f"Provisional capture — BT freshness stamp did not advance to "
