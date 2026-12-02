@@ -6,17 +6,17 @@
     "data_source": "https://www.buffalotracebottledrops.com",
     "prediction_accuracy": {
       "total_days": 263,
-      "correct": 124,
-      "partial": 134,
+      "correct": 123,
+      "partial": 135,
       "incorrect": 2,
       "binary_total": 1040,
-      "binary_correct": 849,
-      "binary_accuracy_pct": 81.6,
+      "binary_correct": 848,
+      "binary_accuracy_pct": 81.5,
       "per_bottle": {
         "blantons": 83.1,
         "weller107": 73.5,
         "ehtaylor_sb": 96.5,
-        "eagle_rare": 73.5
+        "eagle_rare": 73.1
       }
     },
     "prices_as_of": "2026-03-18"
@@ -24,9 +24,9 @@
   "today": {
     "date": "2026-12-02",
     "day_of_week": "Wednesday",
-    "last_site_update": "",
+    "last_site_update": "7:35am EST",
     "special_release": "Single Oak Rye Bourbon",
-    "notes": "PROVISIONAL \u2014 BT freshness stamp stale (page showed 2026-12-01); inventory captured live.",
+    "notes": "",
     "is_closure": false
   },
   "bottles": [
@@ -81,16 +81,16 @@
     {
       "name": "Eagle Rare 10-Year",
       "key": "eagle_rare",
-      "available_today": 0,
-      "streak": 2,
-      "streak_direction": "unavailable",
+      "available_today": 1,
+      "streak": 1,
+      "streak_direction": "available",
       "overall_pct": 27.0,
-      "rolling_10d_pct": 40.0,
-      "rolling_30d_pct": 27.0,
-      "avg_days_between_releases": 3.8,
-      "prediction_tomorrow_pct": 28.4,
+      "rolling_10d_pct": 50.0,
+      "rolling_30d_pct": 30.0,
+      "avg_days_between_releases": 3.77,
+      "prediction_tomorrow_pct": 19.4,
       "confidence": "High",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "prior_frequency": 0.17,
       "gift_shop_price": 43
     }
@@ -2741,7 +2741,7 @@
       "blantons": 1,
       "weller107": 1,
       "ehtaylor_sb": 1,
-      "eagle_rare": 0,
+      "eagle_rare": 1,
       "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
