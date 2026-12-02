@@ -770,10 +770,26 @@ def git_commit_and_push(commit_message: str, dry_run: bool = False) -> None:
             ["git", "commit", "-m", commit_message],
             check=True, cwd=REPO_ROOT
         )
-        subprocess.run(
-            ["git", "push"],
-            check=True, cwd=REPO_ROOT
-        )
+        # main can move while the scraper polls (up to hours). If the push is
+        # rejected, rebase our commit onto the new tip and retry, so a
+        # concurrent commit never leaves the site stale. Conflicts abort loudly.
+        pushed = False
+        for attempt in range(1, 4):
+            push = subprocess.run(["git", "push"], cwd=REPO_ROOT,
+                                  capture_output=True, text=True)
+            if push.returncode == 0:
+                pushed = True
+                break
+            log(f"[GIT] Push attempt {attempt} rejected: {push.stderr.strip()[-300:]}")
+            rebase = subprocess.run(
+                ["git", "pull", "--rebase", "--autostash", "origin", "main"],
+                cwd=REPO_ROOT, capture_output=True, text=True)
+            if rebase.returncode != 0:
+                subprocess.run(["git", "rebase", "--abort"], cwd=REPO_ROOT)
+                raise subprocess.CalledProcessError(
+                    rebase.returncode, "git pull --rebase", rebase.stdout, rebase.stderr)
+        if not pushed:
+            raise subprocess.CalledProcessError(1, "git push")
         log(f"[GIT] Pushed: {commit_message}")
     except subprocess.CalledProcessError as exc:
         raise RuntimeError(f"Git operation failed: {exc}") from exc
