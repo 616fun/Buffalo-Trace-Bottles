@@ -1,30 +1,30 @@
 {
   "meta": {
-    "last_updated": "2026-12-04",
-    "days_tracked": 267,
+    "last_updated": "2026-12-05",
+    "days_tracked": 268,
     "site_version": "1.0",
     "data_source": "https://www.buffalotracebottledrops.com",
     "prediction_accuracy": {
-      "total_days": 265,
-      "correct": 125,
+      "total_days": 266,
+      "correct": 126,
       "partial": 135,
       "incorrect": 2,
-      "binary_total": 1048,
-      "binary_correct": 856,
+      "binary_total": 1052,
+      "binary_correct": 860,
       "binary_accuracy_pct": 81.7,
       "per_bottle": {
-        "blantons": 83.2,
-        "weller107": 73.7,
+        "blantons": 83.3,
+        "weller107": 73.8,
         "ehtaylor_sb": 96.6,
-        "eagle_rare": 73.3
+        "eagle_rare": 73.4
       }
     },
     "prices_as_of": "2026-03-18"
   },
   "today": {
-    "date": "2026-12-04",
-    "day_of_week": "Friday",
-    "last_site_update": "6:56am EST",
+    "date": "2026-12-05",
+    "day_of_week": "Saturday",
+    "last_site_update": "7:46am EST",
     "special_release": "Single Oak Rye Bourbon",
     "notes": "",
     "is_closure": false
@@ -34,7 +34,7 @@
       "name": "Blanton's Single Barrel",
       "key": "blantons",
       "available_today": 1,
-      "streak": 23,
+      "streak": 24,
       "streak_direction": "available",
       "overall_pct": 83.0,
       "rolling_10d_pct": 100.0,
@@ -42,7 +42,7 @@
       "avg_days_between_releases": 1.21,
       "prediction_tomorrow_pct": 85.7,
       "confidence": "High",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "prior_frequency": 0.63,
       "gift_shop_price": 74.99
     },
@@ -50,15 +50,15 @@
       "name": "Weller Antique 107",
       "key": "weller107",
       "available_today": 1,
-      "streak": 9,
+      "streak": 10,
       "streak_direction": "available",
       "overall_pct": 76.0,
-      "rolling_10d_pct": 90.0,
+      "rolling_10d_pct": 100.0,
       "rolling_30d_pct": 83.0,
       "avg_days_between_releases": 1.32,
-      "prediction_tomorrow_pct": 81.7,
+      "prediction_tomorrow_pct": 81.8,
       "confidence": "High",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "prior_frequency": 0.75,
       "gift_shop_price": 59.99
     },
@@ -66,7 +66,7 @@
       "name": "E.H. Taylor Small Batch",
       "key": "ehtaylor_sb",
       "available_today": 1,
-      "streak": 22,
+      "streak": 23,
       "streak_direction": "available",
       "overall_pct": 96.0,
       "rolling_10d_pct": 100.0,
@@ -74,7 +74,7 @@
       "avg_days_between_releases": 1.04,
       "prediction_tomorrow_pct": 96.4,
       "confidence": "High",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "prior_frequency": 0.93,
       "gift_shop_price": 59.99
     },
@@ -82,13 +82,13 @@
       "name": "Eagle Rare 10-Year",
       "key": "eagle_rare",
       "available_today": 0,
-      "streak": 2,
+      "streak": 3,
       "streak_direction": "unavailable",
       "overall_pct": 27.0,
-      "rolling_10d_pct": 30.0,
+      "rolling_10d_pct": 20.0,
       "rolling_30d_pct": 27.0,
       "avg_days_between_releases": 3.77,
-      "prediction_tomorrow_pct": 28.7,
+      "prediction_tomorrow_pct": 28.6,
       "confidence": "High",
       "last_seen": "2026-12-02",
       "prior_frequency": 0.17,
@@ -2765,6 +2765,16 @@
       "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
+    },
+    {
+      "date": "2026-12-05",
+      "blantons": 1,
+      "weller107": 1,
+      "ehtaylor_sb": 1,
+      "eagle_rare": 0,
+      "special_release": "Single Oak Rye Bourbon",
+      "is_closure": false,
+      "notes": null
     }
   ],
   "special_releases_log": [
@@ -3039,9 +3049,10 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-05"
       ],
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "date": "2026-11-27",
