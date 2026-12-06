@@ -37,7 +37,7 @@ BOTTLE_META = [
     {"key": "blantons",    "name": "Blanton's Single Barrel",  "prior_frequency": 0.63},
     {"key": "weller107",   "name": "Weller Antique 107",        "prior_frequency": 0.75},
     {"key": "ehtaylor_sb", "name": "E.H. Taylor Small Batch",   "prior_frequency": 0.93},
-    {"key": "eagle_rare",  "name": "Eagle Rare 10-Year",        "prior_frequency": 0.17},
+    {"key": "eagle_rare",  "name": "Eagle Rare 10 Year",        "prior_frequency": 0.17},
 ]
 
 # Maps Prices-sheet column names (tracker_data.json "prices" rows) to bottle keys

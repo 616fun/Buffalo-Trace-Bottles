@@ -35,4 +35,4 @@ For tours, tastings, gift shop policies or product questions, contact Buffalo Tr
 
 ## Business details
 
-Buffalo Trace Bottle Drops is operated by 616 Labs, LLC, an Indiana limited liability company, doing business as Buffalo Trace Bottle Drops.
+Buffalo Trace Bottle Drops is owned and operated by [616 Labs, LLC](https://616labs.net/), an Indiana limited liability company, doing business as Buffalo Trace Bottle Drops.

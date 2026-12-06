@@ -32,7 +32,7 @@ The distillery says it offers complimentary guided tastings every day with no re
 
 ## What you can buy and how much
 
-The gift shop sells Buffalo Trace's lineup and merchandise. For the whiskeys in short supply, the distillery's purchasing page says that apart from Buffalo Trace bourbon itself, other brands are limited to one per visitor every three calendar months. It also says some brands will not be available every day and that even a bottle available at opening is not guaranteed to remain in stock. Always confirm current limits on the distillery's page, as the wording and numbers can change.
+The gift shop sells Buffalo Trace's lineup and merchandise. For the whiskeys in short supply, the distillery's availability page says rotating bottles are available one per person, per day, subject to availability, and that limits on the daily offerings vary with supply. It also says bottles cannot be reserved and that some products may sell out before the shop closes. Always confirm current limits on the distillery's page, as the wording and numbers can change.
 
 ## Using the tracker the morning you go
 
@@ -54,4 +54,4 @@ Do not expect the staff to predict what will be on the shelf tomorrow, because t
 
 ## If the bottle you wanted is not there
 
-It happens often enough that you should plan for it. Our log shows some bottles are listed nearly every open day and others only occasionally. If the bottle is not available, you can still enjoy the visit, buy something that is, or return another day, remembering the three-month limit applies per visitor. For a fuller picture of timing, see [how bottle drops actually work](/guides/how-buffalo-trace-bottle-drops-work/).
+It happens often enough that you should plan for it. Our log shows some bottles are listed nearly every open day and others only occasionally. If the bottle is not available, you can still enjoy the visit, buy something that is, or return another day, remembering the daily limit applies per person. For a fuller picture of timing, see [how bottle drops actually work](/guides/how-buffalo-trace-bottle-drops-work/).

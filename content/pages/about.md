@@ -9,9 +9,9 @@ Buffalo Trace Bottle Drops is an independent website that records which bottles 
 
 ## Who runs it
 
-The site is built and run by one person, Brian, through 616 Labs, LLC, an Indiana limited liability company doing business as Buffalo Trace Bottle Drops. It is a small independent project, not a media company, and it is not connected to Buffalo Trace Distillery or Sazerac Company, Inc. You can reach us on the [contact page](/contact/).
+Buffalo Trace Bottle Drops is owned and operated by [616 Labs, LLC](https://616labs.net/), a small Indianapolis software company, doing business as Buffalo Trace Bottle Drops. It is a small independent project, not a media company, and it is not connected to Buffalo Trace Distillery or Sazerac Company, Inc. You can reach us on the [contact page](/contact/).
 
-We would rather be plain about this than dress it up. We are a bourbon enthusiast's tracker, not a distillery spokesperson, retailer or investment adviser, and nothing here should be read as professional advice.
+We would rather be plain about this than dress it up. We are an independent tracker, not a distillery spokesperson, retailer or investment adviser, and nothing here should be read as professional advice.
 
 ## Why it exists
 

@@ -32,13 +32,13 @@ Other Blanton's expressions exist at different proofs and in different markets, 
 
 ## Where and how people find it
 
-At the distillery, Blanton's is one of a small group of rotating gift shop bottles. Buffalo Trace's own pages limit most brands, other than Buffalo Trace bourbon itself, to one per visitor every three calendar months, so a single trip cannot supply a stockpile. Our [tracker](/blantons/) records how often it has been listed since March 2026.
+At the distillery, Blanton's is one of a small group of rotating gift shop bottles. Buffalo Trace's availability page says rotating bottles are available one per person, per day, subject to availability, so a single trip cannot supply a stockpile. Our [tracker](/blantons/) records how often it has been listed since March 2026.
 
 Away from the distillery, Blanton's is allocated at many stores. That usually means a store receives a handful of bottles at a time and hands them out through a list, a drawing, or to regulars. Our guide to [building a relationship with local stores](/guides/building-store-relationships-lotteries-raffles/) covers how that tends to work.
 
 ## What a fair price looks like
 
-Buffalo Trace does not publish one national price, and stores set their own shelf prices within state law. A better reference is the price recorded at the distillery itself. Our tracker logs the gift shop price it observes and shows it on the [Blanton's page](/blantons/); the figure there was last verified on March 18, 2026, so confirm it at the counter before relying on it. Use it as a rough anchor: a store price modestly above it may reflect local taxes and costs, while a price many times higher is almost certainly a resale price. [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) explains how to do that comparison properly.
+Buffalo Trace does not publish one national price, and stores set their own shelf prices within state law. A better reference is the price recorded at the distillery itself. Our tracker logs the gift shop price it observes and shows it on the [Blanton's page](/blantons/); the figure there was last verified on March 18, 2026, so confirm it at the counter before relying on it. The distillery's availability page did not list prices when we checked on December 5, 2026, so we have no newer official figure. Use it as a rough anchor: a store price modestly above it may reflect local taxes and costs, while a price many times higher is almost certainly a resale price. [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) explains how to do that comparison properly.
 
 ## Practical tips
 

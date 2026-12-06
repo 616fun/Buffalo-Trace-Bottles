@@ -65,7 +65,7 @@ BOTTLE_DISPLAY = {
     "blantons":    "Blanton's Single Barrel",
     "weller107":   "Weller Antique 107",
     "ehtaylor_sb": "E.H. Taylor Small Batch",
-    "eagle_rare":  "Eagle Rare 10-Year",
+    "eagle_rare":  "Eagle Rare 10 Year",
 }
 BOTTLE_SHORT = {
     "blantons":    "Bl",

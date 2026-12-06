@@ -69,7 +69,7 @@ PAGES = {
         "know": """<p>Eagle Rare 10 Year is a Kentucky straight bourbon with a ten-year age statement, bottled at 90 proof. It was long marketed as a single barrel bourbon, but reviewers and retailers report that the wording was dropped from the standard label when bottling moved to an automated line. Of the four bottles we track, it has been listed on the fewest days since March 2026.</p>
   <p>Because it is listed less often, a trip planned around Eagle Rare alone carries more risk than one planned around other bottles. Our Eagle Rare guide and our data summary set out what the record shows.</p>""",
         "guides": [("/guides/eagle-rare-10-year-guide/","Eagle Rare 10 Year: why it is the hardest gift shop bottle to catch"),("/guides/what-the-tracker-has-recorded/","What the tracker has recorded since March 2026"),("/guides/planning-a-buffalo-trace-visit/","Planning a visit to the Buffalo Trace gift shop")],
-        "h1": "Eagle Rare 10-Year",
+        "h1": "Eagle Rare 10 Year",
         "series": "Eagle Rare",
         "about": ("Eagle Rare 10 Year is a Kentucky straight bourbon with a ten-year "
                   "age statement, widely regarded as a good value at its "
@@ -144,8 +144,8 @@ def build_page(slug, cfg, data):
     gap = b.get("avg_days_between_releases")
     last_seen = fmt_date(b["last_seen"]) if b.get("last_seen") else None
     prices_as_of = meta.get("prices_as_of")
-    price_note = (f"The gift shop price shown above was last verified on {fmt_date(prices_as_of)}; "
-                  f"the distillery can change it at any time, so confirm at the counter.") if (price and prices_as_of) else ""
+    price_note = (f"The gift shop price shown above was last verified on {fmt_date(prices_as_of)}. "
+                  f"The distillery's availability page no longer lists prices, so we have no newer official figure; confirm at the counter.") if (price and prices_as_of) else ""
     record_html = (
         f"<p>Since tracking began on March 13, 2026, {cfg['h1']} was listed on {days_avail} of "
         f"{len(open_days)} open days ({b['overall_pct']:.0f}%). "

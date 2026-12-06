@@ -33,7 +33,7 @@ A few cautions about reading that number. It describes how often the bottle was 
 
 ## The price at the distillery
 
-The tracker also logs the gift shop price it observes for each bottle, and displays it on each bottle page. Eagle Rare 10 Year was recorded at $43 in the tracker's most recent price check, dated March 18, 2026. That is months old, and prices can change, so confirm at the counter. Because that figure comes from the distillery itself, it is a better anchor than a random online listing when you judge what a store is charging. Our guide to [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) walks through the comparison.
+The tracker also logs the gift shop price it observes for each bottle, and displays it on each bottle page. Eagle Rare 10 Year was recorded at $43 in the tracker's most recent price check, dated March 18, 2026. That is months old, and prices can change, so confirm at the counter. The distillery's availability page did not list prices when we checked on December 5, 2026, so we have no newer official figure. Because that figure comes from the distillery itself, it is a better anchor than a random online listing when you judge what a store is charging. Our guide to [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) walks through the comparison.
 
 ## Why it can feel harder than the others
 
@@ -43,7 +43,7 @@ We can state the observation, though not the cause. The distillery says its supp
 
 1. **Check the same morning.** The distillery says availability is updated each morning and can change through the day, and it cannot tell you about a future date.
 2. **Do not drive for it alone.** Given how often it is not listed, make the trip worthwhile on other grounds: a tour, a tasting, and the other bottles. See [planning a visit](/guides/planning-a-buffalo-trace-visit/).
-3. **Remember the limit.** Buffalo Trace's purchasing page limits most brands other than Buffalo Trace bourbon to one per visitor every three calendar months.
+3. **Remember the limit.** Buffalo Trace's availability page says rotating bottles are available one per person, per day, subject to availability, and that limits on the daily offerings vary with supply.
 4. **Watch for premiums.** If a store is asking several times the gift shop price, you are paying a resale premium for a bottle that costs a fraction of that at the distillery.
 
 ## Is it worth it?

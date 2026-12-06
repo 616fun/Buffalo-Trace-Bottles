@@ -3,7 +3,7 @@ title: Building a Relationship With Your Local Bottle Shop (and How Lotteries Wo
 description: Honest, practical advice on getting allocated bourbon from local stores: how drawings and raffles typically work, how to be a good customer, and what to avoid.
 order: 15
 updated: 2026-12-05
-related: allocated-unicorn-retail-bourbon-explained, msrp-vs-secondary-market-prices, finding-bottles-legally-indiana-and-nearby, scams-and-fake-bottles
+related: allocated-unicorn-retail-bourbon-explained, msrp-vs-secondary-market-prices, buying-allocated-bourbon-the-right-way, scams-and-fake-bottles
 sources:
 - Montgomery County (MD) Alcohol Beverage Services: Highly Allocated Products | https://montgomerycountymd.gov/ABS/HAL/index-grid.html
 - Yahoo / Robb Report: 2024 Pappy Van Winkle collection | https://au.lifestyle.yahoo.com/buffalo-trace-just-dropped-2024-010000625.html

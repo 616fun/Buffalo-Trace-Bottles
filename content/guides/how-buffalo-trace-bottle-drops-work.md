@@ -26,7 +26,7 @@ The distillery says its supply is constantly short of demand in the gift shop, s
 
 ## The purchase limits
 
-The distillery's purchasing page describes the limits in its own words. Paraphrased: apart from Buffalo Trace bourbon itself, the other brands are limited to one per visitor every three calendar months. That is a per-person rule that applies across visits, not per day, so showing up repeatedly will not let you buy the same bottle again inside that window. Rules like this can change, so confirm the current wording on the distillery's page before planning a trip around it.
+The distillery's availability page describes the limits in its own words. Paraphrased: rotating bottles are available one per person, per day, subject to availability, and limits on the daily offerings vary with supply. That is a per-day rule, so a returning visitor may be able to buy a listed bottle again on another day, but a single visit will not supply more than the posted limit. Rules like this can change, so confirm the current wording on the distillery's page before planning a trip around it.
 
 Bring a valid ID. The distillery's visitor pages say ID is required for tasting and purchasing alcohol, and you must be 21 or older.
 

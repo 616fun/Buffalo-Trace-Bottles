@@ -57,7 +57,7 @@ PRICE_DISPLAY = {
     "blantons_single_barrel":     "Blanton's Single Barrel",
     "weller_antique_107":         "Weller Antique 107",
     "eh_taylor_small_batch":      "E.H. Taylor Small Batch",
-    "eagle_rare_10-year":         "Eagle Rare 10-Year",
+    "eagle_rare_10-year":         "Eagle Rare 10 Year",
     "weller_special_reserve":     "Weller Special Reserve",
     "eh_taylor_straight_rye":     "E.H. Taylor Straight Rye",
     "sazerac_rye":                "Sazerac Rye",

@@ -3,7 +3,7 @@ title: Bourbon Scams and Fake Bottles: How to Protect Yourself
 description: Common ways buyers of allocated bourbon get burned, what to check before paying, and what to do if something looks wrong.
 order: 18
 updated: 2026-12-05
-related: msrp-vs-secondary-market-prices, pappy-van-winkle-guide, finding-bottles-legally-indiana-and-nearby, blantons-single-barrel-guide
+related: msrp-vs-secondary-market-prices, pappy-van-winkle-guide, buying-allocated-bourbon-the-right-way, blantons-single-barrel-guide
 sources:
 - BevNET: Van Winkle bourbon coming in November (2017) | https://www.bevnet.com/news/spirits/2017/van-winkle-bourbon-coming-november/
 - Yahoo / Robb Report: 2024 Pappy Van Winkle collection | https://au.lifestyle.yahoo.com/buffalo-trace-just-dropped-2024-010000625.html
@@ -48,7 +48,7 @@ Buffalo Trace has warned buyers about online resellers. In 2017, around that yea
 - The seller will accept only a payment method that cannot be reversed.
 - The details do not match what the producer publishes.
 - The seller cannot or will not say how they got the bottle.
-- The seller offers to ship alcohol across state lines when you know the destination state's rules; see [finding bottles legally in Indiana and nearby states](/guides/finding-bottles-legally-indiana-and-nearby/).
+- The seller is not a licensed store and you cannot tell where the bottle came from; see [buying allocated bourbon the right way](/guides/buying-allocated-bourbon-the-right-way/).
 
 ## If something looks wrong after the sale
 

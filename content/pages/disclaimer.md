@@ -17,7 +17,7 @@ The tracker reports what the distillery's public availability page listed when w
 
 ## Information, not advice
 
-The material on this site, including the guides, is provided for general information and interest, as is, without warranty. We work from sources and date our facts, but prices, rules, hours and release details change and can be wrong or out of date. Nothing here is legal, financial, investment or professional advice. Alcohol laws differ by state and change; check your state's alcohol regulator before you buy, sell, transport or ship alcohol.
+The material on this site, including the guides, is provided for general information and interest, as is, without warranty. We work from sources and date our facts, but prices, rules, hours and release details change and can be wrong or out of date. Nothing here is legal, financial, investment or professional advice. Alcohol laws differ by state and change; check your state's alcohol regulator if you are unsure of the rules where you live.
 
 Price figures on the site are reference points, not offers. Where we show a gift shop price, we show the date it was last verified. Suggested retail prices are set by the producer, and stores and sellers set their own prices.
 

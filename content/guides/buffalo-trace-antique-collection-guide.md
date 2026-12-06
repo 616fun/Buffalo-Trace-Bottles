@@ -40,7 +40,7 @@ We confirmed those five by name; consult the distillery's announcement for the f
 
 ## What it costs on paper
 
-The suggested retail price is set by the distillery. Reports put it at $149.99 for 2025 and $154.99 for 2026, so each bottle rose by about $5. Some outlets round these to $150 and $155. A limited number of 2026 bottles were also offered through a new online platform, Legacy de Forge, with shipping restrictions, according to coverage of the announcement.
+The suggested retail price is set by the distillery. Reports put it at $149.99 for 2025 and $154.99 for 2026, so each bottle rose by about $5. Some outlets round these to $150 and $155.
 
 The suggested price is where the conversation about value starts, not ends. Trade coverage is consistent that actual resale prices run far above it. That gap is exactly why the next two sections matter.
 

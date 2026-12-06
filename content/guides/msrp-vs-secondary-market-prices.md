@@ -24,7 +24,7 @@ Two real examples show how a published suggested price can move. For the annual 
 
 The secondary market is any sale after the bottle has left the producer and its normal retail chain: auctions, resale sites, social media, private sales. Sellers there set prices by what buyers will pay. The Van Winkle family, in coverage of the 2024 release, said neither they nor Buffalo Trace control secondary pricing. Trade coverage of the Antique Collection also notes plainly that resale prices run far above the suggested price.
 
-One more point matters before you buy: many states restrict who may sell alcohol and how it may be sold or shipped. Selling bottles without the right license can be illegal, and so can buying from someone who is not licensed in some places. We are not lawyers; check your state's alcohol regulator before you buy or sell outside a licensed store.
+One more point matters before you buy: many states restrict who may sell alcohol. Buying from a licensed store is the simplest way to stay on solid ground, and our guide to [buying allocated bourbon the right way](/guides/buying-allocated-bourbon-the-right-way/) explains what a normal purchase looks like. We are not lawyers; check your state's alcohol regulator if you are unsure.
 
 ## The calculation
 
@@ -38,7 +38,7 @@ Ask yourself what the extra $250 buys. It buys no change in the whiskey. It buys
 
 ## A reference point you can verify: the gift shop
 
-Our bottle pages show the price the tracker last recorded at the Buffalo Trace gift shop for each tracked bottle, and the date of the check. The most recent check on file was March 18, 2026, and showed Blanton's Single Barrel at $74.99, Weller Antique 107 at $59.99, E.H. Taylor Small Batch at $59.99 and Eagle Rare 10 Year at $43. Those figures are months old and the distillery can change them at any time, so use them as an order-of-magnitude anchor and confirm at the counter. A store that charges modestly more than the gift shop may simply have higher costs. A seller that charges several times more is selling at a resale premium.
+Our bottle pages show the price the tracker last recorded at the Buffalo Trace gift shop for each tracked bottle, and the date of the check. The most recent check on file was March 18, 2026, and showed Blanton's Single Barrel at $74.99, Weller Antique 107 at $59.99, E.H. Taylor Small Batch at $59.99 and Eagle Rare 10 Year at $43. Those figures are months old and the distillery can change them at any time, so use them as an order-of-magnitude anchor and confirm at the counter. The distillery's availability page did not list prices when we checked on December 5, 2026, so we have no newer official figure. A store that charges modestly more than the gift shop may simply have higher costs. A seller that charges several times more is selling at a resale premium.
 
 ## A checklist before you pay
 
