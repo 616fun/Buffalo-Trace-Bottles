@@ -435,8 +435,17 @@ def main() -> None:
         try:
             import re as _re
             sm = sitemap_path.read_text()
-            new_sm = _re.sub(r"<lastmod>\d{4}-\d{2}-\d{2}</lastmod>",
-                             f"<lastmod>{data['meta']['last_updated']}</lastmod>", sm)
+            # Only the pages this pipeline rebuilds daily get a fresh lastmod.
+            # Guides and trust pages keep the date their content last changed.
+            _daily = ("/", "/blantons/", "/weller-antique-107/",
+                      "/eh-taylor-small-batch/", "/eagle-rare/")
+            def _bump(m):
+                loc = m.group(1)
+                path = loc.split("buffalotracebottledrops.com", 1)[-1]
+                if path in _daily:
+                    return m.group(0).replace(m.group(2), data['meta']['last_updated'])
+                return m.group(0)
+            new_sm = _re.sub(r"<loc>([^<]+)</loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})</lastmod>", _bump, sm)
             if new_sm != sm:
                 sitemap_path.write_text(new_sm)
                 log(f"  [sitemap] lastmod -> {data['meta']['last_updated']}")

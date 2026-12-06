@@ -177,6 +177,12 @@
     .top-nav-inner::-webkit-scrollbar{display:none}
     .nav-link{text-decoration:none;font-size:.8125rem;font-weight:500;color:var(--muted);padding:14px 16px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .15s,border-color .15s;cursor:pointer;background:none;border-top:none;border-left:none;border-right:none;font-family:var(--ui)}
     .nav-link:hover{color:var(--text2)}
+    .nav-ext{text-decoration:none;font-size:.8125rem;font-weight:500;color:var(--muted);padding:14px 16px;white-space:nowrap;border-bottom:2px solid transparent}
+    .nav-ext:hover{color:var(--text2)}
+    .data-note{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 20px;margin:28px 0 8px;font-size:.875rem;line-height:1.65;color:var(--text2)}
+    .data-note h3{font-size:.95rem;margin:0 0 6px;color:var(--text)}
+    .data-note p{margin:0 0 8px}
+    .data-note .dn-meta{font-size:.78rem;color:var(--muted);margin:0}
     .nav-link.active{color:var(--amber-text);border-bottom-color:var(--amber)}
     .nav-spacer{flex:1}
     .nav-venmo{display:flex;align-items:center;gap:6px;background:var(--amber);color:var(--on-dark);font-size:.8125rem;font-weight:700;letter-spacing:.04em;padding:7px 14px;border-radius:20px;text-decoration:none;white-space:nowrap;flex-shrink:0;margin:8px 0;box-shadow:0 2px 8px rgba(192,115,40,.35);transition:background .2s,transform .15s}
@@ -816,6 +822,8 @@
     <button class="nav-link" data-page="calendar">Calendar</button>
     <button class="nav-link" data-page="bottles">Bottles</button>
     <button class="nav-link" data-page="guide">Plan Your Visit</button>
+    <a class="nav-ext" href="/guides/">Guides</a>
+    <a class="nav-ext" href="/about/">About</a>
     <div class="nav-spacer"></div>
     <button class="nav-venmo" id="share-btn" style="border:none;cursor:pointer;background:var(--surface2);color:var(--text2);box-shadow:none;margin-right:8px"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>Share</span></button><a href="/tip/" class="nav-venmo">💛 Tip on Venmo</a>
   </div>
@@ -889,6 +897,11 @@
         <div style="font-size:.8125rem;color:var(--muted);margin-bottom:12px">This tracker is free. If it helped you score a bottle, a tip is always appreciated.</div>
         <a href="/tip/" class="venmo-btn">💛 Tip on Venmo</a>
       </div>
+      <aside class="data-note" aria-label="About this data">
+        <h3>About today's answer</h3>
+        <p>This page shows which of four rotating gift shop bottles (Blanton's Single Barrel, Weller Antique 107, E.H. Taylor Small Batch and Eagle Rare 10 Year) the distillery listed as available on its public page this morning. "Listed" is not a reservation: the distillery says availability can change during the day and is not guaranteed, so call ahead before a long drive. Each bottle also has a streak, which counts consecutive days with the same status, and a next-day percentage, which is a statistical estimate from our recorded history rather than inside information. The <a href="/guides/how-to-read-the-tracker/">guide to reading the tracker</a> explains every number, and the <a href="/guides/planning-a-buffalo-trace-visit/">visit-planning guide</a> covers hours, tours and limits.</p>
+        <p class="dn-meta">Data last updated <!--bt:note-today-->December 5, 2026<!--/bt:note-today-->. Source: the Gift Shop Product Availability page at buffalotracedistillery.com, read once each morning (as early as 7am Eastern, 8am Sundays). Not affiliated with Buffalo Trace Distillery.</p>
+      </aside>
     </div>
 
     <!-- ═══ PAGE: ANALYTICS ═══ -->
@@ -993,6 +1006,11 @@
           it will be there when you arrive.
         </p>
       </section>
+      <aside class="data-note" aria-label="About this data">
+        <h3>How the analytics are calculated</h3>
+        <p>Availability percentages divide the days a bottle was listed by the days the shop was open and recorded; closure days are excluded so a holiday does not look like a shortage. Rolling figures use only the most recent 10 or 30 logged days. The accuracy figures compare each morning's forecast with what the distillery then listed, counting a bottle-day as correct when the forecast leaned the right way. A forecast that is right most of the time still misses on some days, and a short history makes any pattern less certain. Read <a href="/guides/how-to-read-the-tracker/">how to read the tracker</a> for the method and <a href="/guides/what-the-tracker-has-recorded/">what the tracker has recorded</a> for a plain-language summary of the results.</p>
+        <p class="dn-meta">Data last updated <!--bt:note-analytics-->December 5, 2026<!--/bt:note-analytics-->. Source: the Gift Shop Product Availability page at buffalotracedistillery.com, read once each morning (as early as 7am Eastern, 8am Sundays). Not affiliated with Buffalo Trace Distillery.</p>
+      </aside>
     </div>
 
     <!-- ═══ PAGE: CALENDAR ═══ -->
@@ -1033,6 +1051,11 @@
         </div>
         <span style="font-size:.8125rem;color:var(--muted)">More → fewer bottles</span>
       </div>
+      <aside class="data-note" aria-label="About this data">
+        <h3>How to read the calendar</h3>
+        <p>Each cell is one recorded morning. A filled marker means the distillery's page listed that bottle; an empty one means it did not. Days the gift shop was closed are marked as closures and are left out of every percentage. Days before March 13, 2026 are blank because tracking had not started, and a missing day means we have no observation for it, not that the bottle was unavailable. Patterns across months are described in <a href="/guides/release-calendar-and-seasonal-patterns/">release calendar and seasonal patterns</a>.</p>
+        <p class="dn-meta">Data last updated <!--bt:note-calendar-->December 5, 2026<!--/bt:note-calendar-->. Source: the Gift Shop Product Availability page at buffalotracedistillery.com, read once each morning (as early as 7am Eastern, 8am Sundays). Not affiliated with Buffalo Trace Distillery.</p>
+      </aside>
     </div>
 
     <!-- ═══ PAGE: BOTTLES ═══ -->
@@ -1050,6 +1073,11 @@
       </div>
       <p style="font-size:.82rem;color:var(--muted);margin-bottom:20px;line-height:1.65">Limited bottles that have appeared at the gift shop since tracking began in March 2026. These drop without warning, often around bourbon holidays, and usually sell out same-day.</p>
       <div class="sp-grid" id="special-profiles"></div>
+      <aside class="data-note" aria-label="About this data">
+        <h3>About these profiles</h3>
+        <p>The profiles describe each tracked bottle in general terms: what it is, how it is labeled and what the record shows for it. Gift shop prices are the figures we last verified on the date shown with each price, and the distillery can change them at any time, so confirm at the counter. For a deeper look, see the guides to <a href="/guides/blantons-single-barrel-guide/">Blanton's</a>, <a href="/guides/weller-bourbon-lineup-guide/">Weller</a>, <a href="/guides/eh-taylor-lineup-guide/">E.H. Taylor</a> and <a href="/guides/eagle-rare-10-year-guide/">Eagle Rare</a>, or the <a href="/guides/">full guide library</a>.</p>
+        <p class="dn-meta">Data last updated <!--bt:note-bottles-->December 5, 2026<!--/bt:note-bottles-->. Source: the Gift Shop Product Availability page at buffalotracedistillery.com, read once each morning (as early as 7am Eastern, 8am Sundays). Not affiliated with Buffalo Trace Distillery.</p>
+      </aside>
     </div>
 
     <!-- ═══ PAGE: GUIDE ═══ -->
@@ -1080,7 +1108,7 @@
 </nav>
 
 <footer>
-  <p><a href="/sms.html">SMS Alerts</a> &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a> &nbsp;·&nbsp; Buffalo Trace Bottle Drops, a service of 616 Labs, LLC &nbsp;·&nbsp; Data sourced from <a href="https://www.buffalotracedistillery.com/visit-us/product-availability/" target="_blank" rel="noopener">buffalotracedistillery.com</a></p>
+  <p><a href="/guides/">Guides</a> &nbsp;·&nbsp; <a href="/about/">About</a> &nbsp;·&nbsp; <a href="/contact/">Contact</a> &nbsp;·&nbsp; <a href="/sms.html">SMS Alerts</a> &nbsp;·&nbsp; <a href="/tip/">Tip</a> &nbsp;·&nbsp; <a href="/privacy/">Privacy Policy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a> &nbsp;·&nbsp; <a href="/disclaimer/">Disclaimer</a> &nbsp;·&nbsp; Buffalo Trace Bottle Drops, a service of 616 Labs, LLC &nbsp;·&nbsp; Data sourced from <a href="https://www.buffalotracedistillery.com/visit-us/product-availability/" target="_blank" rel="noopener">buffalotracedistillery.com</a></p>
   <p>Updated as soon as the data is available — as early as 7am EST (8am Sun) &nbsp;·&nbsp; Not affiliated with Buffalo Trace Distillery &nbsp;·&nbsp; Informational only</p>
   <p style="margin-top:10px"><a href="/blantons/" style="color:inherit">Blanton's today</a> &nbsp;·&nbsp; <a href="/weller-antique-107/" style="color:inherit">Weller 107 today</a> &nbsp;·&nbsp; <a href="/eh-taylor-small-batch/" style="color:inherit">E.H. Taylor today</a> &nbsp;·&nbsp; <a href="/eagle-rare/" style="color:inherit">Eagle Rare today</a></p>
   <p style="max-width:760px;margin:14px auto 0;font-size:.8125rem;line-height:1.7;opacity:.75">Daily bottle availability tracker for the Buffalo Trace Distillery gift shop in Frankfort, Kentucky — see what's on the shelf today (Blanton's Single Barrel, Weller Antique 107, E.H. Taylor Small Batch, Eagle Rare 10-Year), get Bayesian predictions for tomorrow's drop, browse the availability calendar, and follow the special release log for bottles like Stagg, Weller 12 Year, Weller C.Y.P.B., and Single Oak Rye Bourbon.</p>

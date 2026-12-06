@@ -25,6 +25,9 @@ SITE = "https://buffalotracebottledrops.com"
 PAGES = {
     "blantons": {
         "key": "blantons",
+        "know": """<p>Blanton's Original Single Barrel is bottled at 93 proof and carries no age statement. Each bottle comes from a single barrel, so the barrel number on the label tells you which one you have and two bottles can taste different. At the distillery it is one of the rotating gift shop bottles. Buffalo Trace's own purchasing page limits most brands other than Buffalo Trace bourbon to one per visitor every three calendar months, so one trip will not supply a stockpile.</p>
+  <p>If a seller quotes a price far above the gift shop price shown here, that is almost certainly a resale price rather than a retail one. Our guide covers the bottle, the stopper letters and what to check before you buy.</p>""",
+        "guides": [("/guides/blantons-single-barrel-guide/","Blanton's Single Barrel: what it is and what to expect"),("/guides/msrp-vs-secondary-market-prices/","MSRP vs. secondary market prices"),("/guides/scams-and-fake-bottles/","Scams and fake bottles")],
         "h1": "Blanton's Single Barrel",
         "series": "Blanton's",
         "about": ("Blanton's Single Barrel — the original single barrel bourbon, "
@@ -36,6 +39,9 @@ PAGES = {
     },
     "weller-antique-107": {
         "key": "weller107",
+        "know": """<p>Weller Antique 107 is a wheated bourbon bottled at 107 proof with no age statement. It belongs to a family that also includes Special Reserve, 12 Year, Full Proof, C.Y.P.B. and Single Barrel. This page follows Antique 107 only; other Weller bottles that appear at the gift shop are noted in our records but are not forecast.</p>
+  <p>People often compare Weller with the Van Winkle bourbons because both are wheated and the Van Winkle line is produced in partnership with Buffalo Trace. They are different products, and our Weller guide explains how the bottles in the family differ.</p>""",
+        "guides": [("/guides/weller-bourbon-lineup-guide/","The W.L. Weller lineup, from Special Reserve to Single Barrel"),("/guides/wheated-vs-rye-high-corn-bourbon/","Wheated vs. rye-forward bourbon"),("/guides/pappy-van-winkle-guide/","Pappy Van Winkle and the Van Winkle lineup")],
         "h1": "Weller Antique 107",
         "series": "W.L. Weller",
         "about": ("Weller Antique 107 is the higher-proof expression of Buffalo "
@@ -47,6 +53,9 @@ PAGES = {
     },
     "eh-taylor-small-batch": {
         "key": "ehtaylor_sb",
+        "know": """<p>Colonel E.H. Taylor, Jr. Small Batch is bottled in bond, which means one distillation season, one distillery, at least four years in a federally bonded warehouse and exactly 100 proof. It is one of the rotating gift shop bottles, and on our records it has been the one listed most often. That says something about the distillery's gift shop; it says nothing about the bottle at your local store, where it is typically allocated.</p>
+  <p>The wider E.H. Taylor line includes Single Barrel, Barrel Proof, Straight Rye and limited releases. Our guide explains what separates them and what the bottled-in-bond label does and does not guarantee.</p>""",
+        "guides": [("/guides/eh-taylor-lineup-guide/","Colonel E.H. Taylor Jr.: the bottled-in-bond lineup explained"),("/guides/single-barrel-small-batch-bottled-in-bond/","What bourbon labels mean"),("/guides/msrp-vs-secondary-market-prices/","MSRP vs. secondary market prices")],
         "h1": "E.H. Taylor Small Batch",
         "series": "E.H. Taylor, Jr.",
         "about": ("Colonel E.H. Taylor, Jr. Small Batch is a bottled-in-bond "
@@ -57,12 +66,15 @@ PAGES = {
     },
     "eagle-rare": {
         "key": "eagle_rare",
+        "know": """<p>Eagle Rare 10 Year is a Kentucky straight bourbon with a ten-year age statement, bottled at 90 proof. It was long marketed as a single barrel bourbon, but reviewers and retailers report that the wording was dropped from the standard label when bottling moved to an automated line. Of the four bottles we track, it has been listed on the fewest days since March 2026.</p>
+  <p>Because it is listed less often, a trip planned around Eagle Rare alone carries more risk than one planned around other bottles. Our Eagle Rare guide and our data summary set out what the record shows.</p>""",
+        "guides": [("/guides/eagle-rare-10-year-guide/","Eagle Rare 10 Year: why it is the hardest gift shop bottle to catch"),("/guides/what-the-tracker-has-recorded/","What the tracker has recorded since March 2026"),("/guides/planning-a-buffalo-trace-visit/","Planning a visit to the Buffalo Trace gift shop")],
         "h1": "Eagle Rare 10-Year",
         "series": "Eagle Rare",
-        "about": ("Eagle Rare is a 10-year age-stated single barrel bourbon and "
-                  "arguably the best value in American whiskey at retail price. "
-                  "Its scarcity makes it the hardest of the four rotating "
-                  "bottles to catch at the Buffalo Trace gift shop."),
+        "about": ("Eagle Rare 10 Year is a Kentucky straight bourbon with a ten-year "
+                  "age statement, widely regarded as a good value at its "
+                  "suggested price. It has been the hardest of the four "
+                  "rotating bottles to catch at the Buffalo Trace gift shop."),
         "notes": ["Toffee & orange peel", "Herbs", "Leather", "Dry oak finish"],
     },
 }
@@ -91,7 +103,7 @@ def build_page(slug, cfg, data):
     status_word = "Available Today" if avail else "Not Available Today"
     status_sym = "✓" if avail else "✗"
     open_days = [d for d in cal if not d.get("is_closure")]
-    days_avail = round(b["overall_pct"] / 100 * len(open_days))
+    days_avail = sum(1 for d in open_days if d.get(cfg["key"]) == 1)  # exact count (was a rounded estimate from overall_pct)
     pred = round(b.get("prediction_tomorrow_pct") or 0)
     streak_txt = (f"available {b['streak']} day{'s' if b['streak']!=1 else ''} in a row"
                   if b["streak_direction"] == "available"
@@ -127,6 +139,27 @@ def build_page(slug, cfg, data):
         ],
     }, separators=(",", ":"))
 
+
+    r10 = b.get("rolling_10d_pct"); r30 = b.get("rolling_30d_pct")
+    gap = b.get("avg_days_between_releases")
+    last_seen = fmt_date(b["last_seen"]) if b.get("last_seen") else None
+    prices_as_of = meta.get("prices_as_of")
+    price_note = (f"The gift shop price shown above was last verified on {fmt_date(prices_as_of)}; "
+                  f"the distillery can change it at any time, so confirm at the counter.") if (price and prices_as_of) else ""
+    record_html = (
+        f"<p>Since tracking began on March 13, 2026, {cfg['h1']} was listed on {days_avail} of "
+        f"{len(open_days)} open days ({b['overall_pct']:.0f}%). "
+        + (f"Over the most recent 30 logged days it was listed {r30:.0f}% of the time, and over the most recent 10 days {r10:.0f}%. " if r10 is not None and r30 is not None else "")
+        + (f"It was last listed on {last_seen}. " if last_seen else "")
+        + (f"The average gap between listings is {gap:.1f} days. " if gap else "")
+        + f"The forecast's confidence level is {b.get('confidence','n/a')}, which describes how much history it rests on, not how likely it is to be right.</p>")
+    know_html = cfg["know"]
+    guides_html = "".join(f'<li><a href="{h}">{l}</a></li>' for h, l in cfg["guides"])
+    data_note = f"""<h2>About the data on this page</h2>
+  <p style="color:var(--text2)"><strong>Source.</strong> Everything here comes from the Gift Shop Product Availability page on the Buffalo Trace Distillery website. We read it once each morning, starting at 7am Eastern (8am on Sundays), and rebuild this page after each read. <strong>Last updated {updated}.</strong></p>
+  <p style="color:var(--text2)"><strong>What "available" means.</strong> The bottle was listed on that morning's page. The distillery says availability can change during the day and is not guaranteed, so a listing is not a reservation. Closure days are left out of the percentages so a holiday does not look like a shortage.</p>
+  <p style="color:var(--text2)"><strong>The forecast.</strong> Tomorrow's figure is a statistical estimate built from the day-to-day changes we have recorded. It is not inside information, and the distillery does not publish future availability. {price_note} The full method is explained in <a href="/guides/how-to-read-the-tracker/">how to read the tracker</a>.</p>"""
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -150,6 +183,11 @@ body{{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background
 a{{color:var(--amber)}}
 header{{background:#1A0F05;padding:16px 24px}}
 header a{{color:#F7F3ED;text-decoration:none;font-weight:600}}
+.hdr{{max-width:760px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}}
+header nav{{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.9rem}}
+header nav a{{font-weight:500;opacity:.9}}
+.more{{background:var(--surface);border-radius:12px;padding:16px 20px;margin-top:24px;box-shadow:0 1px 3px rgba(0,0,0,.05)}}
+.more ul{{margin:8px 0 0 20px}}
 header .gold{{color:var(--gold)}}
 main{{max-width:760px;margin:0 auto;padding:36px 24px 80px}}
 .status{{background:var(--surface);border-radius:14px;padding:28px;box-shadow:0 1px 4px rgba(0,0,0,.06);margin-bottom:24px;border-left:6px solid {('#4CAF50' if avail else '#EF5350')}}}
@@ -173,7 +211,7 @@ footer a{{color:var(--text2)}}
 </style>
 </head>
 <body>
-<header><a href="/">🥃 Buffalo Trace <span class="gold">Bottle Drops</span></a></header>
+<header><div class="hdr"><a href="/">🥃 Buffalo Trace <span class="gold">Bottle Drops</span></a><nav aria-label="Main"><a href="/">Tracker</a><a href="/guides/">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
 <main>
   <div class="status">
     <h1>Is {cfg['h1']} Available at Buffalo Trace Today?</h1>
@@ -200,14 +238,25 @@ footer a{{color:var(--text2)}}
   <p style="color:var(--text2)">{cfg['about']}</p>
   <p style="margin-top:10px">{notes}</p>
 
-  <a class="cta" href="/">See today's full tracker &amp; predictions →</a>
+  <h2>What to know about {cfg['h1']}</h2>
+  <div style="color:var(--text2)">{know_html}</div>
+
+  <h2>What our records show</h2>
+  <div style="color:var(--text2)">{record_html}</div>
+
+  {data_note}
+
+  <div class="more"><strong>Related guides</strong><ul>{guides_html}</ul></div>
+
+  <p><a class="cta" href="/">See today's full tracker &amp; predictions →</a></p>
 
   <footer>
     <p>Also tracked: {others}</p>
     <p style="margin-top:8px">Buffalo Trace Bottle Drops, a service of 616 Labs, LLC · availability data collected daily from
     <a href="https://www.buffalotracedistillery.com/visit-us/product-availability/" rel="noopener">buffalotracedistillery.com</a>
     · Not affiliated with Buffalo Trace Distillery</p>
-    <p style="margin-top:8px"><a href="/sms.html">SMS Alerts</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>
+    <p style="margin-top:8px"><a href="/">Tracker</a> · <a href="/guides/">Guides</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/sms.html">SMS Alerts</a> · <a href="/tip/">Tip</a></p>
+    <p style="margin-top:8px"><a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms</a> · <a href="/disclaimer/">Disclaimer</a></p>
   </footer>
 </main>
 </body>

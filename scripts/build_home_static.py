@@ -118,6 +118,11 @@ def live_answer(data):
     return h, t
 
 
+def _nice_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.strftime('%B')} {d.day}, {d.year}"
+
+
 def _swap(src, name, new):
     """Replace the content between <!--bt:name--> and <!--/bt:name-->."""
     pat = re.compile(rf"(<!--bt:{re.escape(name)}-->).*?(<!--/bt:{re.escape(name)}-->)", re.DOTALL)
@@ -159,6 +164,9 @@ def refresh_home_static(index_path: Path, data: dict) -> bool:
     out = _swap(src, "hdr-update", html.escape(upd, quote=False))
     out = _swap(out, "hdr-days", html.escape(days, quote=False))
     out = _swap(out, "live-answer", ans_html)
+    nice = _nice_date(data["meta"]["last_updated"])
+    for nm in ("today", "analytics", "calendar", "bottles"):
+        out = _swap(out, f"note-{nm}", nice)
     out = _swap_jsonld_answer(out, ans_text)
     _validate_jsonld(out)          # never write a page with broken JSON-LD
     if out == src:
