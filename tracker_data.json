@@ -3273,18 +3273,6 @@
       "notes": "",
       "last_site_update": "6:42am EST",
       "is_closure": false
-    },
-    {
-      "date": "2026-12-08",
-      "day_of_week": "Tuesday",
-      "blantons": 1,
-      "weller107": 0,
-      "ehtaylor_sb": 1,
-      "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
-      "notes": "PROVISIONAL \u2014 BT freshness stamp stale (page showed 2026-12-07); inventory captured live.",
-      "last_site_update": null,
-      "is_closure": false
     }
   ],
   "predictions": [
@@ -10007,13 +9995,9 @@
         "eagle_rare": 19.2
       },
       "confidence": "High",
-      "actual_bottles": [
-        "blantons",
-        "ehtaylor_sb",
-        "eagle_rare"
-      ],
-      "correct": "Partial",
-      "result": "Partial",
+      "actual_bottles": null,
+      "correct": null,
+      "result": null,
       "model_used": "Bayesian Markov",
       "notes": "",
       "missing_prediction": false

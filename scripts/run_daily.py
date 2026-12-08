@@ -41,6 +41,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import base64
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 
@@ -1119,7 +1120,9 @@ def main() -> None:
     if args.date:
         today = datetime.date.fromisoformat(args.date)
     else:
-        today = datetime.date.today()
+        # Indiana wall-clock date (not the runner's UTC date) so a delayed
+        # cron run after 00:00 UTC can't write tomorrow's row.
+        today = datetime.datetime.now(ZoneInfo("America/Indiana/Indianapolis")).date()
 
     today_str = today.strftime("%Y-%m-%d")
     mon_dd    = today.strftime("%b %-d")  # e.g. "Apr 16"
@@ -1521,7 +1524,7 @@ def _run_closure_day(today: datetime.date, today_str: str, mon_dd: str,
 # ---------------------------------------------------------------------------
 
 if __name__ == "__main__":
-    today_fallback = datetime.date.today()
+    today_fallback = datetime.datetime.now(ZoneInfo("America/Indiana/Indianapolis")).date()
     mon_dd_fallback = today_fallback.strftime("%b %-d")
     try:
         sms_creds_fallback = get_twilio_creds()
