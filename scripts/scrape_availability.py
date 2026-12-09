@@ -33,6 +33,7 @@ import sys
 import json
 import time
 import datetime
+from zoneinfo import ZoneInfo
 import argparse
 import re
 
@@ -426,7 +427,7 @@ def run(max_poll_minutes, dry_run=False, last_known=None):
     Poll until the page shows today's date, then return parsed availability.
     Outputs a single JSON object to stdout.
     """
-    today = datetime.date.today()
+    today = datetime.datetime.now(ZoneInfo("America/Indiana/Indianapolis")).date()
     max_polls = max(1, max_poll_minutes * 60 // POLL_INTERVAL_SECONDS)
     poll_count = 0
 

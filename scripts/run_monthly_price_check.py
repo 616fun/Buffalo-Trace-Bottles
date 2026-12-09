@@ -17,6 +17,7 @@ Usage:
 
 import argparse
 import datetime
+from zoneinfo import ZoneInfo
 import email.message
 import json
 import os
@@ -511,7 +512,7 @@ def main():
     args = parser.parse_args()
     dry_run = args.dry_run or os.environ.get("DRY_RUN", "false").lower() == "true"
 
-    today     = datetime.date.today()
+    today     = datetime.datetime.now(ZoneInfo("America/Indiana/Indianapolis")).date()
     today_str = today.strftime("%b %-d")
     resend_api_key = os.environ.get("RESEND_API_KEY", "")
 

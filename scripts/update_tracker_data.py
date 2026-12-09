@@ -32,6 +32,7 @@ Stderr:     progress log (human-readable)
 
 import argparse
 import datetime
+from zoneinfo import ZoneInfo
 import json
 import shutil
 import sys
@@ -168,7 +169,7 @@ def main() -> None:
             emit_failure(f"Invalid date in --data: {date_str!r}")
             sys.exit(1)
     else:
-        today = datetime.date.today()
+        today = datetime.datetime.now(ZoneInfo("America/Indiana/Indianapolis")).date()
 
     today_str    = today.strftime("%Y-%m-%d")
     tomorrow     = today + datetime.timedelta(days=1)
