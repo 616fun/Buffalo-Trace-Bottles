@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
   "meta": {
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-09",
     "last_run_by": "update_tracker_data.py",
-    "total_days_tracked": 271
+    "total_days_tracked": 272
   },
   "config": {
     "bayesian_priors": {
@@ -3284,6 +3284,18 @@
       "special_release": "Single Oak Rye Bourbon",
       "notes": "",
       "last_site_update": "8:59am EST",
+      "is_closure": false
+    },
+    {
+      "date": "2026-12-09",
+      "day_of_week": "Wednesday",
+      "blantons": 1,
+      "weller107": 1,
+      "ehtaylor_sb": 1,
+      "eagle_rare": 0,
+      "special_release": "Single Oak Rye Bourbon",
+      "notes": "",
+      "last_site_update": "7:15am EST",
       "is_closure": false
     }
   ],
@@ -10034,6 +10046,32 @@
         "eagle_rare": 20.1
       },
       "confidence": "High",
+      "actual_bottles": [
+        "blantons",
+        "weller107",
+        "ehtaylor_sb"
+      ],
+      "correct": "Yes",
+      "result": "Correct",
+      "model_used": "Bayesian Markov",
+      "notes": "",
+      "missing_prediction": false
+    },
+    {
+      "date": "2026-12-10",
+      "predicted_bottles": [
+        "ehtaylor_sb",
+        "blantons",
+        "weller107"
+      ],
+      "overall_confidence_pct": 88.0,
+      "per_bottle_pct": {
+        "blantons": 86.0,
+        "weller107": 81.6,
+        "ehtaylor_sb": 96.4,
+        "eagle_rare": 28.8
+      },
+      "confidence": "High",
       "actual_bottles": null,
       "correct": null,
       "result": null,
@@ -10346,9 +10384,10 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "date": "2026-11-27",
