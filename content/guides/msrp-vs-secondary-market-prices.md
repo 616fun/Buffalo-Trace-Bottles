@@ -2,7 +2,7 @@
 title: MSRP vs. Secondary Market Prices: How Not to Overpay for Bourbon
 description: How suggested retail prices work, what a secondary market premium really is, how to calculate it, and a short checklist for deciding whether a price is fair.
 order: 14
-updated: 2026-12-05
+updated: 2026-12-09
 related: allocated-unicorn-retail-bourbon-explained, scams-and-fake-bottles, building-store-relationships-lotteries-raffles, buffalo-trace-antique-collection-guide
 sources:
 - Whisky Advocate: 2026 Buffalo Trace Antique Collection | https://whiskyadvocate.com/buffalo-trace-antique-collection-2026-review
@@ -32,7 +32,7 @@ You do not need a spreadsheet. Use three numbers: the price you are quoted, the 
 
 **Premium = (price paid − suggested price) ÷ suggested price**
 
-A hypothetical example: if a bottle has a suggested price of $100 and a seller asks $350, the premium is $250, which is 250 percent, or 3.5 times the suggested price. That is an arithmetic example, not a price report.
+A worked example using a real reference price: the tracker last recorded Blanton's at the gift shop for $74.99. If a seller asks $350 for the same bottle, the premium is ($350 − $74.99) ÷ $74.99, about 367 percent, or roughly 4.7 times the gift shop price. The $350 is a made-up asking price for illustration, and the $74.99 is from March 2026, so confirm the current price first.
 
 Ask yourself what the extra $250 buys. It buys no change in the whiskey. It buys convenience, and it carries risk.
 
@@ -56,6 +56,6 @@ Our bottle pages show the price the tracker last recorded at the Buffalo Trace g
 - **Join store lotteries.** See [store relationships and lotteries](/guides/building-store-relationships-lotteries-raffles/).
 - **Visit the distillery.** Gift shop prices are the reference, and you also get the experience.
 
-## The honest bottom line
+## The bottom line
 
-A bottle is worth what you will happily pay, and no more. Paying a premium is a legitimate choice if you decide it deliberately. Paying it because someone told you the bottle would sell out in an hour is not. Hold the number up against the suggested price, and walk away if the math does not sit well.
+Work out the premium before you pay, not after. If you still want the bottle at that number, that is a fair decision. If the only reason is a seller's countdown, skip it.

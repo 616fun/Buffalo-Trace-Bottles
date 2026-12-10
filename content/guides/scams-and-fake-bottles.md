@@ -2,7 +2,7 @@
 title: Bourbon Scams and Fake Bottles: How to Protect Yourself
 description: Common ways buyers of allocated bourbon get burned, what to check before paying, and what to do if something looks wrong.
 order: 18
-updated: 2026-12-05
+updated: 2026-12-09
 related: msrp-vs-secondary-market-prices, pappy-van-winkle-guide, buying-allocated-bourbon-the-right-way, blantons-single-barrel-guide
 sources:
 - BevNET: Van Winkle bourbon coming in November (2017) | https://www.bevnet.com/news/spirits/2017/van-winkle-bourbon-coming-november/
@@ -10,7 +10,7 @@ sources:
 - Buffalo Trace Distillery: Tasting and purchasing | https://www.buffalotracedistillery.com/visit-us/tasting-and-purchasing
 ---
 
-Whenever something is scarce and expensive, people try to profit from the gap. Allocated bourbon is no exception. This guide describes the common ways buyers get burned and the checks that reduce your risk. We cannot promise you will never be fooled, and we have no inside knowledge of specific fraud cases, so we stick to widely known patterns and basic caution.
+Whenever something is scarce and expensive, people try to profit from the gap. Allocated bourbon is no exception. This guide lists the common ways buyers get burned and the checks that cut the risk. No checklist makes a purchase safe, and we do not cover specific fraud cases. These are the established patterns.
 
 ## What the producers have said
 

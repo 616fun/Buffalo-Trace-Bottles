@@ -2,12 +2,15 @@
 title: Building a Relationship With Your Local Bottle Shop (and How Lotteries Work)
 description: Honest, practical advice on getting allocated bourbon from local stores: how drawings and raffles typically work, how to be a good customer, and what to avoid.
 order: 15
-updated: 2026-12-05
+updated: 2026-12-09
 related: allocated-unicorn-retail-bourbon-explained, msrp-vs-secondary-market-prices, buying-allocated-bourbon-the-right-way, scams-and-fake-bottles
 sources:
 - Montgomery County (MD) Alcohol Beverage Services: Highly Allocated Products | https://montgomerycountymd.gov/ABS/HAL/index-grid.html
 - Yahoo / Robb Report: 2024 Pappy Van Winkle collection | https://au.lifestyle.yahoo.com/buffalo-trace-just-dropped-2024-010000625.html
 - Buffalo Trace Distillery: Tasting and purchasing | https://www.buffalotracedistillery.com/visit-us/tasting-and-purchasing
+- Garden & Gun: The Weird Art of Scoring Allocated Bourbons | https://gardenandgun.com/the-weird-art-of-scoring-allocated-bourbons
+- Whisky Advocate: How to Find Rare Bourbon | https://whiskyadvocate.com/find-rare-bourbon
+- Pennsylvania Liquor Control Board: Limited-Release Lotteries | https://www.pa.gov/agencies/lcb/about-us/press-room/plcb-opens-entry-for-van-winkle--btac-limited-release-lotteries-
 ---
 
 Most allocated bourbon never reaches a shelf where anyone can just grab it. It goes to people on a list, in a drawing or in a conversation with the person who ordered it. If you want to buy bottles at the intended price rather than a resale price, the realistic path is through the stores that receive them. This guide explains how that world works and how to be a customer a store is glad to serve.
@@ -50,6 +53,12 @@ No trick substitutes for ordinary decency, but a few habits help:
 - **Do not enter a drawing with multiple identities.** That is cheating and stores monitor for it.
 - **Do not buy to flip.** Reselling allocated bottles at a markup is a quick way to be dropped from a store's list, and it may be illegal where you live. See [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/).
 - **Do not trust an unsolicited message promising a bottle.** If someone you do not know offers a rare bottle at a good price, see [Scams and fake bottles](/guides/scams-and-fake-bottles/).
+
+## How lopsided the odds are
+
+Reported numbers show why a drawing is a long shot, not a plan. Garden & Gun reported 64,353 Virginians entering a recent lottery for nine bottles of Pappy Van Winkle 23 Year. Whisky Advocate described a store lottery in which 700 people entered for 100 Buffalo Trace Antique Collection bottles, about one in seven. Pennsylvania's Liquor Control Board runs statewide Van Winkle and Antique Collection lotteries; in its announcements, winners are limited to one bottle per participant and are dropped from later drawings in the same lottery. Those figures are from different years and places, so read them as a range, not an average.
+
+The takeaway is to enter every free drawing you are eligible for, since entries cost nothing, and not to build a plan around winning one. The store relationship and the gift shop route are the parts you can control.
 
 ## Where the distillery gift shop fits
 
