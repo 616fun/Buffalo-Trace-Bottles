@@ -133,10 +133,17 @@ def main():
     ap.add_argument("--no-alert", action="store_true")
     ap.add_argument("--force-alert", action="store_true", help="send a test alert regardless of result")
     a = ap.parse_args()
-    today = datetime.datetime.now(ZoneInfo("America/Indiana/Indianapolis")).date().isoformat()
+    now = datetime.datetime.now(ZoneInfo("America/Indiana/Indianapolis"))
+    today = now.date().isoformat()
     try:
         html = fetch(a.site + "/")
         data = json.loads(fetch(a.site + "/data.json"))
+        # The daily pipeline runs ~7am-noon ET. GitHub can start this job at odd hours (a run
+        # at 2:19am ET failed on 2026-12-10 before the day's pipeline had run), so before 1pm
+        # ET yesterday's data.json is still healthy, not stale.
+        yesterday = (now.date() - datetime.timedelta(days=1)).isoformat()
+        if now.hour < 13 and data["meta"]["last_updated"] == yesterday:
+            today = yesterday
         problems = check(html, data, today)
     except Exception as exc:
         problems = [f"watchdog could not read the live site: {exc}"]
