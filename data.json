@@ -1,30 +1,30 @@
 {
   "meta": {
-    "last_updated": "2026-12-09",
-    "days_tracked": 272,
+    "last_updated": "2026-12-10",
+    "days_tracked": 273,
     "site_version": "1.0",
     "data_source": "https://www.buffalotracebottledrops.com",
     "prediction_accuracy": {
-      "total_days": 270,
-      "correct": 128,
+      "total_days": 271,
+      "correct": 129,
       "partial": 137,
       "incorrect": 2,
-      "binary_total": 1068,
-      "binary_correct": 873,
-      "binary_accuracy_pct": 81.7,
+      "binary_total": 1072,
+      "binary_correct": 877,
+      "binary_accuracy_pct": 81.8,
       "per_bottle": {
-        "blantons": 83.5,
-        "weller107": 73.8,
+        "blantons": 83.6,
+        "weller107": 73.9,
         "ehtaylor_sb": 96.6,
-        "eagle_rare": 73.0
+        "eagle_rare": 73.1
       }
     },
     "prices_as_of": "2026-03-18"
   },
   "today": {
-    "date": "2026-12-09",
-    "day_of_week": "Wednesday",
-    "last_site_update": "7:15am EST",
+    "date": "2026-12-10",
+    "day_of_week": "Thursday",
+    "last_site_update": "7:14am EST",
     "special_release": "Single Oak Rye Bourbon",
     "notes": "",
     "is_closure": false
@@ -34,7 +34,7 @@
       "name": "Blanton's Single Barrel",
       "key": "blantons",
       "available_today": 1,
-      "streak": 28,
+      "streak": 29,
       "streak_direction": "available",
       "overall_pct": 83.0,
       "rolling_10d_pct": 100.0,
@@ -42,7 +42,7 @@
       "avg_days_between_releases": 1.21,
       "prediction_tomorrow_pct": 86.0,
       "confidence": "High",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "prior_frequency": 0.63,
       "gift_shop_price": 74.99
     },
@@ -50,15 +50,15 @@
       "name": "Weller Antique 107",
       "key": "weller107",
       "available_today": 1,
-      "streak": 2,
+      "streak": 3,
       "streak_direction": "available",
       "overall_pct": 76.0,
       "rolling_10d_pct": 90.0,
       "rolling_30d_pct": 83.0,
       "avg_days_between_releases": 1.32,
-      "prediction_tomorrow_pct": 81.6,
+      "prediction_tomorrow_pct": 81.7,
       "confidence": "High",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "prior_frequency": 0.75,
       "gift_shop_price": 59.99
     },
@@ -66,15 +66,15 @@
       "name": "E.H. Taylor Small Batch",
       "key": "ehtaylor_sb",
       "available_today": 1,
-      "streak": 27,
+      "streak": 28,
       "streak_direction": "available",
       "overall_pct": 96.0,
       "rolling_10d_pct": 100.0,
       "rolling_30d_pct": 97.0,
       "avg_days_between_releases": 1.04,
-      "prediction_tomorrow_pct": 96.4,
+      "prediction_tomorrow_pct": 96.5,
       "confidence": "High",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "prior_frequency": 0.93,
       "gift_shop_price": 59.99
     },
@@ -82,13 +82,13 @@
       "name": "Eagle Rare 10 Year",
       "key": "eagle_rare",
       "available_today": 0,
-      "streak": 1,
+      "streak": 2,
       "streak_direction": "unavailable",
       "overall_pct": 27.0,
-      "rolling_10d_pct": 40.0,
+      "rolling_10d_pct": 30.0,
       "rolling_30d_pct": 30.0,
       "avg_days_between_releases": 3.75,
-      "prediction_tomorrow_pct": 28.8,
+      "prediction_tomorrow_pct": 28.7,
       "confidence": "High",
       "last_seen": "2026-12-08",
       "prior_frequency": 0.17,
@@ -2815,6 +2815,16 @@
       "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
+    },
+    {
+      "date": "2026-12-10",
+      "blantons": 1,
+      "weller107": 1,
+      "ehtaylor_sb": 1,
+      "eagle_rare": 0,
+      "special_release": "Single Oak Rye Bourbon",
+      "is_closure": false,
+      "notes": null
     }
   ],
   "special_releases_log": [
@@ -3094,9 +3104,10 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "date": "2026-11-27",
