@@ -2,7 +2,7 @@
 title: The W.L. Weller Lineup, From Special Reserve to Single Barrel
 description: A guide to the W.L. Weller wheated bourbons: Special Reserve, Antique 107, 12 Year, Full Proof, C.Y.P.B., Single Barrel and the Antique Collection's William Larue Weller.
 order: 4
-updated: 2026-12-05
+updated: 2026-12-09
 related: wheated-vs-rye-high-corn-bourbon, pappy-van-winkle-guide, buffalo-trace-antique-collection-guide, msrp-vs-secondary-market-prices
 sources:
 - Sazerac: W.L. Weller | https://sazerac.com/our-brands/sazerac-brands/w-l-weller-wheated-bourbon.html
@@ -43,6 +43,12 @@ One online retailer's guide describes Special Reserve, Antique 107 and 12 Year a
 ## The Pappy connection, explained carefully
 
 You will often hear that Weller is "poor man's Pappy." The accurate part is that both are wheated bourbons and that the Van Winkle line has been produced in partnership with Buffalo Trace since 2002. The overstated part is the implication that the two taste the same or that one is a stand-in for the other. Age, proof, barrel selection and blending all differ. Treat Weller as a good wheated bourbon in its own right and read our [Pappy Van Winkle guide](/guides/pappy-van-winkle-guide/) for what separates the lines.
+
+## What the tracker shows for Weller Antique 107
+
+Of the four rotating gift shop bottles, Weller Antique 107 is the one that changed most over the year. As of December 9, 2026 (270 open days), it was listed on 205 of them, or 76 percent. But before June 1 it was listed on 48 percent of days, and from June 1 on, 87 percent. Monthly shares ran from 37 percent in March and 41 percent in April up to 97 percent in June and 76 to 93 percent since.
+
+Its longest absences were six open days (March 23 to March 28, and May 24 to May 29). Its longest unbroken run was 29 days (June 22 to July 20). Tuesday is its weakest weekday at 62 percent, and Wednesday its strongest weekday at 85 percent, although Saturday and Sunday are close to that. We do not know why availability rose, and the distillery does not say. If you are comparing years, remember this is one retail counter over nine months and not a statement about stores near you.
 
 ## Choosing one
 

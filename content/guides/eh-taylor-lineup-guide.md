@@ -2,7 +2,7 @@
 title: Colonel E.H. Taylor Jr.: The Bottled-in-Bond Lineup Explained
 description: Who Colonel E.H. Taylor Jr. was, what bottled-in-bond means, and how Small Batch, Single Barrel, Barrel Proof, Straight Rye and the limited releases differ.
 order: 7
-updated: 2026-12-05
+updated: 2026-12-09
 related: single-barrel-small-batch-bottled-in-bond, buffalo-trace-antique-collection-guide, bourbon-glossary, msrp-vs-secondary-market-prices
 sources:
 - Sazerac: Colonel E.H. Taylor, Jr. collection | https://sazerac.com/our-brands/sazerac-brands/ehtaylor-bourbon-whiskey-collection.html
@@ -44,9 +44,11 @@ Beyond the core bottles, the line includes limited editions. Examples in trade c
 
 In 2025, E.H. Taylor Bottled-in-Bond joined the Buffalo Trace Antique Collection for the first time, a bottle reported at 15 years and four months old and made from Buffalo Trace's Mash Bill No. 1. That makes it a distinctly different thing from the everyday Small Batch, which coverage describes as typically being around six to eight years old. See our [BTAC guide](/guides/buffalo-trace-antique-collection-guide/).
 
-## What to expect from Small Batch
+## What the tracker shows for Small Batch
 
-Our tracker records E.H. Taylor Small Batch more consistently than any other bottle at the gift shop, and you can see the live history on the [E.H. Taylor Small Batch page](/eh-taylor-small-batch/). That does not make it easy to find elsewhere, since gift shop availability and store availability are separate things. At stores it is typically allocated.
+E.H. Taylor Small Batch is the most dependable bottle on the gift shop list. As of December 9, 2026, it was listed on 260 of 270 open days, or 96 percent. It was missing on only ten days, and none of them were back to back. The longest unbroken run was 143 days, from June 21 to November 10. The most recent miss was November 11.
+
+That does not make it easy to find elsewhere, since gift shop availability and store availability are separate things. At stores it is typically allocated, so a store that has it on the shelf is rarer than the gift shop list suggests. If you are planning a trip to Frankfort and want a bottle for sure, this is the one the record supports. Live numbers are on the [E.H. Taylor Small Batch page](/eh-taylor-small-batch/).
 
 ## How to approach buying
 

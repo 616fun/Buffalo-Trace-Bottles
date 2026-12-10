@@ -2,7 +2,7 @@
 title: Eagle Rare 10 Year: Why It Is the Hardest Gift Shop Bottle to Catch
 description: What Eagle Rare 10 Year is, how it differs from the other rotating gift shop bottles, what it costs at the distillery, and what the tracker shows about how often it appears.
 order: 8
-updated: 2026-12-05
+updated: 2026-12-09
 related: how-to-read-the-tracker, what-the-tracker-has-recorded, buffalo-trace-antique-collection-guide, msrp-vs-secondary-market-prices
 sources:
 - Buffalo Trace Distillery: Gift Shop Product Availability | https://www.buffalotracedistillery.com/product-availability
@@ -35,17 +35,32 @@ A few cautions about reading that number. It describes how often the bottle was 
 
 The tracker also logs the gift shop price it observes for each bottle, and displays it on each bottle page. Eagle Rare 10 Year was recorded at $43 in the tracker's most recent price check, dated March 18, 2026. That is months old, and prices can change, so confirm at the counter. The distillery's availability page did not list prices when we checked on December 5, 2026, so we have no newer official figure. Because that figure comes from the distillery itself, it is a better anchor than a random online listing when you judge what a store is charging. Our guide to [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) walks through the comparison.
 
-## Why it can feel harder than the others
+## When it shows up: the weekday pattern
 
-We can state the observation, though not the cause. The distillery says its supply is constantly short of demand and that it rations products based on production availability. Whether the lower listing rate for Eagle Rare reflects a smaller allocation to the gift shop, higher demand, or something else is not something the distillery publishes, and we will not guess. What the data says is simply that, since March 2026, it has been the bottle most often missing from the list.
+Of the four bottles, Eagle Rare is the only one where the day of the week changes the odds a lot. As of December 9, 2026 (270 open days), it had been listed on these shares of each weekday:
+
+| Day | Listed |
+|---|---|
+| Sunday | 15 of 38 |
+| Monday | 14 of 39 |
+| Tuesday | 16 of 39 |
+| Wednesday | 15 of 39 |
+| Thursday | 8 of 37 |
+| Friday | 4 of 39 |
+| Saturday | 1 of 39 |
+
+The pattern held in both halves of the record. Saturday had a single listing, on July 4. If your only free day is a Saturday, the tracker says Eagle Rare is very unlikely to be on the list.
+
+Two more facts shape a trip. It has never been listed more than three days in a row, and its longest absence was ten open days (March 26 to April 4). So it comes and goes quickly, and a miss on Tuesday says little about Wednesday. We do not know why the weekday split exists, and the distillery does not say. It is simply what the list has shown so far.
 
 ## Tips for hunting it
 
-1. **Check the same morning.** The distillery says availability is updated each morning and can change through the day, and it cannot tell you about a future date.
-2. **Do not drive for it alone.** Given how often it is not listed, make the trip worthwhile on other grounds: a tour, a tasting, and the other bottles. See [planning a visit](/guides/planning-a-buffalo-trace-visit/).
-3. **Remember the limit.** Buffalo Trace's availability page says rotating bottles are available one per person, per day, subject to availability, and that limits on the daily offerings vary with supply.
-4. **Watch for premiums.** If a store is asking several times the gift shop price, you are paying a resale premium for a bottle that costs a fraction of that at the distillery.
+1. **Plan around Sunday to Wednesday if Eagle Rare is the target.** Those four days account for 60 of its 73 listings.
+2. **Check the list the same morning.** The distillery says availability is updated each morning and can change through the day. A listing on the day before does not carry over.
+3. **Do not make it the only reason for the trip.** Even on its best days it is listed less than half the time. Pair it with a tour or tasting and the other three bottles.
+4. **Remember the limit.** Buffalo Trace's availability page says rotating bottles are one per person, per day, subject to availability.
+5. **Watch for premiums.** If a store asks several times the gift shop price, you are paying a resale premium. The [MSRP vs. secondary market](/guides/msrp-vs-secondary-market-prices/) guide shows how to compare.
 
 ## Is it worth it?
 
-If you like a fruit-and-oak style of bourbon at a gentle proof, Eagle Rare 10 Year is a respected bottle, and at the distillery's price it is a good deal for a ten-year-old whiskey. At several times that price, other whiskeys offer more for the money.
+At the distillery price it is one of the better-value ten-year-old bourbons you can buy, and the age statement lets you check that claim on the label. Reviewers describe a gentle, fruit-and-oak profile at 90 proof, which suits an easy pour more than a bold one. It is a respected bottle, not a mind-blowing one, and the hunt is harder than the whiskey justifies. At several times the gift shop price, skip it and spend the money on something you can find easily.
