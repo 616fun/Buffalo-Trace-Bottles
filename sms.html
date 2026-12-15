@@ -648,9 +648,10 @@
      Rendered hidden and revealed by JS, so a visitor without JS gets the
      page rather than a gate they cannot dismiss. */
   .agegate{position:fixed;inset:0;z-index:9000;display:flex;align-items:center;
-    justify-content:center;padding:20px;background:rgba(26,15,5,.72);
-    -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+    justify-content:center;padding:20px;background:#1a0f05}
   .agegate[hidden]{display:none}
+  .agegate .form-label{text-align:left}
+  .agegate .field-err{color:var(--red);font-size:.84rem;min-height:1.2em}
   .agegate-card{background:var(--surface);border-radius:var(--radius);
     box-shadow:var(--shadow-md);max-width:400px;width:100%;padding:28px 26px;text-align:center}
   .agegate-mark{font-size:2rem;line-height:1;margin-bottom:10px}
@@ -719,19 +720,51 @@
 <!-- Age gate. Markup first in the body so assistive tech meets it before the
      page content; `hidden` until JS decides whether it is needed. -->
 <div class="agegate" id="ageGate" role="dialog" aria-modal="true"
-     aria-labelledby="ageGateTitle" aria-describedby="ageGateBody" hidden>
+     aria-labelledby="ageGateTitle" aria-describedby="ageGateBody">
   <div class="agegate-card" id="ageGateCard">
     <div class="agegate-mark" aria-hidden="true">&#129347;</div>
-    <h2 id="ageGateTitle">Are you 21 or older?</h2>
+    <h2 id="ageGateTitle">Enter your date of birth</h2>
     <p id="ageGateBody">These text alerts cover alcohol availability at a licensed
-      distillery gift shop, so you have to be of legal drinking age in the US to sign up.</p>
-    <div class="agegate-actions">
-      <button type="button" class="agegate-yes" id="ageGateYes">Yes, I&rsquo;m 21 or older</button>
-      <button type="button" class="agegate-no" id="ageGateNo">No, I&rsquo;m not</button>
-    </div>
-    <p class="agegate-fine">You&rsquo;ll confirm your date of birth when you sign up.</p>
+      distillery gift shop. You must be 21 or older to view this page and sign up.</p>
+    <form id="ageGateForm" novalidate autocomplete="off">
+      <div class="dob-row">
+        <div class="field">
+          <label class="form-label" for="agMonth">Month</label>
+          <input class="form-input" type="text" id="agMonth" inputmode="numeric" maxlength="2"
+                 placeholder="MM" autocomplete="off" aria-describedby="agErr">
+        </div>
+        <div class="field">
+          <label class="form-label" for="agDay">Day</label>
+          <input class="form-input" type="text" id="agDay" inputmode="numeric" maxlength="2"
+                 placeholder="DD" autocomplete="off" aria-describedby="agErr">
+        </div>
+        <div class="field yr">
+          <label class="form-label" for="agYear">Year</label>
+          <input class="form-input" type="text" id="agYear" inputmode="numeric" maxlength="4"
+                 placeholder="YYYY" autocomplete="off" aria-describedby="agErr">
+        </div>
+      </div>
+      <p class="field-err" id="agErr" role="alert" style="margin:10px 0 0"></p>
+      <div class="agegate-actions" style="margin-top:16px">
+        <button type="submit" class="agegate-yes" id="ageGateSubmit">Enter</button>
+      </div>
+    </form>
+    <p class="agegate-fine">Used only to confirm you are 21 or older. It is not stored at this step. You&rsquo;ll confirm your date of birth again when you sign up.</p>
   </div>
 </div>
+<script>
+/* Hide the gate immediately for a visitor who already passed it recently.
+   The gate is visible in the markup by default, so a crawler or a visitor
+   without JavaScript sees it rather than the page. */
+(function () {
+  try {
+    var t = parseInt(window.localStorage.getItem('btbd_age_ok'), 10);
+    if (t && (Date.now() - t) < 30 * 24 * 60 * 60 * 1000) {
+      document.getElementById('ageGate').hidden = true;
+    }
+  } catch (e) {}
+})();
+</script>
 
 <!-- ── HEADER ── -->
 <header>
@@ -1456,74 +1489,104 @@
 </script>
 
 <script>
-/* Age gate behaviour. Deliberately small and dependency-free. */
+/* Age gate behaviour. Deliberately small and dependency-free.
+   The visitor enters a full date of birth (nothing pre-filled). Under 21 is
+   blocked and locked out for 24 hours on this browser. The date is checked
+   in the browser and never stored or sent; only a "passed" timestamp is kept.
+   The sign-up form asks for the date of birth again and the Worker
+   re-verifies it server-side. */
 (function () {
-  var KEY = 'btbd_age_ok';
+  var KEY = 'btbd_age_ok', BLOCK_KEY = 'btbd_age_blocked';
   var MAX_AGE_MS = 30 * 24 * 60 * 60 * 1000;   // re-ask monthly
+  var BLOCK_MS = 24 * 60 * 60 * 1000;
   var gate = document.getElementById('ageGate');
   if (!gate) return;
 
-  /* Storage can throw in private mode and can come back empty. Neither is an
-     error worth surfacing — we just ask again. */
-  function remembered() {
-    try {
-      var t = parseInt(window.localStorage.getItem(KEY), 10);
-      return !!t && (Date.now() - t) < MAX_AGE_MS;
-    } catch (e) { return false; }
+  function stamp(k) {
+    try { var t = parseInt(window.localStorage.getItem(k), 10); return t || 0; }
+    catch (e) { return 0; }
   }
-  function remember() {
-    try { window.localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+  function put(k) { try { window.localStorage.setItem(k, String(Date.now())); } catch (e) {} }
+
+  var blockedAt = stamp(BLOCK_KEY);
+  var blocked = blockedAt && (Date.now() - blockedAt) < BLOCK_MS;
+  if (!blocked && stamp(KEY) && (Date.now() - stamp(KEY)) < MAX_AGE_MS) { gate.hidden = true; return; }
+
+  /* While the gate is up, nothing behind it is reachable by keyboard or
+     screen reader, and it is opaque so nothing is visible either. */
+  var behind = [].filter.call(document.body.children, function (el) {
+    return el !== gate && el.tagName !== 'SCRIPT';
+  });
+  function lock(on) {
+    behind.forEach(function (el) {
+      if (on) el.setAttribute('inert', ''); else el.removeAttribute('inert');
+    });
+    document.body.style.overflow = on ? 'hidden' : '';
   }
-
-  if (remembered()) return;
-
-  var lastFocus = document.activeElement;
-  var scrollY = window.scrollY;
   gate.hidden = false;
-  document.body.style.overflow = 'hidden';
+  lock(true);
 
-  function focusables() {
-    return [].slice.call(gate.querySelectorAll('button, a[href]'))
-             .filter(function (el) { return el.offsetParent !== null; });
-  }
-  /* Keep Tab inside the dialog. Escape is NOT a dismissal here: this is a
-     gate, and letting Escape past it would make the gate decorative. */
+  var m = document.getElementById('agMonth'), d = document.getElementById('agDay'),
+      y = document.getElementById('agYear'), err = document.getElementById('agErr'),
+      f = document.getElementById('ageGateForm');
+
+  /* Escape is NOT a dismissal: this is a gate, not a dialog. Tab stays inside. */
   function onKey(e) {
     if (e.key === 'Escape') { e.preventDefault(); return; }
     if (e.key !== 'Tab') return;
-    var f = focusables();
-    if (!f.length) return;
-    var first = f[0], last = f[f.length - 1];
+    var els = [].slice.call(gate.querySelectorAll('input, button, a[href]'))
+                .filter(function (el) { return el.offsetParent !== null; });
+    if (!els.length) return;
+    var first = els[0], last = els[els.length - 1];
     if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
   document.addEventListener('keydown', onKey, true);
 
-  function close() {
-    document.removeEventListener('keydown', onKey, true);
-    gate.hidden = true;
-    document.body.style.overflow = '';
-    window.scrollTo(0, scrollY);
-    var target = document.getElementById('main-content') || document.querySelector('main') || document.body;
-    if (target) {
-      if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
-      try { target.focus({ preventScroll: true }); } catch (e) { target.focus(); }
-    } else if (lastFocus && lastFocus.focus) { lastFocus.focus(); }
+  function digits(el) { el.value = el.value.replace(/\D/g, ''); }
+  m.addEventListener('input', function () { digits(m); if (m.value.length === 2) d.focus(); });
+  d.addEventListener('input', function () { digits(d); if (d.value.length === 2) y.focus(); });
+  y.addEventListener('input', function () { digits(y); });
+
+  /* Exact-calendar age, UTC throughout (same rule as the sign-up form). */
+  function ageOn(yy, mm, dd, now) {
+    var born = new Date(Date.UTC(yy, mm - 1, dd));
+    if (born.getUTCFullYear() !== yy || born.getUTCMonth() !== mm - 1 || born.getUTCDate() !== dd) return null;
+    if (born.getTime() > now.getTime()) return null;
+    var age = now.getUTCFullYear() - yy;
+    var md = now.getUTCMonth() - (mm - 1);
+    if (md < 0 || (md === 0 && now.getUTCDate() < dd)) age--;
+    return age;
   }
 
-  document.getElementById('ageGateYes').addEventListener('click', function () {
-    remember(); close();
+  function fail(msg) { err.textContent = msg; }
+
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    fail('');
+    var mm = parseInt(m.value, 10), dd = parseInt(d.value, 10), yy = parseInt(y.value, 10);
+    if (!mm || !dd || !yy || y.value.length !== 4 || yy < 1900) {
+      fail('Enter your full date of birth: month, day and 4-digit year.');
+      return;
+    }
+    var age = ageOn(yy, mm, dd, new Date());
+    if (age === null) { fail('That is not a valid date. Check the month, day and year.'); return; }
+    if (age < 21) { put(BLOCK_KEY); under21(); return; }
+    try { window.localStorage.removeItem(BLOCK_KEY); } catch (x) {}
+    put(KEY);
+    document.removeEventListener('keydown', onKey, true);
+    gate.hidden = true;
+    lock(false);
+    window.scrollTo(0, 0);
+    var target = document.getElementById('main-content') || document.querySelector('main') || document.body;
+    if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+    try { target.focus({ preventScroll: true }); } catch (x) { target.focus(); }
   });
 
-  /* "No" used to swap the card for a message and stop there, with the scroll
-     lock and the Tab trap still on and a single link out. It read as a frozen
-     page. Say why, then take them back to the tracker on a timer they can see
-     — and release the locks first, so nothing is trapped while it counts. */
-  document.getElementById('ageGateNo').addEventListener('click', function () {
+  /* Under 21: say why, then send them back to the tracker on a visible timer. */
+  function under21() {
     document.removeEventListener('keydown', onKey, true);
-    document.body.style.overflow = '';
-
-    var SECONDS = 9;                       // long enough to read two sentences
+    var SECONDS = 9;
     var card = document.getElementById('ageGateCard');
     card.innerHTML =
       '<div class="agegate-mark" aria-hidden="true">&#128220;</div>' +
@@ -1534,27 +1597,21 @@
       'href="/">Back to the tracker</a></div>' +
       '<p class="agegate-fine" id="ageGateCount" role="status" aria-live="polite">' +
       'Returning in ' + SECONDS + ' seconds&hellip;</p>';
-
     var link = card.querySelector('a');
     if (link) link.focus();
-
-    /* location.replace, not assign: Back should not drop them onto the gate. */
-    var left = SECONDS;
-    var out  = document.getElementById('ageGateCount');
+    var left = SECONDS, out = document.getElementById('ageGateCount');
     var tick = setInterval(function () {
       left -= 1;
       if (left <= 0) {
         clearInterval(tick);
-        try { window.location.replace('/'); }
-        catch (e) { window.location.href = '/'; }
+        try { window.location.replace('/'); } catch (x) { window.location.href = '/'; }
         return;
       }
       if (out) out.textContent = 'Returning in ' + left + ' second' + (left === 1 ? '' : 's') + '\u2026';
     }, 1000);
-  });
+  }
 
-  var yes = document.getElementById('ageGateYes');
-  if (yes) yes.focus();
+  if (blocked) { under21(); } else { m.focus(); }
 })();
 </script>
 
