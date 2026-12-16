@@ -891,6 +891,10 @@
     </div>
     <div class="form-body">
 
+      <div class="success-msg" id="noConsentMsg" role="status" tabindex="-1">
+        <p>No text alerts selected</p>
+        <span>You didn't tick the consent box, so we saved nothing and will not text you. You can still read the free tracker anytime. To join the alert list, tick the box and submit again.</span>
+      </div>
       <div class="success-msg" id="successMsg">
         <p>✓ You're on the waitlist!</p>
         <span>We'll text you once when alerts go live, with the final price. Nothing is charged now, and you're free to pass. Standard message &amp; data rates apply.</span>
@@ -968,11 +972,12 @@
             </p>
           </div>
 
-          <!-- Consent checkbox — REQUIRED to join, and must NOT be pre-checked per CTIA/Twilio -->
+          <!-- Consent checkbox — OPTIONAL and unchecked by default. The form can be submitted without it;
+               in that case nothing is saved and no texts are ever sent (Twilio A2P rules 30923/30931). -->
           <div class="consent-block" id="consentBlock" style="position:relative;">
-            <span class="req-badge">REQUIRED</span>
+            <span class="req-badge">OPTIONAL</span>
             <label class="consent-label" for="consentCheck">
-              <input class="consent-check" type="checkbox" id="consentCheck" name="consent" required>
+              <input class="consent-check" type="checkbox" id="consentCheck" name="consent">
               <span class="consent-text">
                 By checking this box, I give <strong>616 Labs, LLC, doing business as Buffalo Trace Bottle Drops</strong> (buffalotracebottledrops.com), express
                 written consent to send me automated SMS text message alerts about Buffalo Trace bottle
@@ -982,7 +987,7 @@
               </span>
             </label>
             <p class="consent-note">
-              This box is required to join the alert list and must be selected by you — it cannot be pre-checked on your behalf. It is not a condition of using the tracker website.
+              This box is optional and unchecked: it must be selected by you and is never pre-checked on your behalf. Leave it unchecked and you can still submit this form; we will save nothing and send you no texts. Consent is not a condition of using the tracker website or of any purchase.
               To stop receiving messages at any time, reply <strong>STOP</strong> to any alert.
               For help, reply <strong>HELP</strong> or email
               <a href="mailto:brian@616labs.net">brian@616labs.net</a>.
@@ -1238,11 +1243,12 @@
 
   // Bump this whenever the consent wording below changes. Stored with every record
   // so you can always prove exactly what a given subscriber agreed to.
-  var CONSENT_VERSION = '2026-11-23';
+  var CONSENT_VERSION = '2026-12-15';
 
   var form    = document.getElementById('smsOptInForm');
   var banner  = document.getElementById('formError');
   var success = document.getElementById('successMsg');
+  var noConsentMsg = document.getElementById('noConsentMsg');
   var stack   = document.querySelector('.field-stack');
   var button  = form.querySelector('.btn-submit');
 
@@ -1330,6 +1336,7 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     clearErrors();
+    noConsentMsg.classList.remove('show');
 
     var firstEl = document.getElementById('firstName');
     var lastEl  = document.getElementById('lastName');
@@ -1340,6 +1347,15 @@
     var consentEl = document.getElementById('consentCheck');
     var consentBlock = document.getElementById('consentBlock');
     var dobBlock = document.getElementById('dobBlock');
+
+    // Consent is optional. Unchecked: the form still "submits" and succeeds, but
+    // nothing is stored, nothing is sent to the Worker, and no texts are ever sent.
+    if (!consentEl.checked) {
+      noConsentMsg.classList.add('show');
+      noConsentMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      try { noConsentMsg.focus({ preventScroll: true }); } catch (x) {}
+      return;
+    }
 
     var first = firstEl.value.trim();
     if (!first) {
@@ -1376,14 +1392,6 @@
         'You must be 21 or older to subscribe to this service.', 'dobErr');
       showBanner('You must be 21 years of age or older to receive these alerts.');
       return;
-    }
-
-    // --- express written consent: required to join the list ---
-    if (!consentEl.checked) {
-      consentBlock.classList.add('err');
-      showBanner('Please check the consent box. We cannot text you without your express ' +
-                 'written consent — this is a legal requirement, not a preference.');
-      consentEl.focus(); return;
     }
 
     // Snapshot of the exact wording the user agreed to, stored with the record.
@@ -1472,6 +1480,10 @@
     });
     el.addEventListener('blur', function () { el.value = formatPhone(el.value); });
   })();
+
+  document.getElementById('consentCheck').addEventListener('change', function () {
+    if (this.checked) noConsentMsg.classList.remove('show');
+  });
 
   // clear a field's error state as soon as the user edits it
   Array.prototype.forEach.call(form.querySelectorAll('input'), function (el) {
