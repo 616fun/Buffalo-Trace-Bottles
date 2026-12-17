@@ -63,10 +63,12 @@ def header_strings(data):
     """Exactly what renderToday() writes into #hdr-update / #hdr-days."""
     meta, today = data["meta"], data["today"]
     d = datetime.date.fromisoformat(meta["last_updated"])
-    # Time only since 2026-11-09: the date moved out of the header to make room
-    # for the Share label. MUST match the renderToday() repaint in index.html
-    # byte for byte, or the JS swap shifts the layout and CLS regresses.
-    upd = today.get("last_site_update") or f"{d:%b} {d.day}"
+    # Date + time ("Dec 17 · 7:35am EST"): a bare time can't reveal a stale page.
+    # MUST match the renderToday() repaint in index.html byte for byte, or the
+    # JS swap shifts the layout and CLS regresses.
+    date_s = f"{d:%b} {d.day}"
+    t = today.get("last_site_update")
+    upd = f"{date_s} \u00b7 {t}" if t else date_s
     n = meta["days_tracked"]
     days = f"{n} day{'' if n == 1 else 's'} tracked"
     return upd, days

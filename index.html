@@ -807,7 +807,7 @@
     <div class="hdr-right">
       <button class="hdr-share" id="share-btn-hdr" type="button" aria-label="Share this page"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span>Share</span></button>
       <div class="hdr-meta">
-        <div class="hdr-update" id="hdr-update"><!--bt:hdr-update-->7:35am EST<!--/bt:hdr-update--></div>
+        <div class="hdr-update" id="hdr-update"><!--bt:hdr-update-->Dec 17 · 7:35am EST<!--/bt:hdr-update--></div>
         <div class="hdr-days" id="hdr-days"><!--bt:hdr-days-->280 days tracked<!--/bt:hdr-days--></div>
       </div>
     </div>
@@ -1314,16 +1314,15 @@ function renderToday(data) {
 
   // Header meta
   const d = new Date(meta.last_updated+'T00:00:00');
-  /* Time only. The date moved out to make room for the Share label; the Today
-     hero below still states the data's own date in full, which is where a stale
-     day actually shows, and the stale-data banner fires independently of both.
-     Falls back to the date when no capture time is recorded.
+  /* Date + time ("Dec 17 · 7:35am EST"). A bare time can't reveal a stale page
+     (7:15am looks fine on any day), so the data's own date always leads.
+     Falls back to the date alone when no capture time is recorded.
      KEEP IN SYNC with header_strings() in scripts/build_home_static.py — the
      static string and this repaint must match byte for byte or the swap shifts
      the layout (CLS). */
+  const hdrDate = d.toLocaleDateString('en-US',{month:'short',day:'numeric'});
   document.getElementById('hdr-update').textContent =
-    today.last_site_update ||
-    d.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+    today.last_site_update ? (hdrDate+' \u00b7 '+today.last_site_update) : hdrDate;
   document.getElementById('hdr-days').textContent = meta.days_tracked+' day'+(meta.days_tracked!==1?'s':'')+' tracked';
 
   // Hero — normal vs. closure path
