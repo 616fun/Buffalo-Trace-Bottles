@@ -386,43 +386,6 @@ def extract_extras(html):
 # Main polling loop
 # ─────────────────────────────────────────────
 
-def _emit_provisional_capture(html, page_date, today, poll_count, stale_reason):
-    """
-    Emit a SUCCESS result captured from a page whose freshness stamp never
-    advanced to today. The pipeline records the day so we never miss one, but
-    the result is flagged stale_stamp=True so run_daily can alert for review.
-    """
-    # The stamp is stale by definition here, so its time belongs to a prior day.
-    # Never carry it into today's row: the header/FAQ would show yesterday's time
-    # as if it were today's. None -> header falls back to the date, FAQ omits it.
-    availability = parse_availability(html)
-    output = {
-        "success": True,
-        "date": today.isoformat(),
-        "last_site_update": None,
-        "stale_stamp": True,
-        "page_date": str(page_date) if page_date else "unknown",
-        "note": (f"Provisional capture — BT freshness stamp did not advance to "
-                 f"today ({stale_reason}). Live inventory captured as-is."),
-        "polls": poll_count,
-    }
-    output.update(availability)
-    output.update(extract_extras(html))
-    print(f"[scrape_availability] PROVISIONAL CAPTURE ({stale_reason}). "
-          f"Availability: {availability}", file=sys.stderr)
-    print(json.dumps(output))
-
-
-def _inventory_differs(avail, last_known):
-    """True if any of the 4 tracked bottles differs from the last recorded day."""
-    if not last_known:
-        return False
-    for k in ("blantons", "weller107", "ehtaylor_sb", "eagle_rare"):
-        if int(avail.get(k, 0) or 0) != int(last_known.get(k, 0) or 0):
-            return True
-    return False
-
-
 def _emit_fresh_capture(html, today, poll_count, note=None):
     """Emit a normal SUCCESS result from a page whose stamp shows today."""
     site_time = parse_time_from_page(html)
@@ -442,7 +405,7 @@ def _emit_fresh_capture(html, today, poll_count, note=None):
     print(json.dumps(output))
 
 
-def run(max_poll_minutes, dry_run=False, last_known=None):
+def run(max_poll_minutes, dry_run=False):
     """
     Poll until the page shows today's date, then return parsed availability.
     Outputs a single JSON object to stdout.
@@ -470,12 +433,6 @@ def run(max_poll_minutes, dry_run=False, last_known=None):
         }))
         return
 
-    # Remember the most recent successfully fetched page so that, if the
-    # freshness stamp never advances within the poll window, we can still
-    # capture live inventory provisionally instead of missing the day.
-    last_html = None
-    last_page_date = None
-
     for attempt in range(1, max_polls + 1):
         poll_count = attempt
         print(f"[scrape_availability] Poll {attempt}/{max_polls} at {datetime.datetime.now().strftime('%H:%M:%S')} ...", file=sys.stderr)
@@ -489,14 +446,6 @@ def run(max_poll_minutes, dry_run=False, last_known=None):
                 time.sleep(POLL_INTERVAL_SECONDS)
                 continue
             else:
-                # Final poll and still no page. If an earlier poll DID return a
-                # page, fall back to that (stale stamp) so we don't miss the
-                # day. Only hard-fail when we never fetched a page at all.
-                if last_html is not None:
-                    _emit_provisional_capture(
-                        last_html, last_page_date, today, poll_count,
-                        stale_reason=f"fetch error on final poll: {status}")
-                    return
                 print(json.dumps({
                     "success": False,
                     "reason": f"Fetch error after {poll_count} polls: {status}",
@@ -504,9 +453,7 @@ def run(max_poll_minutes, dry_run=False, last_known=None):
                 }))
                 return
 
-        last_html = html
         page_date = parse_date_from_page(html)
-        last_page_date = page_date
         print(f"[scrape_availability] Page date: {page_date}", file=sys.stderr)
 
         if page_date == today:
@@ -558,14 +505,19 @@ def run(max_poll_minutes, dry_run=False, last_known=None):
                 print(f"[scrape_availability] Page is stale (shows {page_date}). Waiting {POLL_INTERVAL_SECONDS//60} min...", file=sys.stderr)
                 time.sleep(POLL_INTERVAL_SECONDS)
             else:
-                # Unchanged through the entire window. Don't skip the day —
-                # record the last page provisionally and flag it for review.
+                # Window exhausted and the stamp never reached today. Do NOT
+                # record this page: it is a prior day's state. Fail so the
+                # pipeline writes no row and alerts; the day is corrected by
+                # hand once BT's page shows today's stamp.
                 print(f"[scrape_availability] Timed out after {max_poll_minutes} min. Page still "
-                      f"shows {page_date}. Capturing provisionally.", file=sys.stderr)
-                _emit_provisional_capture(
-                    html, page_date, today, poll_count,
-                    stale_reason=f"stamp never reached today in {max_poll_minutes}min poll; "
-                                 f"stamp stuck on {page_date}")
+                      f"shows {page_date}. Not recording.", file=sys.stderr)
+                print(json.dumps({
+                    "success": False,
+                    "reason": f"Site still stale after {max_poll_minutes}min poll "
+                              f"(stamp stuck on {page_date})",
+                    "page_date": str(page_date) if page_date else "unknown",
+                    "polls": poll_count
+                }))
                 return
 
 
@@ -588,27 +540,9 @@ def main():
         action="store_true",
         help="Skip actual fetch and return fake data (for testing)"
     )
-    parser.add_argument(
-        "--last-known",
-        type=str,
-        default=None,
-        help=("JSON of the last recorded day's availability "
-              '(e.g. \'{"date":"2026-06-07","blantons":1,"weller107":1,'
-              '"ehtaylor_sb":1,"eagle_rare":0}\'). When the freshness stamp is '
-              "stale but inventory already differs from this, capture early "
-              "instead of polling the full window.")
-    )
     args = parser.parse_args()
 
-    last_known = None
-    if args.last_known:
-        try:
-            last_known = json.loads(args.last_known)
-        except (json.JSONDecodeError, TypeError) as exc:
-            print(f"[scrape_availability] WARNING: could not parse --last-known "
-                  f"({exc}); proceeding without early-exit comparison.", file=sys.stderr)
-
-    run(args.max_poll_minutes, dry_run=args.dry_run, last_known=last_known)
+    run(args.max_poll_minutes, dry_run=args.dry_run)
 
 
 if __name__ == "__main__":

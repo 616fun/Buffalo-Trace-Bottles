@@ -1176,21 +1176,8 @@ def main() -> None:
     # Step 1 — Scrape availability
     # -----------------------------------------------------------------------
     log(f"\n=== Step 1: Scrape (max {args.max_poll_minutes} min) ===")
-    # Pass the last recorded day so the scraper can exit early if the freshness
-    # stamp is stale but inventory has already changed (stamp broken). If
-    # inventory is unchanged, the scraper polls the full window before
-    # defaulting to the prior-day result.
-    prev_day = _last_recorded_day()
     scrape_cmd = [sys.executable, str(SCRAPER_SCRIPT),
                   "--max-poll-minutes", str(args.max_poll_minutes)]
-    if prev_day:
-        scrape_cmd += ["--last-known", json.dumps({
-            "date": prev_day.get("date"),
-            "blantons": int(prev_day.get("blantons", 0) or 0),
-            "weller107": int(prev_day.get("weller107", 0) or 0),
-            "ehtaylor_sb": int(prev_day.get("ehtaylor_sb", 0) or 0),
-            "eagle_rare": int(prev_day.get("eagle_rare", 0) or 0),
-        })]
     try:
         result = subprocess.run(
             scrape_cmd,
@@ -1211,7 +1198,8 @@ def main() -> None:
         polls  = scrape_data.get("polls", 0)
         log(f"  Scrape failed: {reason} (polls={polls})")
         n_min = args.max_poll_minutes
-        msg = f"⚠️ BT {mon_dd}: Site still stale after {n_min}min poll. No row written today."
+        msg = (f"⚠️ BT {mon_dd}: Site still stale after {n_min}min poll. No row written today "
+               f"({reason}). Correct the day by hand once BT shows today's stamp.")
         send_failure_alert(msg)
         sys.exit(1)
 
@@ -1219,25 +1207,6 @@ def main() -> None:
     log(f"  Scrape OK — blantons={scrape_data['blantons']} weller107={scrape_data['weller107']} "
         f"ehtaylor_sb={scrape_data['ehtaylor_sb']} eagle_rare={scrape_data['eagle_rare']} "
         f"last_site_update={scrape_data.get('last_site_update')} polls={scrape_data.get('polls')}")
-
-    # Provisional capture — the scraper captured live inventory but BT's
-    # freshness stamp never advanced to today. Record the day anyway (so we
-    # never miss one), persist a note on the row, and fire a Pushover review
-    # alert. The rest of the pipeline runs normally.
-    if scrape_data.get("stale_stamp"):
-        page_date = scrape_data.get("page_date", "unknown")
-        diff_str = _availability_diff(_last_recorded_day(), scrape_data)
-        provisional_note = (f"PROVISIONAL — BT freshness stamp stale "
-                            f"(page showed {page_date}); inventory captured live.")
-        scrape_data["notes"] = provisional_note
-        log(f"  ⚠️ STALE STAMP — page stuck on {page_date}. Recording provisionally. {diff_str}")
-        if not dry_run:
-            pushover_send_safe(
-                "Buffalo Trace — Needs Review",
-                (f"⚠️ BT {mon_dd}: Provisional capture — BT stamp stuck on {page_date}. "
-                 f"Row recorded so the day isn't missed. {diff_str} "
-                 f"Please verify against the live site."),
-                priority=1)
 
     # -----------------------------------------------------------------------
     # Step 2 — Update tracker_data.json
