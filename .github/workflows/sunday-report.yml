@@ -2,9 +2,18 @@ name: Buffalo Trace Sunday Report
 
 # Primary trigger: repository_dispatch (type: sunday-report-trigger) fired by
 # the Claude dispatcher task at 8:00 AM EST — starts within seconds.
-# Backup trigger: cron at 7:00 AM EST (12:00 UTC) — fires 30–90 min late but
-# guarantees the run even if Claude is down. Gift shop opens 11am EST;
-# 240-min poll window covers 7:00 AM through 11:00 AM with buffer.
+# Backup triggers: three crons at 7:00, 8:30 and 10:00 AM EST (12:00, 13:30 and
+# 15:00 UTC). GitHub cron is unreliable (often 30–90 min late, sometimes skipped
+# entirely), so several staggered entries make sure the pipeline still runs when
+# Claude's dispatcher is down or its dispatch never lands. Gift shop opens 11am
+# EST: a 7:00 run's 240-min poll ends right at opening, so the later backups
+# (the 10:00 one polls until 2:00 PM) cover a late stamp update and retry a day
+# that failed with no row written.
+# Duplicate protection, two layers:
+#   1. Scheduled runs check tracker_data.json first and exit in seconds if
+#      today's row already exists (step "Skip scheduled backup ...").
+#   2. run_daily.py has its own idempotency guard for every trigger type, and the
+#      concurrency group below serialises overlapping runs.
 # Indiana stays on EST year-round — no DST adjustment needed.
 
 on:
@@ -12,6 +21,8 @@ on:
     types: [sunday-report-trigger]
   schedule:
     - cron: '0 12 * * 0'   # 12:00 UTC = 7:00 AM EST backup, Sunday only
+    - cron: '30 13 * * 0'  # 13:30 UTC = 8:30 AM EST backup
+    - cron: '0 15 * * 0'   # 15:00 UTC = 10:00 AM EST backup
   workflow_dispatch:
     inputs:
       dry_run:
@@ -44,15 +55,36 @@ jobs:
         with:
           persist-credentials: true
 
+      - name: Skip scheduled backup if today's report already completed
+        id: guard
+        if: github.event_name == 'schedule'
+        run: |
+          TODAY=$(TZ=America/Indiana/Indianapolis date +%F)
+          if python3 - "$TODAY" <<'PY'
+          import json, sys
+          rows = json.load(open("tracker_data.json")).get("daily_log", [])
+          sys.exit(0 if any(r.get("date") == sys.argv[1] for r in rows) else 1)
+          PY
+          then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Row for $TODAY already exists - today's report completed; skipping this backup run."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "No row for $TODAY yet - running the pipeline."
+          fi
+
       - name: Set up Python 3.11
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Install Python dependencies
+        if: steps.guard.outputs.skip != 'true'
         run: pip install requests pillow
 
       - name: Run Sunday report pipeline
+        if: steps.guard.outputs.skip != 'true'
         env:
           RESEND_API_KEY:       ${{ secrets.RESEND_API_KEY }}
           REPORT_FROM_EMAIL:    "Buffalo Trace Daily <drops@buffalotracebottledrops.com>"
