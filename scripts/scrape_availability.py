@@ -58,14 +58,6 @@ HEADERS = {
 
 POLL_INTERVAL_SECONDS = 600  # 10 minutes
 
-# Settle window (added 2026-12-16). BT updates the product blocks a few minutes
-# BEFORE it advances the "updated" stamp (seen 12/16: inventory flipped by 7:08,
-# stamp moved to 7:15). When inventory has changed but the stamp is still a
-# prior day, re-check on a short interval so we capture the finished update
-# instead of a half-written one, and only fall back to a provisional capture
-# (and its review alert) if the stamp never catches up.
-SETTLE_WINDOW_SECONDS = 900    # 15 minutes
-SETTLE_INTERVAL_SECONDS = 180  # 3 minutes
 
 # Bottle name → key mapping (matches CLAUDE.md schema)
 # Keys are checked against h4 text from page product blocks
@@ -450,40 +442,6 @@ def _emit_fresh_capture(html, today, poll_count, note=None):
     print(json.dumps(output))
 
 
-def _settle_then_emit(html, page_date, today, poll_count, prior_date):
-    """
-    Inventory changed but the stamp is still a prior day: BT is usually part
-    way through its morning update. Re-fetch every SETTLE_INTERVAL_SECONDS for
-    up to SETTLE_WINDOW_SECONDS. If the stamp reaches today, emit a normal
-    capture of that finished page (no provisional flag, no review alert).
-    Otherwise emit a provisional capture of the LATEST page fetched, so the
-    row carries any changes BT made during the window.
-    """
-    latest_html, latest_date = html, page_date
-    waited = 0
-    while waited < SETTLE_WINDOW_SECONDS:
-        time.sleep(SETTLE_INTERVAL_SECONDS)
-        waited += SETTLE_INTERVAL_SECONDS
-        poll_count += 1
-        print(f"[scrape_availability] Settle check {waited//60} min at "
-              f"{datetime.datetime.now().strftime('%H:%M:%S')} ...", file=sys.stderr)
-        new_html, status = fetch_page()
-        if new_html is None:
-            print(f"[scrape_availability] Settle fetch failed: {status}", file=sys.stderr)
-            continue
-        latest_html = new_html
-        latest_date = parse_date_from_page(new_html)
-        print(f"[scrape_availability] Page date: {latest_date}", file=sys.stderr)
-        if latest_date is not None and latest_date >= today:
-            print(f"[scrape_availability] Stamp caught up after {waited//60} min.", file=sys.stderr)
-            _emit_fresh_capture(latest_html, today, poll_count)
-            return
-    _emit_provisional_capture(
-        latest_html, latest_date, today, poll_count,
-        stale_reason=f"inventory changed vs {prior_date} but stamp still stuck on "
-                     f"{latest_date} after {SETTLE_WINDOW_SECONDS//60}-min settle window")
-
-
 def run(max_poll_minutes, dry_run=False, last_known=None):
     """
     Poll until the page shows today's date, then return parsed availability.
@@ -588,39 +546,25 @@ def run(max_poll_minutes, dry_run=False, last_known=None):
             return
 
         else:
-            # Stamp is stale (shows a prior day). Two cases:
-            #
-            #  (a) Inventory ALREADY differs from the last recorded day → the
-            #      stamp is broken but the data is genuinely new. Capture now
-            #      and exit early; no point burning the rest of the window.
-            #
-            #  (b) Inventory matches the last recorded day → we can't tell
-            #      "truly unchanged today" from "page not updated yet". Keep
-            #      polling the full window to give BT a chance to post a fresh
-            #      stamp. If it never does, default to the observed (prior-day)
-            #      inventory and record provisionally.
-            current_avail = parse_availability(html)
-            if _inventory_differs(current_avail, last_known):
-                prior_date = last_known.get("date", "prior day") if last_known else "prior day"
-                print(f"[scrape_availability] Inventory changed vs {prior_date} while stamp "
-                      f"stuck on {page_date} — BT likely mid-update. Settling up to "
-                      f"{SETTLE_WINDOW_SECONDS//60} min (every {SETTLE_INTERVAL_SECONDS//60} min) "
-                      f"for the stamp to catch up.", file=sys.stderr)
-                _settle_then_emit(html, page_date, today, poll_count, prior_date)
-                return
-
+            # Stamp is stale (shows a prior day). Never treat this page as
+            # today's data, even if its inventory differs from our last row:
+            # BT edits product blocks during the day without moving the stamp
+            # (e.g. a late restock or sell-out), so a "changed" stale page is
+            # usually yesterday's afternoon state, not this morning's. Seen
+            # 12/14–12/16: three provisional rows in a row, each recording the
+            # prior day's page; a visitor reported Eagle Rare listed on the
+            # wrong days. Keep polling until the stamp reaches today.
             if attempt < max_polls:
-                print(f"[scrape_availability] Page is stale (shows {page_date}) and inventory "
-                      f"unchanged vs prior day. Waiting {POLL_INTERVAL_SECONDS//60} min...", file=sys.stderr)
+                print(f"[scrape_availability] Page is stale (shows {page_date}). Waiting {POLL_INTERVAL_SECONDS//60} min...", file=sys.stderr)
                 time.sleep(POLL_INTERVAL_SECONDS)
             else:
                 # Unchanged through the entire window. Don't skip the day —
-                # default to the observed (== prior-day) inventory and flag it.
+                # record the last page provisionally and flag it for review.
                 print(f"[scrape_availability] Timed out after {max_poll_minutes} min. Page still "
-                      f"shows {page_date}, inventory unchanged. Capturing provisionally.", file=sys.stderr)
+                      f"shows {page_date}. Capturing provisionally.", file=sys.stderr)
                 _emit_provisional_capture(
                     html, page_date, today, poll_count,
-                    stale_reason=f"page unchanged through {max_poll_minutes}min poll; "
+                    stale_reason=f"stamp never reached today in {max_poll_minutes}min poll; "
                                  f"stamp stuck on {page_date}")
                 return
 
