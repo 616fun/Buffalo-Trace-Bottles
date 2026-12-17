@@ -3354,7 +3354,7 @@
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
       "special_release": "Single Oak Rye Bourbon",
-      "notes": "PROVISIONAL \u2014 BT freshness stamp stale (page showed 2026-12-13); inventory captured live.",
+      "notes": "CORRECTED 2026-12-16 \u2014 originally recorded from BT's 12/13-stamped page. Values now from the 12/14-stamped page (captured the morning of 12/15).",
       "last_site_update": null,
       "is_closure": false
     },
@@ -3364,10 +3364,10 @@
       "blantons": 1,
       "weller107": 1,
       "ehtaylor_sb": 1,
-      "eagle_rare": 0,
+      "eagle_rare": 1,
       "special_release": "Single Oak Rye Bourbon",
-      "notes": "PROVISIONAL \u2014 BT freshness stamp stale (page showed 2026-12-14); inventory captured live.",
-      "last_site_update": null,
+      "notes": "CORRECTED 2026-12-16 \u2014 originally recorded from BT's 12/14-stamped page. Values now from the 12/15 7:34am page (captured the morning of 12/16); Eagle Rare also confirmed by a visitor.",
+      "last_site_update": "7:34am EST",
       "is_closure": false
     },
     {
@@ -10290,10 +10290,11 @@
       "actual_bottles": [
         "blantons",
         "weller107",
-        "ehtaylor_sb"
+        "ehtaylor_sb",
+        "eagle_rare"
       ],
-      "correct": "Yes",
-      "result": "Correct",
+      "correct": "Partial",
+      "result": "Partial",
       "model_used": "Bayesian Markov",
       "notes": "",
       "missing_prediction": false
