@@ -307,7 +307,6 @@
     .bcs-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--amber),var(--amber2))}
     .bcs-fill-pred{background:linear-gradient(90deg,var(--green),var(--green2))}
     .bc-footer{display:flex;align-items:center;justify-content:space-between;padding-top:10px;border-top:1px solid var(--border)}
-    .bc-conf{font-size:.8125rem;color:var(--muted);background:var(--surface2);border:1px solid var(--border-s);padding:2px 7px;border-radius:6px}
     .bc-days{font-size:.8125rem;color:var(--muted)}
     .pct-high{color:var(--green)}
     .pct-mid{color:var(--amber-text)}
@@ -990,12 +989,6 @@
             today</strong>, so it is not a long-run average: the same bottle shows a
             different number depending on whether it is currently in stock.</dd>
 
-          <dt>Confidence</dt>
-          <dd>How much history the estimate rests on, <strong>not</strong> how likely it is
-            to be right. Under 15 observed day-to-day changes reads "Prior only", under 30
-            reads "Medium", and 30 or more reads "High". A high-confidence estimate can
-            still be wrong.</dd>
-
           <dt>Prediction accuracy</dt>
           <dd>Each day's prediction is written down <strong>before</strong> the next day's
             shelf is known, then scored against what actually appeared. A bottle counts as
@@ -1417,7 +1410,6 @@ function renderToday(data) {
           <div><div class="bcs-label">Avg Gap</div><div class="bcs-val">${b.avg_days_between_releases!==null?b.avg_days_between_releases.toFixed(1)+'d':'—'}</div></div>
         </div>
         <div class="bc-footer">
-          <span class="bc-conf">${b.confidence??'Early data'}</span>
           <span class="bc-days">${trackedDays}/${daysTracked} days tracked</span>
         </div>
       </div>`;
@@ -2073,7 +2065,7 @@ function renderBottles(data) {
             </div>
           </div>
           ${priceHTML}
-          <div style="font-size:.8125rem;color:var(--muted);text-align:center;margin-top:10px">${trackedDays} of ${openDays} open days available · ${b.confidence} confidence</div>
+          <div style="font-size:.8125rem;color:var(--muted);text-align:center;margin-top:10px">${trackedDays} of ${openDays} open days available</div>
         </div>
       </div>`;
   }).join('');
