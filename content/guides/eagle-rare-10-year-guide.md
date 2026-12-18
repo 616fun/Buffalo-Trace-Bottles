@@ -3,7 +3,7 @@ title: Eagle Rare 10 Year: Why It Is the Hardest Gift Shop Bottle to Catch
 description: What Eagle Rare 10 Year is, how it differs from the other rotating gift shop bottles, what it costs at the distillery, and what the tracker shows about how often it appears.
 order: 8
 updated: 2026-12-09
-related: how-to-read-the-tracker, what-the-tracker-has-recorded, buffalo-trace-antique-collection-guide, msrp-vs-secondary-market-prices
+related: how-to-read-the-tracker, what-the-tracker-has-recorded, how-predictable-is-the-gift-shop, buffalo-trace-antique-collection-guide, msrp-vs-secondary-market-prices
 sources:
 - Buffalo Trace Distillery: Gift Shop Product Availability | https://www.buffalotracedistillery.com/product-availability
 - Buffalo Trace Distillery: Tasting and purchasing | https://www.buffalotracedistillery.com/visit-us/tasting-and-purchasing

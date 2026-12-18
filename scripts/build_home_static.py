@@ -11,6 +11,7 @@ carries the same facts the JS will paint:
   <!--bt:hdr-update-->…<!--/bt:hdr-update-->   header "Oct 20 · 6:57am EST"
   <!--bt:hdr-days-->…<!--/bt:hdr-days-->       header "222 days tracked"
   <!--bt:live-answer-->…<!--/bt:live-answer--> "What is Buffalo Trace selling today?" answer
+  <!--bt:bottle-table-->…<!--/bt:bottle-table-->  per-bottle status table (today, streak, share of days listed)
   FAQPage JSON-LD answer for the same question (kept identical in wording)
 
 The header strings are byte-for-byte what renderToday() produces, so the JS
@@ -120,6 +121,53 @@ def live_answer(data):
     return h, t
 
 
+def bottle_table(data):
+    """Static HTML table of each bottle's status and record (no JS needed).
+
+    Same numbers the JS bottle grid derives from INLINE_DATA (streak, overall %,
+    rolling 30-day %, tomorrow's chance). Rendered into the raw HTML so a crawler
+    that never runs JS still sees the tracker's per-bottle facts.
+    """
+    today, bottles, meta = data["today"], data["bottles"], data["meta"]
+    closed = bool(today.get("is_closure")) or (today.get("notes") or "").startswith("Gift shop closed")
+
+    def f1(v):
+        # One decimal, like the JS grid's fmtPct(x, 1).
+        return f"{float(v):.1f}%" if v is not None else "n/a"
+
+    def f0(v):
+        # Whole percent, rounded half up, like the JS Math.round() on tomorrow's chance.
+        return f"{int(float(v) + 0.5)}%" if v is not None else "n/a"
+
+    rows = []
+    for b in bottles:
+        name = html.escape(b["name"], quote=False)
+        if b["key"] in BOTTLE_LINKS:
+            name = f'<a href="{BOTTLE_LINKS[b["key"]]}">{name}</a>'
+        if closed:
+            state = "Closed"
+        else:
+            state = "Listed" if b.get("available_today") == 1 else "Not listed"
+        n = b.get("streak")
+        streak = "n/a"
+        if n is not None:
+            streak = f"{n} day{'' if n == 1 else 's'} {'listed' if b.get('streak_direction') == 'available' else 'not listed'}"
+        rows.append(
+            f"<tr><th scope=\"row\">{name}</th><td>{state}</td><td>{streak}</td>"
+            f"<td>{f1(b.get('overall_pct'))}</td><td>{f1(b.get('rolling_30d_pct'))}</td>"
+            f"<td>{f0(b.get('prediction_tomorrow_pct'))}</td></tr>"
+        )
+    days = meta["days_tracked"]
+    asof = _nice_date(meta["last_updated"])
+    return (
+        f"<table class=\"qa-table\"><caption>Status and record of each tracked bottle as of {asof}, "
+        f"from {days} days of tracking (closure days excluded from the percentages)</caption>"
+        "<thead><tr><th scope=\"col\">Bottle</th><th scope=\"col\">Today</th><th scope=\"col\">Current streak</th>"
+        "<th scope=\"col\">Listed, all open days</th><th scope=\"col\">Listed, last 30 days</th>"
+        "<th scope=\"col\">Chance tomorrow</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>"
+    )
+
+
 def _nice_date(iso):
     d = datetime.date.fromisoformat(iso)
     return f"{d.strftime('%B')} {d.day}, {d.year}"
@@ -166,6 +214,7 @@ def refresh_home_static(index_path: Path, data: dict) -> bool:
     out = _swap(src, "hdr-update", html.escape(upd, quote=False))
     out = _swap(out, "hdr-days", html.escape(days, quote=False))
     out = _swap(out, "live-answer", ans_html)
+    out = _swap(out, "bottle-table", bottle_table(data))
     nice = _nice_date(data["meta"]["last_updated"])
     for nm in ("today", "analytics", "calendar", "bottles"):
         out = _swap(out, f"note-{nm}", nice)

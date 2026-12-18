@@ -1,0 +1,8 @@
+# GitHub Pages (Jekyll) publishes every file in the repo root unless excluded.
+# Keep pipeline sources and the raw tracker file off the public site.
+exclude:
+  - tracker_data.json
+  - scripts
+  - content
+  - README.md
+  - .github

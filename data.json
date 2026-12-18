@@ -25,7 +25,6 @@
     "date": "2026-12-18",
     "day_of_week": "Friday",
     "last_site_update": "7:20am EST",
-    "special_release": "Single Oak Rye Bourbon",
     "notes": "",
     "is_closure": false
   },
@@ -102,7 +101,6 @@
       "weller107": 0,
       "ehtaylor_sb": 0,
       "eagle_rare": 1,
-      "special_release": "E.H. Taylor Straight Rye",
       "is_closure": false,
       "notes": null
     },
@@ -112,7 +110,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -122,7 +119,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -132,7 +128,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -142,7 +137,6 @@
       "weller107": 1,
       "ehtaylor_sb": 0,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -152,7 +146,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -162,7 +155,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -172,7 +164,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -182,7 +173,6 @@
       "weller107": 1,
       "ehtaylor_sb": 0,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -192,7 +182,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -202,7 +191,6 @@
       "weller107": 0,
       "ehtaylor_sb": 0,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -212,7 +200,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -222,7 +209,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -232,7 +218,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -242,7 +227,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -252,7 +236,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -262,7 +245,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -272,7 +254,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -282,7 +263,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -292,7 +272,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -302,7 +281,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -312,7 +290,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -322,7 +299,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -332,7 +308,6 @@
       "weller107": 0,
       "ehtaylor_sb": 0,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": true,
       "notes": "Easter Sunday"
     },
@@ -342,7 +317,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -352,7 +326,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -362,7 +335,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -372,7 +344,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -382,7 +353,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Sazerac Rye Full Proof",
       "is_closure": false,
       "notes": null
     },
@@ -392,7 +362,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -402,7 +371,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -412,7 +380,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -422,7 +389,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -432,7 +398,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -442,7 +407,6 @@
       "weller107": 1,
       "ehtaylor_sb": 0,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -452,7 +416,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -462,7 +425,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -472,7 +434,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -482,7 +443,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -492,7 +452,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -502,7 +461,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -512,7 +470,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -522,7 +479,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -532,7 +488,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -542,7 +497,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -552,7 +506,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -562,7 +515,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -572,7 +524,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -582,7 +533,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Blanton's Sazerac Barrel Select (375mL commemorative)",
       "is_closure": false,
       "notes": null
     },
@@ -592,7 +542,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -602,7 +551,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -612,7 +560,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -622,7 +569,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -632,7 +578,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -642,7 +587,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -652,7 +596,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -662,7 +605,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -672,7 +614,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -682,7 +623,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -692,7 +632,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -702,7 +641,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -712,7 +650,6 @@
       "weller107": 1,
       "ehtaylor_sb": 0,
       "eagle_rare": 0,
-      "special_release": "E.H. Taylor Four Grain",
       "is_closure": false,
       "notes": null
     },
@@ -722,7 +659,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -732,7 +668,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -742,7 +677,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -752,7 +686,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -762,7 +695,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -772,7 +704,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -782,7 +713,6 @@
       "weller107": 1,
       "ehtaylor_sb": 0,
       "eagle_rare": 0,
-      "special_release": "E.H. Taylor Four Grain",
       "is_closure": false,
       "notes": null
     },
@@ -792,7 +722,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -802,7 +731,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -812,7 +740,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -822,7 +749,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -832,7 +758,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -842,7 +767,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -852,7 +776,6 @@
       "weller107": 0,
       "ehtaylor_sb": 0,
       "eagle_rare": 0,
-      "special_release": "E.H. Taylor Four Grain",
       "is_closure": false,
       "notes": null
     },
@@ -862,7 +785,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Weller C.Y.P.B.",
       "is_closure": false,
       "notes": null
     },
@@ -872,7 +794,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -882,7 +803,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -892,7 +812,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -902,7 +821,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -912,7 +830,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -922,7 +839,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -932,7 +848,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Stagg",
       "is_closure": false,
       "notes": null
     },
@@ -942,7 +857,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -952,7 +866,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -962,7 +875,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -972,7 +884,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -982,7 +893,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -992,7 +902,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Stagg",
       "is_closure": false,
       "notes": null
     },
@@ -1002,7 +911,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1012,7 +920,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1022,7 +929,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1032,7 +938,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Weller 12 Year",
       "is_closure": false,
       "notes": null
     },
@@ -1042,7 +947,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1052,7 +956,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1062,7 +965,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1072,7 +974,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1082,7 +983,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1092,7 +992,6 @@
       "weller107": 1,
       "ehtaylor_sb": 0,
       "eagle_rare": 0,
-      "special_release": "Weller C.Y.P.B.",
       "is_closure": false,
       "notes": null
     },
@@ -1102,7 +1001,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Blanton's 375mL",
       "is_closure": false,
       "notes": null
     },
@@ -1112,7 +1010,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1122,7 +1019,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1132,7 +1028,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1142,7 +1037,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1152,7 +1046,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1162,7 +1055,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1172,7 +1064,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1182,7 +1073,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1192,7 +1082,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1202,7 +1091,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1212,7 +1100,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1222,7 +1109,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1232,7 +1118,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1242,7 +1127,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1252,7 +1136,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1262,7 +1145,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1272,7 +1154,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1282,7 +1163,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Weller Single Barrel",
       "is_closure": false,
       "notes": null
     },
@@ -1292,7 +1172,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1302,7 +1181,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1312,7 +1190,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1322,7 +1199,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1332,7 +1208,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1342,7 +1217,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1352,7 +1226,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1362,7 +1235,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Sazerac Rye Full Proof",
       "is_closure": false,
       "notes": null
     },
@@ -1372,7 +1244,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1382,7 +1253,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1392,7 +1262,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1402,7 +1271,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Weller C.Y.P.B.",
       "is_closure": false,
       "notes": null
     },
@@ -1412,7 +1280,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1422,7 +1289,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": false,
       "notes": null
     },
@@ -1432,7 +1298,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1442,7 +1307,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1452,7 +1316,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1462,7 +1325,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1472,7 +1334,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1482,7 +1343,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1492,7 +1352,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1502,7 +1361,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1512,7 +1370,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1522,7 +1379,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1532,7 +1388,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1542,7 +1397,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1552,7 +1406,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1562,7 +1415,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1572,7 +1424,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1582,7 +1433,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1592,7 +1442,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1602,7 +1451,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1612,7 +1460,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1622,7 +1469,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1632,7 +1478,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1642,7 +1487,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1652,7 +1496,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1662,7 +1505,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1672,7 +1514,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1682,7 +1523,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1692,7 +1532,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1702,7 +1541,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1712,7 +1550,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1722,7 +1559,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1732,7 +1568,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1742,7 +1577,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1752,7 +1586,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1762,7 +1595,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1772,7 +1604,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1782,7 +1613,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1792,7 +1622,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1802,7 +1631,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1812,7 +1640,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1822,7 +1649,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1832,7 +1658,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1842,7 +1667,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1852,7 +1676,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1862,7 +1685,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1872,7 +1694,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1882,7 +1703,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1892,7 +1712,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1902,7 +1721,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1912,7 +1730,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1922,7 +1739,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1932,7 +1748,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1942,7 +1757,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1952,7 +1766,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1962,7 +1775,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1972,7 +1784,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1982,7 +1793,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -1992,7 +1802,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2002,7 +1811,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2012,7 +1820,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2022,7 +1829,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2032,7 +1838,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2042,7 +1847,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2052,7 +1856,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2062,7 +1865,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2072,7 +1874,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2082,7 +1883,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2092,7 +1892,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2102,7 +1901,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2112,7 +1910,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2122,7 +1919,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2132,7 +1928,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2142,7 +1937,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2152,7 +1946,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2162,7 +1955,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2172,7 +1964,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2182,7 +1973,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2192,7 +1982,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2202,7 +1991,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2212,7 +2000,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2222,7 +2009,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2232,7 +2018,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2242,7 +2027,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2252,7 +2036,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2262,7 +2045,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2272,7 +2054,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2282,7 +2063,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2292,7 +2072,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2302,7 +2081,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2312,7 +2090,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2322,7 +2099,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2332,7 +2108,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2342,7 +2117,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2352,7 +2126,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon, Sazerac Rye Full Proof",
       "is_closure": false,
       "notes": null
     },
@@ -2362,7 +2135,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon, Sazerac Rye Full Proof",
       "is_closure": false,
       "notes": null
     },
@@ -2372,7 +2144,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon, Sazerac Rye Full Proof",
       "is_closure": false,
       "notes": null
     },
@@ -2382,7 +2153,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2392,7 +2162,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2402,7 +2171,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2412,7 +2180,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2422,7 +2189,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2432,7 +2198,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2442,7 +2207,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2452,7 +2216,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2462,7 +2225,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2472,7 +2234,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2482,7 +2243,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2492,7 +2252,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2502,7 +2261,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2512,7 +2270,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2522,7 +2279,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2532,7 +2288,6 @@
       "weller107": 0,
       "ehtaylor_sb": 0,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2542,7 +2297,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2552,7 +2306,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2562,7 +2315,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2572,7 +2324,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2582,7 +2333,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2592,7 +2342,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2602,7 +2351,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2612,7 +2360,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2622,7 +2369,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2632,7 +2378,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2642,7 +2387,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2652,7 +2396,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2662,7 +2405,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2672,7 +2414,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2682,7 +2423,6 @@
       "weller107": 0,
       "ehtaylor_sb": 0,
       "eagle_rare": 0,
-      "special_release": null,
       "is_closure": true,
       "notes": "Thanksgiving Day"
     },
@@ -2692,7 +2432,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Old Fashioned Mountain Corn, our new 10 Year Old Bottled in Bond Kentucky Straight Corn Whiskey will be available, Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2702,7 +2441,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2712,7 +2450,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2722,7 +2459,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Old Fashioned Mountain Corn, our new 10 Year Old Bottled in Bond Kentucky Straight Corn Whiskey is available, Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2732,7 +2468,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2742,7 +2477,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2752,7 +2486,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2762,7 +2495,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2772,7 +2504,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2782,7 +2513,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2792,7 +2522,6 @@
       "weller107": 0,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2802,7 +2531,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2812,7 +2540,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2822,7 +2549,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2832,7 +2558,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2842,7 +2567,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2852,7 +2576,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2862,7 +2585,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2872,7 +2594,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 1,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2882,7 +2603,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2892,7 +2612,6 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
     },
@@ -2902,314 +2621,8 @@
       "weller107": 1,
       "ehtaylor_sb": 1,
       "eagle_rare": 0,
-      "special_release": "Single Oak Rye Bourbon",
       "is_closure": false,
       "notes": null
-    }
-  ],
-  "special_releases_log": [
-    {
-      "date": "2026-03-13",
-      "name": "E.H. Taylor Straight Rye"
-    },
-    {
-      "date": "2026-04-08",
-      "name": "Single Oak Rye Bourbon",
-      "price": 74.99,
-      "source": "wayback_bt_events_feed",
-      "announcement": "New Single Oak Rye Bourbon will be available in the gift shop for $74.99. *While supplies last. Limit one bottle per person, per day.",
-      "notes": "Initial release; BT posted 'UPDATE: SOLD OUT' on 2026-04-10"
-    },
-    {
-      "date": "2026-04-10",
-      "name": "Sazerac Rye Full Proof",
-      "source": "wayback_bt_events_feed",
-      "announcement": "Sazerac Rye Full Proof is available. *While supplies last. Limit one bottle per person, per day.",
-      "notes": "Announcement window observed 2026-04-10 through 2026-04-18"
-    },
-    {
-      "date": "2026-04-30",
-      "name": "Blanton's Sazerac Barrel Select (375mL commemorative)",
-      "source": "wayback_bt_events_feed",
-      "announcement": "A commemorative 375mL Sazerac Barrel Select bottle of Blanton's is available. *While supplies last. Limit one bottle per person."
-    },
-    {
-      "date": "2026-05-11",
-      "name": "Single Oak Rye Bourbon",
-      "source": "wayback_bt_events_feed",
-      "announcement": "Single Oak Rye Bourbon is available. *While supplies last. Limit one bottle per person, per 90 days.",
-      "notes": "Second window; also observed 2026-05-19"
-    },
-    {
-      "date": "2026-05-13",
-      "name": "E.H. Taylor Four Grain"
-    },
-    {
-      "date": "2026-05-20",
-      "name": "E.H. Taylor Four Grain"
-    },
-    {
-      "date": "2026-05-27",
-      "name": "E.H. Taylor Four Grain"
-    },
-    {
-      "date": "2026-05-28",
-      "name": "Weller C.Y.P.B."
-    },
-    {
-      "date": "2026-06-04",
-      "name": "Stagg",
-      "notes": "Corrected 2026-07-24: Stagg (formerly Stagg Jr.), not George T. Stagg"
-    },
-    {
-      "date": "2026-06-10",
-      "name": "Stagg",
-      "notes": "Corrected 2026-07-24: Stagg (formerly Stagg Jr.), not George T. Stagg"
-    },
-    {
-      "date": "2026-06-14",
-      "name": "Weller 12 Year",
-      "source": "reddit_report",
-      "announcement": "First-hand r/bourbon trip report: visited BT on National Bourbon Day (Jun 14); \"We even lucked into some Weller 12 around 3:30 without dealing with the huge morning line.\" https://www.reddit.com/r/bourbon/comments/1uic063/",
-      "notes": "National Bourbon Day drop. Found via Reddit scraper smoke test 2026-07-24."
-    },
-    {
-      "date": "2026-06-20",
-      "name": "Weller C.Y.P.B.",
-      "source": "brian_report",
-      "notes": "Father's Day weekend drop (Jun 20-21). Not announced in BT events feed; no archive coverage of that week."
-    },
-    {
-      "date": "2026-06-21",
-      "name": "Blanton's 375mL",
-      "source": "brian_report",
-      "notes": "Father's Day (Sun Jun 21) drop, per Brian 2026-07-24 \u2014 special drops ran the entire Father's Day weekend (see also Weller C.Y.P.B., Jun 20). Not announced in BT events feed; June archive blind spot."
-    },
-    {
-      "date": "2026-07-09",
-      "name": "Weller Single Barrel",
-      "source": "brian_report",
-      "notes": "Confirmed by Brian 2026-07-24. Not announced in BT events feed; no Reddit corroboration found in reachable feeds (r/bourbon + r/whiskey top-100/month had no Jul 9 gift-shop posts; r/whiskeybuds unreachable during check)."
-    },
-    {
-      "date": "2026-07-10",
-      "name": "Single Oak Rye Bourbon",
-      "source": "bt_events_feed",
-      "announcement": "Single Oak Rye Bourbon is available. $74.99, 375mL. *Limit one bottle per person, per day. While supplies last.",
-      "price": 74.99,
-      "notes": "Sighting days = dates the BT feed listed it (live obs Jul 10, Wayback Jul 17-19, live Jul 24). Days between are unobserved \u2014 availability may have been intermittent.",
-      "last_seen": "2026-10-15",
-      "seen_dates": [
-        "2026-07-10",
-        "2026-07-17",
-        "2026-07-18",
-        "2026-07-19",
-        "2026-07-24",
-        "2026-07-25",
-        "2026-07-26",
-        "2026-07-27",
-        "2026-07-28",
-        "2026-07-29",
-        "2026-07-30",
-        "2026-07-31",
-        "2026-08-01",
-        "2026-08-02",
-        "2026-08-03",
-        "2026-08-04",
-        "2026-08-05",
-        "2026-08-06",
-        "2026-08-07",
-        "2026-08-08",
-        "2026-08-09",
-        "2026-08-10",
-        "2026-08-11",
-        "2026-08-12",
-        "2026-08-13",
-        "2026-08-14",
-        "2026-08-15",
-        "2026-08-16",
-        "2026-08-17",
-        "2026-08-18",
-        "2026-08-19",
-        "2026-08-20",
-        "2026-08-21",
-        "2026-08-22",
-        "2026-08-23",
-        "2026-08-24",
-        "2026-08-25",
-        "2026-08-26",
-        "2026-08-27",
-        "2026-08-28",
-        "2026-08-29",
-        "2026-08-30",
-        "2026-08-31",
-        "2026-09-01",
-        "2026-09-02",
-        "2026-09-03",
-        "2026-09-04",
-        "2026-09-05",
-        "2026-09-06",
-        "2026-09-07",
-        "2026-09-08",
-        "2026-09-09",
-        "2026-09-10",
-        "2026-09-11",
-        "2026-09-12",
-        "2026-09-13",
-        "2026-09-14",
-        "2026-09-15",
-        "2026-09-16",
-        "2026-09-17",
-        "2026-09-18",
-        "2026-09-19",
-        "2026-09-20",
-        "2026-09-21",
-        "2026-09-22",
-        "2026-09-23",
-        "2026-09-24",
-        "2026-09-25",
-        "2026-09-26",
-        "2026-09-27",
-        "2026-09-28",
-        "2026-09-29",
-        "2026-09-30",
-        "2026-10-01",
-        "2026-10-02",
-        "2026-10-03",
-        "2026-10-04",
-        "2026-10-05",
-        "2026-10-06",
-        "2026-10-07",
-        "2026-10-08",
-        "2026-10-09",
-        "2026-10-10",
-        "2026-10-11",
-        "2026-10-12",
-        "2026-10-13",
-        "2026-10-14",
-        "2026-10-15"
-      ]
-    },
-    {
-      "date": "2026-07-17",
-      "name": "Sazerac Rye Full Proof",
-      "source": "wayback_bt_events_feed",
-      "announcement": "Sazerac Rye Full Proof is available. *Limit one bottle per person, per day. While supplies last.",
-      "notes": "Second window"
-    },
-    {
-      "date": "2026-07-21",
-      "name": "Weller C.Y.P.B.",
-      "source": "brian_report",
-      "notes": "Dropped alongside Single Oak on Jul 21, per Brian."
-    },
-    {
-      "date": "2026-10-19",
-      "name": "Single Oak Rye Bourbon",
-      "source": "bt_events_feed",
-      "announcement": "Single Oak Rye Bourbon is available. *Limit one bottle per person, per day. While supplies last.",
-      "seen_dates": [
-        "2026-10-16",
-        "2026-10-17",
-        "2026-10-18",
-        "2026-10-19",
-        "2026-10-20",
-        "2026-10-21",
-        "2026-10-22",
-        "2026-10-23",
-        "2026-10-24",
-        "2026-10-25",
-        "2026-10-26",
-        "2026-10-27",
-        "2026-10-28",
-        "2026-10-29",
-        "2026-10-30",
-        "2026-10-31",
-        "2026-11-01",
-        "2026-11-02",
-        "2026-11-03",
-        "2026-11-04",
-        "2026-11-05",
-        "2026-11-06",
-        "2026-11-07",
-        "2026-11-08",
-        "2026-11-09",
-        "2026-11-10",
-        "2026-11-11",
-        "2026-11-12",
-        "2026-11-13",
-        "2026-11-14",
-        "2026-11-15",
-        "2026-11-16",
-        "2026-11-17"
-      ],
-      "last_seen": "2026-11-17"
-    },
-    {
-      "date": "2026-10-23",
-      "name": "Sazerac Rye Full Proof",
-      "source": "bt_events_feed",
-      "announcement": "Single Oak Rye Bourbon is available. *Limit one bottle per person, per day. While supplies last. Sazerac Rye Full Proof is available. *Limit one bottle per person, per day. While supplies last.",
-      "seen_dates": [
-        "2026-10-23",
-        "2026-10-24",
-        "2026-10-25",
-        "2026-10-26"
-      ],
-      "last_seen": "2026-10-26"
-    },
-    {
-      "date": "2026-11-23",
-      "name": "Single Oak Rye Bourbon",
-      "source": "bt_events_feed",
-      "announcement": "Single Oak Rye Bourbon is available. *Limit one bottle per person, per day.",
-      "seen_dates": [
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-21",
-        "2026-11-22",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18"
-      ],
-      "last_seen": "2026-12-18"
-    },
-    {
-      "date": "2026-11-27",
-      "name": "Old Fashioned Mountain Corn , our new 10 Year Old Bottled in Bond Kentucky Straight Corn Whiskey will be available",
-      "source": "bt_events_feed",
-      "announcement": "Old Fashioned Mountain Corn , our new 10 Year Old Bottled in Bond Kentucky Straight Corn Whiskey will be available. The 750ml bottle is $34.99. We expect supplies to last through Sunday, but availability is not guaranteed. One per person. Blanton&#8217;s, Weller Antique 107 and E.H. Taylor Small Bat",
-      "price": 34.99
-    },
-    {
-      "date": "2026-11-30",
-      "name": "Old Fashioned Mountain Corn , our new 10 Year Old Bottled in Bond Kentucky Straight Corn Whiskey is available",
-      "source": "bt_events_feed",
-      "announcement": "Old Fashioned Mountain Corn , our new 10 Year Old Bottled in Bond Kentucky Straight Corn Whiskey is available. The 750ml bottle is $34.99. *Limit one bottle per person, per day.",
-      "price": 34.99
     }
   ]
 }

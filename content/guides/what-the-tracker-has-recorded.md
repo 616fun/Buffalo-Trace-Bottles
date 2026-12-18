@@ -3,7 +3,7 @@ title: What the Tracker Has Recorded Since March 2026
 description: A dated snapshot of what 266 open days of Buffalo Trace gift shop listings show: how often each bottle appears, how many bottles are listed per day, and how patterns differ by weekday and month.
 order: 10
 updated: 2026-12-05
-related: how-to-read-the-tracker, eagle-rare-10-year-guide, release-calendar-and-seasonal-patterns, planning-a-buffalo-trace-visit
+related: how-predictable-is-the-gift-shop, how-to-read-the-tracker, eagle-rare-10-year-guide, release-calendar-and-seasonal-patterns, planning-a-buffalo-trace-visit
 sources:
 - Buffalo Trace Distillery: Gift Shop Product Availability | https://www.buffalotracedistillery.com/product-availability
 ---

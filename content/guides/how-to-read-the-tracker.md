@@ -3,7 +3,7 @@ title: How to Read the Bottle Drop Tracker: Every Number Explained
 description: What each figure on the Buffalo Trace Bottle Drops tracker means, how tomorrow's forecast is built, how accurate it has been, and what it cannot tell you.
 order: 9
 updated: 2026-12-05
-related: what-the-tracker-has-recorded, how-buffalo-trace-bottle-drops-work, eagle-rare-10-year-guide, planning-a-buffalo-trace-visit
+related: what-the-tracker-has-recorded, how-predictable-is-the-gift-shop, how-buffalo-trace-bottle-drops-work, eagle-rare-10-year-guide, planning-a-buffalo-trace-visit
 sources:
 - Buffalo Trace Distillery: Gift Shop Product Availability | https://www.buffalotracedistillery.com/product-availability
 ---

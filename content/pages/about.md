@@ -1,11 +1,22 @@
 ---
 title: About Buffalo Trace Bottle Drops
 description: Who runs Buffalo Trace Bottle Drops, why the tracker exists, where its data comes from, how it is funded, and how we handle corrections.
-updated: 2026-12-05
+updated: 2026-12-18
 related: how-to-read-the-tracker, how-buffalo-trace-bottle-drops-work, what-the-tracker-has-recorded
 ---
 
 Buffalo Trace Bottle Drops is an independent website that records which bottles the Buffalo Trace Distillery gift shop lists as available each morning, keeps a dated history of those listings, and explains how allocated bourbon works. It exists to answer one question people ask every day: *Is it worth the drive today?*
+
+## At a glance
+
+| | |
+|---|---|
+| **Operator** | 616 Labs, LLC, an Indiana limited liability company, doing business as Buffalo Trace Bottle Drops |
+| **Based in** | Indianapolis, Indiana |
+| **Tracking since** | March 13, 2026, with one reading every morning |
+| **Source of the data** | The distillery's own public gift shop availability page |
+| **Contact** | [brian@616labs.net](mailto:brian@616labs.net) or the [contact page](/contact/) |
+| **Affiliation** | None with Buffalo Trace Distillery or Sazerac Company, Inc. |
 
 ## Who runs it
 
@@ -15,9 +26,16 @@ We would rather be plain about this than dress it up. We are an independent trac
 
 ## Why it exists
 
-The distillery posts its gift shop availability on its own website, but only for the current day, and the page does not keep a history. A bottle can be listed one morning and missing the next, and there is no way to see how often that has happened. We started recording the page every morning on March 13, 2026, so that patterns (and the absence of patterns) could be seen over time. That record is now more than 260 open days long, and it is the basis for the statistics, the calendar and the forecasts on the [tracker](/).
+The distillery posts its gift shop availability on its own website, but only for the current day, and the page does not keep a history. A bottle can be listed one morning and missing the next, and there is no way to see how often that has happened. We started recording the page every morning on March 13, 2026, so that patterns (and the absence of patterns) could be seen over time. That record now runs for nine months, and it is the basis for the statistics, the calendar and the forecasts on the [tracker](/).
 
 The guides on this site grew from the same idea. Questions that come up again and again, such as how limits work, what a fair price looks like and how to avoid scams, deserve an honest, sourced answer in one place.
+
+## How the record is kept
+
+- **One reading a day.** An automated job reads the distillery's availability page each morning, saves what it finds with the date, and rebuilds the tracker from the saved history.
+- **We do not fill gaps with guesses.** A day with no usable reading is left out of the statistics instead of being estimated.
+- **Closed days are not counted as misses.** When the gift shop is closed (for example Easter and Thanksgiving), that day is left out of the statistics, so a closure never looks like a bottle disappearing.
+- **Forecasts are scored in public.** Each day's forecast is saved before the result is known and later marked right or wrong. The overall accuracy and how it is calculated are on the tracker and explained in [how to read the tracker](/guides/how-to-read-the-tracker/).
 
 ## Where the information comes from
 
