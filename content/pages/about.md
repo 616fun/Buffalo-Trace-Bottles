@@ -26,7 +26,7 @@ We would rather be plain about this than dress it up. We are an independent trac
 
 ## Why it exists
 
-The distillery posts its gift shop availability on its own website, but only for the current day, and the page does not keep a history. A bottle can be listed one morning and missing the next, and there is no way to see how often that has happened. We started recording the page every morning on March 13, 2026, so that patterns (and the absence of patterns) could be seen over time. That record now runs for nine months, and it is the basis for the statistics, the calendar and the forecasts on the [tracker](/).
+The distillery posts its gift shop availability on its own website, but only for the current day, and the page does not keep a history. A bottle can be listed one morning and missing the next, and there is no way to see how often that has happened. We started recording the page every morning on March 13, 2026, so that patterns (and the absence of patterns) could be seen over time. That record has been kept every morning since, and it is the basis for the statistics, the calendar and the forecasts on the [tracker](/).
 
 The guides on this site grew from the same idea. Questions that come up again and again, such as how limits work, what a fair price looks like and how to avoid scams, deserve an honest, sourced answer in one place.
 
