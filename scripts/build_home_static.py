@@ -42,7 +42,7 @@ BOTTLE_LINKS = {
 }
 
 LIVE_QUESTION = "What is Buffalo Trace selling today?"
-SCHEDULE_SENTENCE = "We check every morning from 7am EST (8am on Sundays)."
+SCHEDULE_SENTENCE = "I check every morning from 7am EST (8am on Sundays)."
 
 
 def log(msg):

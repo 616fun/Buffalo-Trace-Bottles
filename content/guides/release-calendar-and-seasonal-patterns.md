@@ -13,31 +13,31 @@ sources:
 - Buffalo Trace Distillery: Gift Shop and Visitor Center | https://www.buffalotracedistillery.com/visit-us/gift-shop-visitor-center/
 ---
 
-A release calendar is the thing every bourbon hunter wants, and almost nobody can honestly provide one. Distillery announcements are public, but the moment a bottle shows up on a specific store's shelf is not. This guide lays out what is documented, what is only a tendency, and what we decline to claim.
+A release calendar is the thing every bourbon hunter wants, and almost nobody can honestly provide one. Distillery announcements are public, but the moment a bottle shows up on a specific store's shelf is not. This guide lays out what is documented, what is only a tendency, and what I decline to claim.
 
 ## What is documented: annual announcements
 
-**Buffalo Trace Antique Collection.** The distillery announced the 2025 collection on October 8, 2025, according to the press release as published by Breaking Bourbon. The 2026 collection's press release was dated November 18, 2026. So in the two years we checked, the announcement fell in the fall, but it moved by about six weeks. Announcement dates are not arrival dates. After an announcement, bottles travel through distributors and reach stores at different times in different states, and some stores run drawings before bottles are even on the shelf. See our [BTAC guide](/guides/buffalo-trace-antique-collection-guide/).
+**Buffalo Trace Antique Collection.** The distillery announced the 2025 collection on October 8, 2025, according to the press release as published by Breaking Bourbon. The 2026 collection's press release was dated November 18, 2026. So in the two years I checked, the announcement fell in the fall, but it moved by about six weeks. Announcement dates are not arrival dates. After an announcement, bottles travel through distributors and reach stores at different times in different states, and some stores run drawings before bottles are even on the shelf. See my [BTAC guide](/guides/buffalo-trace-antique-collection-guide/).
 
-**Van Winkle and Pappy.** Trade coverage has described this line as a fall release for years. A 2019 report said it comes out every fall, coverage of the 2025 lineup said it was set to drop in September, and a 2017 report had it arriving in November. "Autumn" is a safe description. A specific date is not, and we are not going to give one. See our [Pappy guide](/guides/pappy-van-winkle-guide/).
+**Van Winkle and Pappy.** Trade coverage has described this line as a fall release for years. A 2019 report said it comes out every fall, coverage of the 2025 lineup said it was set to drop in September, and a 2017 report had it arriving in November. "Autumn" is a safe description. A specific date is not, and I am not going to give one. See my [Pappy guide](/guides/pappy-van-winkle-guide/).
 
 ## What is documented: gift shop closures
 
-The distillery lists its closures: Easter Sunday, Independence Day, Thanksgiving Day, Christmas Eve, Christmas Day and New Year's Day. It can also change hours for special events on individual days. Our tracker's calendar marks the closures it has recorded; as of December 5, 2026 those were Easter Sunday and Thanksgiving Day, since tracking began on March 13. Check the distillery's own pages for the coming year's schedule.
+The distillery lists its closures: Easter Sunday, Independence Day, Thanksgiving Day, Christmas Eve, Christmas Day and New Year's Day. It can also change hours for special events on individual days. My tracker's calendar marks the closures it has recorded; as of December 5, 2026 those were Easter Sunday and Thanksgiving Day, since tracking began on March 13. Check the distillery's own pages for the coming year's schedule.
 
 ## What is a tendency, not a rule: drop-watch days
 
-Our calendar flags a handful of dates it calls drop-watch days around bourbon-themed occasions: Derby Day, Mother's Day, National Bourbon Day on June 14 and Father's Day. We flag them because our own records for 2026 showed special releases around some of those dates. We cannot show that every such day will produce one, and the distillery does not announce them in advance. Treat the flag as a reminder to check that morning, not as a forecast. Two years of data would let us say more.
+My calendar flags a handful of dates it calls drop-watch days around bourbon-themed occasions: Derby Day, Mother's Day, National Bourbon Day on June 14 and Father's Day. I flag them because my own records for 2026 showed special releases around some of those dates. I cannot show that every such day will produce one, and the distillery does not announce them in advance. Treat the flag as a reminder to check that morning, not as a forecast. Two years of data would let me say more.
 
 ## What the daily record says about seasons
 
-In 2026 we saw some bottles listed much more often in later months than in the spring. Blanton's was listed on 62 percent of open days in April and 97 percent in November, for example. We have only one year of data, and that period includes the tracker's own early weeks, so we cannot separate a seasonal pattern from a one-time change. The full numbers are in [what the tracker has recorded](/guides/what-the-tracker-has-recorded/). Until we have a second year to compare, "seasonal" is a hypothesis, not a finding.
+In 2026 I saw some bottles listed much more often in later months than in the spring. Blanton's was listed on 62 percent of open days in April and 97 percent in November, for example. I have only one year of data, and that period includes the tracker's own early weeks, so I cannot separate a seasonal pattern from a one-time change. The full numbers are in [what the tracker has recorded](/guides/what-the-tracker-has-recorded/). Until I have a second year to compare, "seasonal" is a hypothesis, not a finding.
 
-## What we will not tell you
+## What I will not tell you
 
 - **A date that "the next drop" will happen.** The distillery says it cannot give availability for a future date.
 - **An arrival date for your store.** Distribution varies by state and distributor.
-- **A claim that a given weekday is best.** Our data shows differences by weekday, but the sample is small and the cause unknown. See the weekday table in our data summary.
+- **A claim that a given weekday is best.** My data shows differences by weekday, but the sample is small and the cause unknown. See the weekday table in my data summary.
 
 ## How to build your own calendar
 

@@ -26,7 +26,7 @@ PAGES = {
     "blantons": {
         "key": "blantons",
         "know": """<p>Blanton's Original Single Barrel is bottled at 93 proof and carries no age statement. Each bottle comes from a single barrel, so the barrel number on the label tells you which one you have and two bottles can taste different. At the distillery it is one of the rotating gift shop bottles. Buffalo Trace's own purchasing page limits most brands other than Buffalo Trace bourbon to one per visitor every three calendar months, so one trip will not supply a stockpile.</p>
-  <p>If a seller quotes a price far above the gift shop price shown here, that is almost certainly a resale price rather than a retail one. Our guide covers the bottle, the stopper letters and what to check before you buy.</p>""",
+  <p>If a seller quotes a price far above the gift shop price shown here, that is almost certainly a resale price rather than a retail one. My guide covers the bottle, the stopper letters and what to check before you buy.</p>""",
         "guides": [("/guides/blantons-single-barrel-guide/","Blanton's Single Barrel: what it is and what to expect"),("/guides/msrp-vs-secondary-market-prices/","MSRP vs. secondary market prices"),("/guides/scams-and-fake-bottles/","Scams and fake bottles")],
         "h1": "Blanton's Single Barrel",
         "series": "Blanton's",
@@ -39,8 +39,8 @@ PAGES = {
     },
     "weller-antique-107": {
         "key": "weller107",
-        "know": """<p>Weller Antique 107 is a wheated bourbon bottled at 107 proof with no age statement. It belongs to a family that also includes Special Reserve, 12 Year, Full Proof, C.Y.P.B. and Single Barrel. This page follows Antique 107 only; other Weller bottles that appear at the gift shop are noted in our records but are not forecast.</p>
-  <p>People often compare Weller with the Van Winkle bourbons because both are wheated and the Van Winkle line is produced in partnership with Buffalo Trace. They are different products, and our Weller guide explains how the bottles in the family differ.</p>""",
+        "know": """<p>Weller Antique 107 is a wheated bourbon bottled at 107 proof with no age statement. It belongs to a family that also includes Special Reserve, 12 Year, Full Proof, C.Y.P.B. and Single Barrel. This page follows Antique 107 only; other Weller bottles that appear at the gift shop are noted in my records but are not forecast.</p>
+  <p>People often compare Weller with the Van Winkle bourbons because both are wheated and the Van Winkle line is produced in partnership with Buffalo Trace. They are different products, and my Weller guide explains how the bottles in the family differ.</p>""",
         "guides": [("/guides/weller-bourbon-lineup-guide/","The W.L. Weller lineup, from Special Reserve to Single Barrel"),("/guides/wheated-vs-rye-high-corn-bourbon/","Wheated vs. rye-forward bourbon"),("/guides/pappy-van-winkle-guide/","Pappy Van Winkle and the Van Winkle lineup")],
         "h1": "Weller Antique 107",
         "series": "W.L. Weller",
@@ -53,8 +53,8 @@ PAGES = {
     },
     "eh-taylor-small-batch": {
         "key": "ehtaylor_sb",
-        "know": """<p>Colonel E.H. Taylor, Jr. Small Batch is bottled in bond, which means one distillation season, one distillery, at least four years in a federally bonded warehouse and exactly 100 proof. It is one of the rotating gift shop bottles, and on our records it has been the one listed most often. That says something about the distillery's gift shop; it says nothing about the bottle at your local store, where it is typically allocated.</p>
-  <p>The wider E.H. Taylor line includes Single Barrel, Barrel Proof, Straight Rye and limited releases. Our guide explains what separates them and what the bottled-in-bond label does and does not guarantee.</p>""",
+        "know": """<p>Colonel E.H. Taylor, Jr. Small Batch is bottled in bond, which means one distillation season, one distillery, at least four years in a federally bonded warehouse and exactly 100 proof. It is one of the rotating gift shop bottles, and on my records it has been the one listed most often. That says something about the distillery's gift shop; it says nothing about the bottle at your local store, where it is typically allocated.</p>
+  <p>The wider E.H. Taylor line includes Single Barrel, Barrel Proof, Straight Rye and limited releases. My guide explains what separates them and what the bottled-in-bond label does and does not guarantee.</p>""",
         "guides": [("/guides/eh-taylor-lineup-guide/","Colonel E.H. Taylor Jr.: the bottled-in-bond lineup explained"),("/guides/single-barrel-small-batch-bottled-in-bond/","What bourbon labels mean"),("/guides/msrp-vs-secondary-market-prices/","MSRP vs. secondary market prices")],
         "h1": "E.H. Taylor Small Batch",
         "series": "E.H. Taylor, Jr.",
@@ -66,8 +66,8 @@ PAGES = {
     },
     "eagle-rare": {
         "key": "eagle_rare",
-        "know": """<p>Eagle Rare 10 Year is a Kentucky straight bourbon with a ten-year age statement, bottled at 90 proof. It was long marketed as a single barrel bourbon, but reviewers and retailers report that the wording was dropped from the standard label when bottling moved to an automated line. Of the four bottles we track, it has been listed on the fewest days since March 2026.</p>
-  <p>Because it is listed less often, a trip planned around Eagle Rare alone carries more risk than one planned around other bottles. Our Eagle Rare guide and our data summary set out what the record shows.</p>""",
+        "know": """<p>Eagle Rare 10 Year is a Kentucky straight bourbon with a ten-year age statement, bottled at 90 proof. It was long marketed as a single barrel bourbon, but reviewers and retailers report that the wording was dropped from the standard label when bottling moved to an automated line. Of the four bottles I track, it has been listed on the fewest days since March 2026.</p>
+  <p>Because it is listed less often, a trip planned around Eagle Rare alone carries more risk than one planned around other bottles. My Eagle Rare guide and my data summary set out what the record shows.</p>""",
         "guides": [("/guides/eagle-rare-10-year-guide/","Eagle Rare 10 Year: why it is the hardest gift shop bottle to catch"),("/guides/what-the-tracker-has-recorded/","What the tracker has recorded since March 2026"),("/guides/planning-a-buffalo-trace-visit/","Planning a visit to the Buffalo Trace gift shop")],
         "h1": "Eagle Rare 10 Year",
         "series": "Eagle Rare",
@@ -145,7 +145,7 @@ def build_page(slug, cfg, data):
     last_seen = fmt_date(b["last_seen"]) if b.get("last_seen") else None
     prices_as_of = meta.get("prices_as_of")
     price_note = (f"The gift shop price shown above was last verified on {fmt_date(prices_as_of)}. "
-                  f"The distillery's availability page no longer lists prices, so we have no newer official figure; confirm at the counter.") if (price and prices_as_of) else ""
+                  f"The distillery's availability page no longer lists prices, so I have no newer official figure; confirm at the counter.") if (price and prices_as_of) else ""
     record_html = (
         f"<p>Since tracking began on March 13, 2026, {cfg['h1']} was listed on {days_avail} of "
         f"{len(open_days)} open days ({b['overall_pct']:.0f}%). "
@@ -156,9 +156,9 @@ def build_page(slug, cfg, data):
     know_html = cfg["know"]
     guides_html = "".join(f'<li><a href="{h}">{l}</a></li>' for h, l in cfg["guides"])
     data_note = f"""<h2>About the data on this page</h2>
-  <p style="color:var(--text2)"><strong>Source.</strong> Everything here comes from the Gift Shop Product Availability page on the Buffalo Trace Distillery website. We read it once each morning, starting at 7am Eastern (8am on Sundays), and rebuild this page after each read. <strong>Last updated {updated}.</strong></p>
+  <p style="color:var(--text2)"><strong>Source.</strong> Everything here comes from the Gift Shop Product Availability page on the Buffalo Trace Distillery website. I read it once each morning, starting at 7am Eastern (8am on Sundays), and rebuild this page after each read. <strong>Last updated {updated}.</strong></p>
   <p style="color:var(--text2)"><strong>What "available" means.</strong> The bottle was listed on that morning's page. The distillery says availability can change during the day and is not guaranteed, so a listing is not a reservation. Closure days are left out of the percentages so a holiday does not look like a shortage.</p>
-  <p style="color:var(--text2)"><strong>The forecast.</strong> Tomorrow's figure is a statistical estimate built from the day-to-day changes we have recorded. It is not inside information, and the distillery does not publish future availability. {price_note} The full method is explained in <a href="/guides/how-to-read-the-tracker/">how to read the tracker</a>.</p>"""
+  <p style="color:var(--text2)"><strong>The forecast.</strong> Tomorrow's figure is a statistical estimate built from the day-to-day changes I have recorded. It is not inside information, and the distillery does not publish future availability. {price_note} The full method is explained in <a href="/guides/how-to-read-the-tracker/">how to read the tracker</a>.</p>"""
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -241,7 +241,7 @@ footer a{{color:var(--text2)}}
   <h2>What to know about {cfg['h1']}</h2>
   <div style="color:var(--text2)">{know_html}</div>
 
-  <h2>What our records show</h2>
+  <h2>What my records show</h2>
   <div style="color:var(--text2)">{record_html}</div>
 
   {data_note}

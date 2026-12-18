@@ -27,16 +27,16 @@ In traditional bourbon, rye is the second grain. Rye contributes spice, a pepper
 
 A wheated bourbon replaces rye with wheat as the secondary grain. Wheat tends to produce a softer, rounder and sweeter profile, often described with words like bread, butterscotch, caramel and honey. Not every wheated bourbon tastes the same, because proof, age and barrel selection matter as much as the grain, but the style is generally described as gentler on the palate.
 
-This is the style behind Weller. Whisky Advocate describes the 2025 William Larue Weller as made from Buffalo Trace's sole wheated bourbon mash bill, which tells you the distillery has one wheated recipe and uses it for the Weller family. Breaking Bourbon notes that the Weller brand began under the Stitzel-Weller Distilling Company and is now made at Buffalo Trace. The Van Winkle bourbons are also wheated, which is part of why the two are compared; see our [Pappy guide](/guides/pappy-van-winkle-guide/) and [Weller guide](/guides/weller-bourbon-lineup-guide/).
+This is the style behind Weller. Whisky Advocate describes the 2025 William Larue Weller as made from Buffalo Trace's sole wheated bourbon mash bill, which tells you the distillery has one wheated recipe and uses it for the Weller family. Breaking Bourbon notes that the Weller brand began under the Stitzel-Weller Distilling Company and is now made at Buffalo Trace. The Van Winkle bourbons are also wheated, which is part of why the two are compared; see my [Pappy guide](/guides/pappy-van-winkle-guide/) and [Weller guide](/guides/weller-bourbon-lineup-guide/).
 
 ## Where the four tracked bottles fit
 
-| Bottle | Style | What we can say |
+| Bottle | Style | What I can say |
 |---|---|---|
 | Weller Antique 107 | Wheated | Described by reviewers and producers as a wheated bourbon at 107 proof. |
-| Eagle Rare 10 Year | Rye-secondary | A retailer describes it as using Buffalo Trace's Mash Bill No. 1. We have not found an official percentage. |
-| Blanton's Single Barrel | Rye-secondary | One trade writer describes a rye-based mash bill, but we did not find an official figure. |
-| E.H. Taylor Small Batch | Rye-secondary | The 2025 Antique Collection bottle was reported as using Mash Bill No. 1; the Small Batch recipe is not published in the sources we checked. |
+| Eagle Rare 10 Year | Rye-secondary | A retailer describes it as using Buffalo Trace's Mash Bill No. 1. I have not found an official percentage. |
+| Blanton's Single Barrel | Rye-secondary | One trade writer describes a rye-based mash bill, but I did not find an official figure. |
+| E.H. Taylor Small Batch | Rye-secondary | The 2025 Antique Collection bottle was reported as using Mash Bill No. 1; the Small Batch recipe is not published in the sources I checked. |
 
 Treat the last three rows as the broad category only. Buffalo Trace has more than one non-wheated mash bill and publishes few percentages, so "rye-secondary" here means "not wheated," not a specific recipe.
 

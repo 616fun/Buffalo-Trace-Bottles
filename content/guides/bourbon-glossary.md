@@ -11,7 +11,7 @@ sources:
 - Buffalo Trace Distillery: Tasting and purchasing | https://www.buffalotracedistillery.com/visit-us/tasting-and-purchasing
 ---
 
-Bourbon forums run on shorthand. This glossary translates it. Where a term has a legal definition, we say so; where it is community slang, we say that too. It is arranged by theme rather than strictly alphabetically, so skim the headings.
+Bourbon forums run on shorthand. This glossary translates it. Where a term has a legal definition, I say so; where it is community slang, I say that too. It is arranged by theme rather than strictly alphabetically, so skim the headings.
 
 ## Label and legal terms
 
@@ -43,7 +43,7 @@ Bourbon forums run on shorthand. This glossary translates it. Where a term has a
 
 **Single barrel.** A bottling from one barrel instead of a blend.
 
-**Small batch.** A marketing term without a federal definition that we found.
+**Small batch.** A marketing term without a federal definition that I found.
 
 **Store pick / barrel select.** A single barrel chosen by a store or group for sale as an exclusive.
 

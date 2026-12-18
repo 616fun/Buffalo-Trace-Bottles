@@ -29,7 +29,7 @@ What allocation means for you in practice:
 
 ## Limited and annual releases
 
-"Limited" usually describes a specific batch or yearly release rather than a standing product. The best-known example here is the Buffalo Trace Antique Collection, an annual set of bottles released once a year, sold individually at a suggested retail price that the producer announces. For 2026 that suggested price was reported at $154.99 per bottle, up from $149.99 the year before, and trade coverage consistently notes that finding one at that price is the hard part. We cover it in our [BTAC guide](/guides/buffalo-trace-antique-collection-guide/).
+"Limited" usually describes a specific batch or yearly release rather than a standing product. The best-known example here is the Buffalo Trace Antique Collection, an annual set of bottles released once a year, sold individually at a suggested retail price that the producer announces. For 2026 that suggested price was reported at $154.99 per bottle, up from $149.99 the year before, and trade coverage consistently notes that finding one at that price is the hard part. I cover it in my [BTAC guide](/guides/buffalo-trace-antique-collection-guide/).
 
 ## Unicorn
 

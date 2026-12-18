@@ -14,11 +14,11 @@ Allocated bourbon is hard enough to find without adding risk to the hunt. This g
 
 ## The straightforward routes
 
-**A licensed retail store.** Most allocated bourbon reaches shoppers through liquor stores, grocery stores that sell spirits, and specialty shops. A store sets its own shelf price and decides how to hand out its few bottles: a list, a drawing, a limit per customer, or simply first come, first served. Our guide to [building a relationship with local stores](/guides/building-store-relationships-lotteries-raffles/) explains how those systems tend to work and how to take part politely.
+**A licensed retail store.** Most allocated bourbon reaches shoppers through liquor stores, grocery stores that sell spirits, and specialty shops. A store sets its own shelf price and decides how to hand out its few bottles: a list, a drawing, a limit per customer, or simply first come, first served. My guide to [building a relationship with local stores](/guides/building-store-relationships-lotteries-raffles/) explains how those systems tend to work and how to take part politely.
 
 **A bar or restaurant.** If your goal is to taste a bourbon rather than own it, a pour at a bar is often the easiest and cheapest way. Menus vary widely, and so do prices, so look before you order.
 
-**The distillery gift shop.** Buffalo Trace sells a rotating selection of bottles at its gift shop in Frankfort, Kentucky. The distillery's availability page says rotating bottles are available one per person, per day, subject to availability, and that limits on the daily offerings vary with supply. It also says bottles cannot be reserved in advance and that some products may sell out before the shop closes. Our [visit-planning guide](/guides/planning-a-buffalo-trace-visit/) covers hours, tastings and what to expect, and our [tracker](/) records what the distillery's page has listed each morning.
+**The distillery gift shop.** Buffalo Trace sells a rotating selection of bottles at its gift shop in Frankfort, Kentucky. The distillery's availability page says rotating bottles are available one per person, per day, subject to availability, and that limits on the daily offerings vary with supply. It also says bottles cannot be reserved in advance and that some products may sell out before the shop closes. My [visit-planning guide](/guides/planning-a-buffalo-trace-visit/) covers hours, tastings and what to expect, and my [tracker](/) records what the distillery's page has listed each morning.
 
 ## What to expect at the counter
 
@@ -32,10 +32,10 @@ Keep your receipt. It records the price you paid, which helps if there is ever a
 
 Most purchases are boring, and that is a good thing. These are the patterns that deserve a second look:
 
-- **A price far above the shelf price.** If a seller wants several times the suggested or gift shop price, you are not in a normal retail transaction. Know the reference price before you start looking. Our [price guide](/guides/msrp-vs-secondary-market-prices/) explains the difference between a suggested price, a shelf price and a market price.
+- **A price far above the shelf price.** If a seller wants several times the suggested or gift shop price, you are not in a normal retail transaction. Know the reference price before you start looking. My [price guide](/guides/msrp-vs-secondary-market-prices/) explains the difference between a suggested price, a shelf price and a market price.
 - **A seller who cannot say where the bottle came from.** A store can show you where its stock comes from. A stranger with a single bottle often cannot, and that is a reason to doubt the bottle itself.
 - **Pressure to move off the platform or pay in an unusual way.** Legitimate sellers do not insist on payment methods that are hard to trace or reverse.
-- **A bottle with a damaged seal, uneven fill level, or label that looks wrong.** Our [scams and fake bottles guide](/guides/scams-and-fake-bottles/) lists the checks worth making.
+- **A bottle with a damaged seal, uneven fill level, or label that looks wrong.** My [scams and fake bottles guide](/guides/scams-and-fake-bottles/) lists the checks worth making.
 
 If any of these apply, walk away. There will be another bottle.
 
@@ -49,4 +49,4 @@ If any of these apply, walk away. There will be another bottle.
 
 ## Where this guide stops
 
-We do not offer legal advice, and we do not recommend or arrange purchases. We track what the distillery lists; we do not sell, hold or broker bottles. If an official source you know of contradicts something here, [tell us](/contact/) and we will check it and update the page.
+I do not offer legal advice, and I do not recommend or arrange purchases. I track what the distillery lists; I do not sell, hold or broker bottles. If an official source you know of contradicts something here, [tell me](/contact/) and I will check it and update the page.

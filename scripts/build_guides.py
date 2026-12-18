@@ -229,7 +229,7 @@ def hub_html(guides):
             "fair price looks like and how to avoid the traps. They are written by 616 Labs, which runs the "
             "tracker, checked against official sources where a fact can change, and dated so you can tell how "
             "fresh they are.\n\nNone of it is insider information. The distillery does not publish a drop "
-            "schedule, and neither do we.\n\n@@CARDS@@"
+            "schedule, and neither do I.\n\n@@CARDS@@"
         ),
         "related": [],
         "sources": [],

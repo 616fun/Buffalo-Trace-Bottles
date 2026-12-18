@@ -36,7 +36,7 @@ Trade coverage of the 2026 collection reports six bottles sold individually. Sev
 - E.H. Taylor Bottled-in-Bond returned, described in coverage as 15 years old.
 - William Larue Weller and Sazerac 18 Year are part of the set.
 
-We confirmed those five by name; consult the distillery's announcement for the full set and for tasting notes, because details can change by batch.
+I confirmed those five by name; consult the distillery's announcement for the full set and for tasting notes, because details can change by batch.
 
 ## What it costs on paper
 
@@ -46,7 +46,7 @@ The suggested price is where the conversation about value starts, not ends. Trad
 
 ## When releases have been announced
 
-We only state dates we can document. The distillery's 2025 collection announcement was dated October 8, 2025. The 2026 announcement was reported in mid-November 2026, with a press release dated November 18, 2026. Announcement dates are not the same as arrival dates in your local store, because bottles move through distributors and reach retailers on different days in different states. Our [release calendar guide](/guides/release-calendar-and-seasonal-patterns/) covers what we can and cannot say about timing.
+I only state dates I can document. The distillery's 2025 collection announcement was dated October 8, 2025. The 2026 announcement was reported in mid-November 2026, with a press release dated November 18, 2026. Announcement dates are not the same as arrival dates in your local store, because bottles move through distributors and reach retailers on different days in different states. My [release calendar guide](/guides/release-calendar-and-seasonal-patterns/) covers what I can and cannot say about timing.
 
 ## Where BTAC is not sold
 

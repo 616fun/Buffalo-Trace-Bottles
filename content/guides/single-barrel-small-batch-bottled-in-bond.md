@@ -26,7 +26,7 @@ A bourbon that has been aged in charred new oak for at least two years may carry
 
 ### Bottled-in-Bond
 
-Bottled-in-Bond comes from the Bottled-in-Bond Act of 1897. To use the term, the whiskey must be the product of a single distillation season, from one distiller at one distillery, aged at least four years in a federally bonded warehouse, and bottled at exactly 100 proof. The label also has to identify where it was distilled. Colonel E.H. Taylor Jr. is widely credited with pushing for the law, and the E.H. Taylor line carries the designation; see our [E.H. Taylor guide](/guides/eh-taylor-lineup-guide/).
+Bottled-in-Bond comes from the Bottled-in-Bond Act of 1897. To use the term, the whiskey must be the product of a single distillation season, from one distiller at one distillery, aged at least four years in a federally bonded warehouse, and bottled at exactly 100 proof. The label also has to identify where it was distilled. Colonel E.H. Taylor Jr. is widely credited with pushing for the law, and the E.H. Taylor line carries the designation; see my [E.H. Taylor guide](/guides/eh-taylor-lineup-guide/).
 
 ### Age statement
 
@@ -36,11 +36,11 @@ If a bourbon states an age, that age refers to the youngest whiskey in the bottl
 
 ### Small batch
 
-We did not find a federal definition of "small batch" in the standards of identity. One distillery may mean a handful of barrels and another may mean hundreds, and the phrase tells you very little on its own. Look for what the producer says about how many barrels are used and how the batch was selected, and treat the word itself as a hint rather than a guarantee.
+I did not find a federal definition of "small batch" in the standards of identity. One distillery may mean a handful of barrels and another may mean hundreds, and the phrase tells you very little on its own. Look for what the producer says about how many barrels are used and how the batch was selected, and treat the word itself as a hint rather than a guarantee.
 
 ### Single barrel
 
-This one is easier to understand in practice than in law. A single barrel bottling comes from one barrel rather than a blend, so the flavor varies from bottle to bottle. We did not find a federal definition for it either, and a label could still be technically loose about how a bottling run switches from one barrel to the next. Blanton's is the well-known example; its label shows the barrel number so you can see which barrel your bottle came from. See our [Blanton's guide](/guides/blantons-single-barrel-guide/). One historical note: Eagle Rare was marketed as a single barrel and, according to reviews and retailers, dropped that wording from its standard label when bottling became automated, which shows how a term can come and go without any change in law.
+This one is easier to understand in practice than in law. A single barrel bottling comes from one barrel rather than a blend, so the flavor varies from bottle to bottle. I did not find a federal definition for it either, and a label could still be technically loose about how a bottling run switches from one barrel to the next. Blanton's is the well-known example; its label shows the barrel number so you can see which barrel your bottle came from. See my [Blanton's guide](/guides/blantons-single-barrel-guide/). One historical note: Eagle Rare was marketed as a single barrel and, according to reviews and retailers, dropped that wording from its standard label when bottling became automated, which shows how a term can come and go without any change in law.
 
 ### Barrel proof, cask strength
 

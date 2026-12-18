@@ -8,7 +8,7 @@ sources:
 - Buffalo Trace Distillery: Gift Shop Product Availability | https://www.buffalotracedistillery.com/product-availability
 ---
 
-Most bourbon advice is anecdote. This page is different: it summarizes what we actually logged. Every figure below was calculated from the tracker's own daily records from March 13 through December 5, 2026, and is a snapshot as of that date. The live numbers are on the [home page](/) and each [bottle page](/blantons/), and they change every morning. We show observations, not conclusions; where we have no explanation, we say so.
+Most bourbon advice is anecdote. This page is different: it summarizes what I actually logged. Every figure below was calculated from the tracker's own daily records from March 13 through December 5, 2026, and is a snapshot as of that date. The live numbers are on the [home page](/) and each [bottle page](/blantons/), and they change every morning. I show observations, not conclusions; where I have no explanation, I say so.
 
 ## The basics
 
@@ -27,7 +27,7 @@ The tracker had recorded 268 days, of which 266 were open days and 2 were closur
 
 On 159 days, three of the four tracked bottles were listed. On 70 days it was two, on 32 days all four and on 5 days only one. So a typical day listed several of the four, and a day with all four was the exception. Eagle Rare is the usual reason: on most days it is the one missing.
 
-## Longest runs we recorded
+## Longest runs I recorded
 
 These are records from the log, not forecasts.
 
@@ -38,7 +38,7 @@ These are records from the log, not forecasts.
 
 ## By day of the week
 
-We count how often each bottle was listed on each weekday. The numbers are rounded to whole percentages and each weekday has 37 to 39 open days behind it, so small differences are noise.
+I count how often each bottle was listed on each weekday. The numbers are rounded to whole percentages and each weekday has 37 to 39 open days behind it, so small differences are noise.
 
 | Day | Blanton's | Weller 107 | E.H. Taylor SB | Eagle Rare |
 |---|---|---|---|---|
@@ -50,13 +50,13 @@ We count how often each bottle was listed on each weekday. The numbers are round
 | Saturday | 92% | 82% | 95% | 3% |
 | Sunday | 97% | 84% | 100% | 41% |
 
-The standout is Eagle Rare, listed on 3 percent of Saturdays and 10 percent of Fridays but 41 percent of Sundays and 34 percent of Mondays. We do not know why, and the distillery has not said. With 37 to 39 days per weekday, treat it as a pattern worth watching, not a rule to plan around.
+The standout is Eagle Rare, listed on 3 percent of Saturdays and 10 percent of Fridays but 41 percent of Sundays and 34 percent of Mondays. I do not know why, and the distillery has not said. With 37 to 39 days per weekday, treat it as a pattern worth watching, not a rule to plan around.
 
 ## By month
 
 Monthly availability for Blanton's ranged from 62 percent of open days in April to 97 percent in July and November. Weller Antique 107 was listed on 37 percent of open days in March, 41 percent in April and 61 percent in May, then on 76 to 97 percent of open days in each month from June through November. March has only 19 open days behind it because tracking began on March 13.
 
-One caution about that trend: the later months look better for several bottles, and we cannot tell from our data whether that reflects a change in supply, in the distillery's practice or in demand. We would be guessing, and we would rather say we do not know.
+One caution about that trend: the later months look better for several bottles, and I cannot tell from my data whether that reflects a change in supply, in the distillery's practice or in demand. I would be guessing, and I would rather say I do not know.
 
 ## What this does and does not tell you
 

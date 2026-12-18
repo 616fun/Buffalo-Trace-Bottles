@@ -20,7 +20,7 @@ The Visitor Center and Gift Shop are at 113 Great Buffalo Trace, Frankfort, Kent
 
 ## Hours and closures
 
-The distillery lists gift shop hours as 9 a.m. to 5 p.m. Eastern, Monday through Saturday, and 11 a.m. to 5 p.m. on Sunday. It says it is closed on Easter Sunday, Independence Day, Thanksgiving Day, Christmas Eve, Christmas Day and New Year's Day. Special events can change hours on individual days, so check the day you go. Our tracker's calendar marks closure days so you can tell a closed day from a shortage.
+The distillery lists gift shop hours as 9 a.m. to 5 p.m. Eastern, Monday through Saturday, and 11 a.m. to 5 p.m. on Sunday. It says it is closed on Easter Sunday, Independence Day, Thanksgiving Day, Christmas Eve, Christmas Day and New Year's Day. Special events can change hours on individual days, so check the day you go. My tracker's calendar marks closure days so you can tell a closed day from a shortage.
 
 ## What you need to bring
 
@@ -28,7 +28,7 @@ A valid ID. The distillery's pages say it is required for tasting and purchasing
 
 ## Tastings and tours
 
-The distillery says it offers complimentary guided tastings every day with no reservation needed, after a quick guest check-in, available until 30 minutes before closing. Tours are separate and are booked through the distillery's website. Because tour offerings and availability change, rely on the distillery's tour calendar rather than any third-party summary, including ours.
+The distillery says it offers complimentary guided tastings every day with no reservation needed, after a quick guest check-in, available until 30 minutes before closing. Tours are separate and are booked through the distillery's website. Because tour offerings and availability change, rely on the distillery's tour calendar rather than any third-party summary, including mine.
 
 ## What you can buy and how much
 
@@ -45,7 +45,7 @@ The gift shop sells Buffalo Trace's lineup and merchandise. For the whiskeys in 
 
 - ID, and a payment method.
 - A screenshot of that morning's availability so you can show staff what you saw.
-- A realistic budget. The distillery sets its own prices, and our [bottle pages](/blantons/) show the price we last recorded for each tracked bottle, with the date of the check.
+- A realistic budget. The distillery sets its own prices, and my [bottle pages](/blantons/) show the price I last recorded for each tracked bottle, with the date of the check.
 - A plan for the bottle in the car: keep bottles upright and away from heat and sunlight.
 
 ## What not to expect
@@ -54,4 +54,4 @@ Do not expect the staff to predict what will be on the shelf tomorrow, because t
 
 ## If the bottle you wanted is not there
 
-It happens often enough that you should plan for it. Our log shows some bottles are listed nearly every open day and others only occasionally. If the bottle is not available, you can still enjoy the visit, buy something that is, or return another day, remembering the daily limit applies per person. For a fuller picture of timing, see [how bottle drops actually work](/guides/how-buffalo-trace-bottle-drops-work/).
+It happens often enough that you should plan for it. My log shows some bottles are listed nearly every open day and others only occasionally. If the bottle is not available, you can still enjoy the visit, buy something that is, or return another day, remembering the daily limit applies per person. For a fuller picture of timing, see [how bottle drops actually work](/guides/how-buffalo-trace-bottle-drops-work/).

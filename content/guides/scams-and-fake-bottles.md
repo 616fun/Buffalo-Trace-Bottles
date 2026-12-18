@@ -10,7 +10,7 @@ sources:
 - Buffalo Trace Distillery: Tasting and purchasing | https://www.buffalotracedistillery.com/visit-us/tasting-and-purchasing
 ---
 
-Whenever something is scarce and expensive, people try to profit from the gap. Allocated bourbon is no exception. This guide lists the common ways buyers get burned and the checks that cut the risk. No checklist makes a purchase safe, and we do not cover specific fraud cases. These are the established patterns.
+Whenever something is scarce and expensive, people try to profit from the gap. Allocated bourbon is no exception. This guide lists the common ways buyers get burned and the checks that cut the risk. No checklist makes a purchase safe, and I do not cover specific fraud cases. These are the established patterns.
 
 ## What the producers have said
 
@@ -26,7 +26,7 @@ Buffalo Trace has warned buyers about online resellers. In 2017, around that yea
 
 **Bait-and-switch.** The photos show the real thing, and the bottle that arrives is a different one.
 
-**Fake "insider" access.** Someone claims to have a connection at the distillery or a store and will "get you one" for a fee. The distillery does not publish a way to reserve a bottle, and we do not claim to know one either.
+**Fake "insider" access.** Someone claims to have a connection at the distillery or a store and will "get you one" for a fee. The distillery does not publish a way to reserve a bottle, and I do not claim to know one either.
 
 **Impersonation.** A fraudster copies a real store's or seller's name, or contacts you pretending to be a seller you already know.
 

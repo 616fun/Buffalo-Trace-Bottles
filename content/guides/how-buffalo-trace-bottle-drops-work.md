@@ -18,7 +18,7 @@ The distillery runs a public "Gift Shop Product Availability" page. By its own d
 
 Two consequences follow. First, nothing in the public record tells you what will be on the shelf tomorrow, so any "prediction" is a statistical guess, not inside knowledge. Second, an item listed as in stock at opening is not guaranteed to still be there when you arrive, because the page itself warns that availability is not a promise.
 
-That page is the raw material for this site. We read it once each morning, log what it shows, and publish the result on the [tracker](/) so you can see it without opening the distillery's page yourself and so the history builds up over time.
+That page is the raw material for this site. I read it once each morning, log what it shows, and publish the result on the [tracker](/) so you can see it without opening the distillery's page yourself and so the history builds up over time.
 
 ## Why bottles are on and off the shelf
 
@@ -44,11 +44,11 @@ Because the page updates in the morning and the shop opens at 9 a.m. Monday thro
 A few common misunderstandings are worth clearing up.
 
 - **Not a lottery.** The gift shop is a walk-in retail counter. Nothing on the distillery's pages describes a raffle or reservation system for these bottles.
-- **Not a pattern you can reverse-engineer from one week.** A bottle can appear several days in a row and then vanish. That is why our tracker reports observed history and a probability, rather than a promise.
-- **Not the same as the annual allocated releases.** Releases like the Buffalo Trace Antique Collection go out through distributors to retailers on their own timeline; see our [BTAC guide](/guides/buffalo-trace-antique-collection-guide/).
+- **Not a pattern you can reverse-engineer from one week.** A bottle can appear several days in a row and then vanish. That is why my tracker reports observed history and a probability, rather than a promise.
+- **Not the same as the annual allocated releases.** Releases like the Buffalo Trace Antique Collection go out through distributors to retailers on their own timeline; see my [BTAC guide](/guides/buffalo-trace-antique-collection-guide/).
 
 ## How to use this site alongside the distillery's page
 
-The tracker adds three things the distillery's page does not: a dated history (so you can see how often each bottle has actually been listed), a short-term forecast clearly labeled as a statistical estimate, and a calendar that marks closure days so a holiday does not look like a shortage. Our [explainer on reading the tracker](/guides/how-to-read-the-tracker/) walks through each number and what it does and does not mean.
+The tracker adds three things the distillery's page does not: a dated history (so you can see how often each bottle has actually been listed), a short-term forecast clearly labeled as a statistical estimate, and a calendar that marks closure days so a holiday does not look like a shortage. My [explainer on reading the tracker](/guides/how-to-read-the-tracker/) walks through each number and what it does and does not mean.
 
 If you remember one thing, make it this: the shelf is rationed, the schedule is unpublished, and the best you can do is check the same morning, arrive early, and keep your expectations flexible.

@@ -13,7 +13,7 @@ sources:
 - Difford's Guide: Eagle Rare 10 Year | https://www.diffordsguide.com/en-au/beer-wine-spirits/1370/eagle-rare-single-barrel-10-year-old
 ---
 
-Eagle Rare 10 Year is the quiet one of the four bottles we track at the Buffalo Trace gift shop. It does not have Blanton's horse-and-jockey stopper or E.H. Taylor's collectible canister. What it has is a ten-year age statement, a reputation for value at the suggested price, and, according to the tracker, the lowest rate of showing up on the gift shop list of the four.
+Eagle Rare 10 Year is the quiet one of the four bottles I track at the Buffalo Trace gift shop. It does not have Blanton's horse-and-jockey stopper or E.H. Taylor's collectible canister. What it has is a ten-year age statement, a reputation for value at the suggested price, and, according to the tracker, the lowest rate of showing up on the gift shop list of the four.
 
 ## What it is
 
@@ -27,13 +27,13 @@ One retailer's history note says Eagle Rare was created in 1975 and originally b
 
 ## What the tracker has recorded
 
-This is where our own data adds something that general bourbon guides cannot. Since March 2026 the tracker has logged, every morning, whether each of the four rotating bottles is listed on the distillery's availability page. As of the December 5, 2026 update, Eagle Rare 10 Year had been listed on roughly 27 percent of tracked open days, compared with about 76 percent for Weller Antique 107, 83 percent for Blanton's and 96 percent for E.H. Taylor Small Batch. Those figures change daily; the live numbers are on the [Eagle Rare page](/eagle-rare/) and the [analytics view](/#analytics).
+This is where my own data adds something that general bourbon guides cannot. Since March 2026 the tracker has logged, every morning, whether each of the four rotating bottles is listed on the distillery's availability page. As of the December 5, 2026 update, Eagle Rare 10 Year had been listed on roughly 27 percent of tracked open days, compared with about 76 percent for Weller Antique 107, 83 percent for Blanton's and 96 percent for E.H. Taylor Small Batch. Those figures change daily; the live numbers are on the [Eagle Rare page](/eagle-rare/) and the [analytics view](/#analytics).
 
-A few cautions about reading that number. It describes how often the bottle was listed on days we tracked, not how many bottles were available or for how long during the day. It is an observation of the past, not a schedule. And it covers one retail counter, the distillery's own gift shop, which is a different thing from any store near you. For a full explanation of every figure we publish, read [how to read the tracker](/guides/how-to-read-the-tracker/).
+A few cautions about reading that number. It describes how often the bottle was listed on days I tracked, not how many bottles were available or for how long during the day. It is an observation of the past, not a schedule. And it covers one retail counter, the distillery's own gift shop, which is a different thing from any store near you. For a full explanation of every figure I publish, read [how to read the tracker](/guides/how-to-read-the-tracker/).
 
 ## The price at the distillery
 
-The tracker also logs the gift shop price it observes for each bottle, and displays it on each bottle page. Eagle Rare 10 Year was recorded at $43 in the tracker's most recent price check, dated March 18, 2026. That is months old, and prices can change, so confirm at the counter. The distillery's availability page did not list prices when we checked on December 5, 2026, so we have no newer official figure. Because that figure comes from the distillery itself, it is a better anchor than a random online listing when you judge what a store is charging. Our guide to [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) walks through the comparison.
+The tracker also logs the gift shop price it observes for each bottle, and displays it on each bottle page. Eagle Rare 10 Year was recorded at $43 in the tracker's most recent price check, dated March 18, 2026. That is months old, and prices can change, so confirm at the counter. The distillery's availability page did not list prices when I checked on December 5, 2026, so I have no newer official figure. Because that figure comes from the distillery itself, it is a better anchor than a random online listing when you judge what a store is charging. My guide to [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) walks through the comparison.
 
 ## When it shows up: the weekday pattern
 
@@ -51,7 +51,7 @@ Of the four bottles, Eagle Rare is the only one where the day of the week change
 
 The pattern held in both halves of the record. Saturday had a single listing, on July 4. If your only free day is a Saturday, the tracker says Eagle Rare is very unlikely to be on the list.
 
-Two more facts shape a trip. It has never been listed more than three days in a row, and its longest absence was ten open days (March 26 to April 4). So it comes and goes quickly, and a miss on Tuesday says little about Wednesday. We do not know why the weekday split exists, and the distillery does not say. It is simply what the list has shown so far.
+Two more facts shape a trip. It has never been listed more than three days in a row, and its longest absence was ten open days (March 26 to April 4). So it comes and goes quickly, and a miss on Tuesday says little about Wednesday. I do not know why the weekday split exists, and the distillery does not say. It is simply what the list has shown so far.
 
 ## Tips for hunting it
 

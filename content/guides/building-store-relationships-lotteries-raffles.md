@@ -62,7 +62,7 @@ The takeaway is to enter every free drawing you are eligible for, since entries 
 
 ## Where the distillery gift shop fits
 
-The Buffalo Trace gift shop is a different channel from a store drawing. It is a walk-in counter, and the distillery sets a per-visitor limit for most brands other than Buffalo Trace bourbon itself, as described on its purchasing page. Our [tracker](/) helps you time a visit there, and [how bottle drops work](/guides/how-buffalo-trace-bottle-drops-work/) explains the details.
+The Buffalo Trace gift shop is a different channel from a store drawing. It is a walk-in counter, and the distillery sets a per-visitor limit for most brands other than Buffalo Trace bourbon itself, as described on its purchasing page. My [tracker](/) helps you time a visit there, and [how bottle drops work](/guides/how-buffalo-trace-bottle-drops-work/) explains the details.
 
 ## A patient strategy
 

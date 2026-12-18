@@ -32,7 +32,7 @@ Reporting on the 2026 collection describes six expressions aged from 10 to 23 ye
 
 ## How it connects to Buffalo Trace
 
-The line is produced by Old Rip Van Winkle Distillery, controlled by descendants of Julian "Pappy" Van Winkle, in partnership with Buffalo Trace, which has handled production since 2002. The whiskeys are wheated bourbons, meaning wheat rather than rye is the secondary grain, and are distributed through Sazerac's network to retailers, bars and restaurants. That partnership is why Pappy shows up in conversations about Buffalo Trace, and why people joke about Weller being a stand-in. It is not one; see our [Weller guide](/guides/weller-bourbon-lineup-guide/).
+The line is produced by Old Rip Van Winkle Distillery, controlled by descendants of Julian "Pappy" Van Winkle, in partnership with Buffalo Trace, which has handled production since 2002. The whiskeys are wheated bourbons, meaning wheat rather than rye is the secondary grain, and are distributed through Sazerac's network to retailers, bars and restaurants. That partnership is why Pappy shows up in conversations about Buffalo Trace, and why people joke about Weller being a stand-in. It is not one; see my [Weller guide](/guides/weller-bourbon-lineup-guide/).
 
 ## When it comes out
 
@@ -40,7 +40,7 @@ The Van Winkle lineup has been described year after year as a fall release. A 20
 
 ## What the suggested prices have been
 
-The one number that is easy to document is how fast the suggested retail price for the entry bottle has risen. The Old Rip Van Winkle 10 Year was announced at $59.99 in 2017, $69.99 in 2022 and $169.99 for 2026. That is a steep rise, and trade coverage consistently reports that resale prices run well above the suggested price. We are not quoting resale averages here because they vary widely by source, state and year, and we could not verify a single reliable figure; see [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) for how to evaluate any resale number you are shown.
+The one number that is easy to document is how fast the suggested retail price for the entry bottle has risen. The Old Rip Van Winkle 10 Year was announced at $59.99 in 2017, $69.99 in 2022 and $169.99 for 2026. That is a steep rise, and trade coverage consistently reports that resale prices run well above the suggested price. I am not quoting resale averages here because they vary widely by source, state and year, and I could not verify a single reliable figure; see [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) for how to evaluate any resale number you are shown.
 
 ## What the family and distillery say about resale
 
@@ -49,10 +49,10 @@ In coverage of the 2024 release, the Van Winkle family said neither they nor Buf
 ## What this means if you want to try it
 
 1. **You do not need to own a bottle to taste one.** Some bars pour Pappy. A pour is a fraction of the price of a bottle and removes the counterfeit risk.
-2. **Enter lotteries your local stores run.** Odds are low and the effort is small. See our [guide to store relationships and lotteries](/guides/building-store-relationships-lotteries-raffles/).
+2. **Enter lotteries your local stores run.** Odds are low and the effort is small. See my [guide to store relationships and lotteries](/guides/building-store-relationships-lotteries-raffles/).
 3. **Do not buy under pressure.** Scarcity is the scammer's best tool. If a listing arrives with urgency, a request for an unusual payment method or a price that seems too good, walk away.
 4. **Set a ceiling in advance.** A bottle is worth what you are willing to pay, and no more.
 
 ## A note on this site
 
-The daily tracker does not track Pappy. The Buffalo Trace gift shop's public availability page lists its rotating bottles, and the Van Winkle line is not sold through it as a daily rotation. If you see a site or social account claiming to know when a Pappy drop is coming, ask what the source is. Neither Buffalo Trace nor the Van Winkle family publishes drop schedules to the public, and neither do we.
+The daily tracker does not track Pappy. The Buffalo Trace gift shop's public availability page lists its rotating bottles, and the Van Winkle line is not sold through it as a daily rotation. If you see a site or social account claiming to know when a Pappy drop is coming, ask what the source is. Neither Buffalo Trace nor the Van Winkle family publishes drop schedules to the public, and neither do I.

@@ -26,15 +26,15 @@ Blanton's has a distinctive faceted decanter-style bottle and a stopper topped w
 
 ## Proof and flavor
 
-The standard Blanton's Original Single Barrel is bottled at 93 proof, or 46.5 percent alcohol by volume. It has no age statement, so the label does not tell you how many years it spent in the barrel; retailers commonly cite six to eight years, but that is not on the label and we cannot verify it. Tasting notes from reviewers commonly center on citrus and orange peel, vanilla, caramel and baking spice, with a finish that is sweet and warm. Those are descriptions of the typical profile, not a guarantee for any individual barrel.
+The standard Blanton's Original Single Barrel is bottled at 93 proof, or 46.5 percent alcohol by volume. It has no age statement, so the label does not tell you how many years it spent in the barrel; retailers commonly cite six to eight years, but that is not on the label and I cannot verify it. Tasting notes from reviewers commonly center on citrus and orange peel, vanilla, caramel and baking spice, with a finish that is sweet and warm. Those are descriptions of the typical profile, not a guarantee for any individual barrel.
 
 Other Blanton's expressions exist at different proofs and in different markets, and one trade writer notes some higher-proof variants are sold only outside the United States. If a store offers a version you do not recognize, read the label carefully and check it against the producer's own pages before buying; unfamiliar bottlings are one place counterfeiters hide. See [Scams and fake bottles](/guides/scams-and-fake-bottles/).
 
 ## Where and how people find it
 
-At the distillery, Blanton's is one of a small group of rotating gift shop bottles. Buffalo Trace's availability page says rotating bottles are available one per person, per day, subject to availability, so a single trip cannot supply a stockpile. Our [tracker](/blantons/) records how often it has been listed since March 2026.
+At the distillery, Blanton's is one of a small group of rotating gift shop bottles. Buffalo Trace's availability page says rotating bottles are available one per person, per day, subject to availability, so a single trip cannot supply a stockpile. My [tracker](/blantons/) records how often it has been listed since March 2026.
 
-Away from the distillery, Blanton's is allocated at many stores. That usually means a store receives a handful of bottles at a time and hands them out through a list, a drawing, or to regulars. Our guide to [building a relationship with local stores](/guides/building-store-relationships-lotteries-raffles/) covers how that tends to work.
+Away from the distillery, Blanton's is allocated at many stores. That usually means a store receives a handful of bottles at a time and hands them out through a list, a drawing, or to regulars. My guide to [building a relationship with local stores](/guides/building-store-relationships-lotteries-raffles/) covers how that tends to work.
 
 ## What the tracker shows
 
@@ -46,7 +46,7 @@ That makes Blanton's the bottle where a weekend trip is the best bet. It is a re
 
 ## What a fair price looks like
 
-Buffalo Trace does not publish one national price, and stores set their own shelf prices within state law. A better reference is the price recorded at the distillery itself. Our tracker logs the gift shop price it observes and shows it on the [Blanton's page](/blantons/); the figure there was last verified on March 18, 2026, so confirm it at the counter before relying on it. The distillery's availability page did not list prices when we checked on December 5, 2026, so we have no newer official figure. Use it as a rough anchor: a store price modestly above it may reflect local taxes and costs, while a price many times higher is almost certainly a resale price. [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) explains how to do that comparison properly.
+Buffalo Trace does not publish one national price, and stores set their own shelf prices within state law. A better reference is the price recorded at the distillery itself. My tracker logs the gift shop price it observes and shows it on the [Blanton's page](/blantons/); the figure there was last verified on March 18, 2026, so confirm it at the counter before relying on it. The distillery's availability page did not list prices when I checked on December 5, 2026, so I have no newer official figure. Use it as a rough anchor: a store price modestly above it may reflect local taxes and costs, while a price many times higher is almost certainly a resale price. [MSRP vs. secondary market prices](/guides/msrp-vs-secondary-market-prices/) explains how to do that comparison properly.
 
 ## Practical tips
 

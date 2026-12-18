@@ -8,13 +8,13 @@ sources:
 - Buffalo Trace Distillery: Gift Shop Product Availability | https://www.buffalotracedistillery.com/product-availability
 ---
 
-The tracker on our [home page](/) shows a lot of numbers. Used well, they help you decide whether a drive is worth it. Used badly, they create false confidence. This guide explains where each number comes from, how it is calculated, and what it does not mean. It also reports how well the forecast has actually performed, because a forecast you cannot check is not worth much.
+The tracker on my [home page](/) shows a lot of numbers. Used well, they help you decide whether a drive is worth it. Used badly, they create false confidence. This guide explains where each number comes from, how it is calculated, and what it does not mean. It also reports how well the forecast has actually performed, because a forecast you cannot check is not worth much.
 
 ## Where the data comes from
 
-Everything starts with one public source: the Gift Shop Product Availability page on the Buffalo Trace Distillery website. Once each morning (from 7 a.m. Eastern Monday through Saturday, and 8 a.m. on Sunday) our system reads that page, records which of the four tracked bottles are listed, and publishes the result. There is no feed, no inside line and no contact at the distillery. If a bottle is not posted publicly, it is not in our data.
+Everything starts with one public source: the Gift Shop Product Availability page on the Buffalo Trace Distillery website. Once each morning (from 7 a.m. Eastern Monday through Saturday, and 8 a.m. on Sunday) my system reads that page, records which of the four tracked bottles are listed, and publishes the result. There is no feed, no inside line and no contact at the distillery. If a bottle is not posted publicly, it is not in my data.
 
-That has two built-in limits. The distillery says its page is updated each morning and as needed through the day, so a bottle can sell out after we recorded it. And we record one snapshot a day, so a bottle that appeared in the afternoon is not captured.
+That has two built-in limits. The distillery says its page is updated each morning and as needed through the day, so a bottle can sell out after I recorded it. And I record one snapshot a day, so a bottle that appeared in the afternoon is not captured.
 
 ## The numbers, one by one
 
@@ -30,7 +30,7 @@ That has two built-in limits. The distillery says its page is updated each morni
 
 ## How tomorrow's chance is calculated
 
-Tomorrow's chance is a Bayesian estimate. For each bottle we count every day-to-day change we have recorded: stayed listed, disappeared, came back, stayed unlisted. We combine those counts with a starting assumption that is worth about fifteen days of evidence, which matters a great deal early on and fades as real days accumulate.
+Tomorrow's chance is a Bayesian estimate. For each bottle I count every day-to-day change I have recorded: stayed listed, disappeared, came back, stayed unlisted. I combine those counts with a starting assumption that is worth about fifteen days of evidence, which matters a great deal early on and fades as real days accumulate.
 
 The key detail is that the percentage depends on today's state. A bottle that is listed today gets a different forecast than the same bottle if it were unlisted today, because those are different starting points. So the number is not a long-run average and it should not be compared with the overall percentage.
 
@@ -40,7 +40,7 @@ Confidence describes how much history the estimate rests on, not how likely the 
 
 ## How accurate has it been?
 
-We write each day's prediction down before the next day's list is known and score it afterward. A bottle counts as predicted when its chance was 50 percent or higher. As of the December 5, 2026 update, the tracker had scored 266 days and 1,052 individual bottle calls, and 81.7 percent of those calls were right. By bottle: E.H. Taylor Small Batch 96.6 percent, Blanton's 83.3 percent, Weller Antique 107 73.8 percent, Eagle Rare 73.4 percent. Those are snapshots and change daily.
+I write each day's prediction down before the next day's list is known and score it afterward. A bottle counts as predicted when its chance was 50 percent or higher. As of the December 5, 2026 update, the tracker had scored 266 days and 1,052 individual bottle calls, and 81.7 percent of those calls were right. By bottle: E.H. Taylor Small Batch 96.6 percent, Blanton's 83.3 percent, Weller Antique 107 73.8 percent, Eagle Rare 73.4 percent. Those are snapshots and change daily.
 
 Read those numbers with care. A bottle that is listed on nearly every day is easy to call correctly, so a high score for it says less than it appears to. And an overall accuracy figure says nothing about whether a specific bottle will be there on the day you drive.
 

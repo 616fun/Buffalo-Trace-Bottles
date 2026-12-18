@@ -13,7 +13,7 @@ sources:
 - Wooden Cork: E.H. Taylor Jr. full lineup | https://woodencork.com/collections/buffalo-trace-distillery/products/colonel-e-h-taylor-jr-full-lineup-collection
 ---
 
-The Colonel E.H. Taylor, Jr. line is made at Buffalo Trace Distillery in Frankfort, Kentucky, and it is one of the four rotating bottles our tracker watches every morning. It is also one of the most history-driven lines in bourbon. This guide explains who the name honors, what the "bottled-in-bond" label guarantees, and how to tell the bottles apart.
+The Colonel E.H. Taylor, Jr. line is made at Buffalo Trace Distillery in Frankfort, Kentucky, and it is one of the four rotating bottles my tracker watches every morning. It is also one of the most history-driven lines in bourbon. This guide explains who the name honors, what the "bottled-in-bond" label guarantees, and how to tell the bottles apart.
 
 ## Who was E.H. Taylor?
 
@@ -21,7 +21,7 @@ Colonel Edmund Haynes Taylor Jr. was a nineteenth-century distiller who bought w
 
 ## What bottled-in-bond means
 
-The Bottled-in-Bond Act set a standard that is still printed on labels. For a bottle to carry the designation, the whiskey must be the product of one distillation season and one distiller at one distillery, aged at least four years in a federally bonded warehouse, and bottled at exactly 100 proof. The label must also identify the distillery. The Act was written to protect buyers at a time when a lot of whiskey was adulterated. For more on the term and how it compares with "small batch" and "single barrel," see our guide to [single barrel, small batch and bottled-in-bond](/guides/single-barrel-small-batch-bottled-in-bond/).
+The Bottled-in-Bond Act set a standard that is still printed on labels. For a bottle to carry the designation, the whiskey must be the product of one distillation season and one distiller at one distillery, aged at least four years in a federally bonded warehouse, and bottled at exactly 100 proof. The label must also identify the distillery. The Act was written to protect buyers at a time when a lot of whiskey was adulterated. For more on the term and how it compares with "small batch" and "single barrel," see my guide to [single barrel, small batch and bottled-in-bond](/guides/single-barrel-small-batch-bottled-in-bond/).
 
 Every expression in the line is bottled in bond at 100 proof, with the exception of the Barrel Proof releases, which by definition are bottled at whatever strength the barrel delivers.
 
@@ -38,11 +38,11 @@ Retail listings report that recent Barrel Proof batches ran from roughly 127 to 
 
 ## The limited and collector releases
 
-Beyond the core bottles, the line includes limited editions. Examples in trade coverage include Four Grain, Seasoned Wood, Warehouse C, an amaranth-grain release and an 18-year "Marriage." These come in small quantities, often sell out quickly, and are priced well above the core line at retail, with higher prices on resale. Our tracker has logged Four Grain sightings at the gift shop on specific dates; the [calendar](/) is the best place to see those.
+Beyond the core bottles, the line includes limited editions. Examples in trade coverage include Four Grain, Seasoned Wood, Warehouse C, an amaranth-grain release and an 18-year "Marriage." These come in small quantities, often sell out quickly, and are priced well above the core line at retail, with higher prices on resale. My tracker has logged Four Grain sightings at the gift shop on specific dates; the [calendar](/) is the best place to see those.
 
 ## The Antique Collection addition
 
-In 2025, E.H. Taylor Bottled-in-Bond joined the Buffalo Trace Antique Collection for the first time, a bottle reported at 15 years and four months old and made from Buffalo Trace's Mash Bill No. 1. That makes it a distinctly different thing from the everyday Small Batch, which coverage describes as typically being around six to eight years old. See our [BTAC guide](/guides/buffalo-trace-antique-collection-guide/).
+In 2025, E.H. Taylor Bottled-in-Bond joined the Buffalo Trace Antique Collection for the first time, a bottle reported at 15 years and four months old and made from Buffalo Trace's Mash Bill No. 1. That makes it a distinctly different thing from the everyday Small Batch, which coverage describes as typically being around six to eight years old. See my [BTAC guide](/guides/buffalo-trace-antique-collection-guide/).
 
 ## What the tracker shows for Small Batch
 
