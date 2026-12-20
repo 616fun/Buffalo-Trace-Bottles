@@ -408,6 +408,15 @@
       border-top: 1px solid var(--border);
       line-height: 1.6;
     }
+    .consent-lead {
+      font-size: .84rem;
+      color: var(--text);
+      font-weight: 600;
+      line-height: 1.55;
+      margin: 0 0 14px;
+    }
+    .consent-err{display:none;color:var(--red);font-size:.8rem;font-weight:600;margin:12px 0 0;line-height:1.5}
+    .consent-err.show{display:block}
     .consent-note a { color: var(--amber-text); text-decoration: none; }
     .consent-note a:hover { text-decoration: underline; }
 
@@ -465,6 +474,20 @@
     .success-msg.show { display: block; }
     .success-msg p { font-size: .88rem; color: var(--green); font-weight: 600; }
     .success-msg span { font-size: .78rem; color: var(--text2); display: block; margin-top: 6px; }
+
+    /* ── PASS PICKER ── hidden until PAYMENTS_OPEN is switched on in the script below */
+    .pass-block { display: none; border: 1px solid var(--border-s); border-radius: 10px; padding: 20px; margin: 12px 0 16px; text-align: center; }
+    .pass-block.show { display: block; }
+    .pass-block h3 { font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .pass-block .pass-sub { font-size: .78rem; color: var(--text2); margin-bottom: 14px; line-height: 1.5; }
+    .pass-row { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; }
+    @media (max-width: 480px) { .pass-row { grid-template-columns: 1fr; } }
+    a.pass-btn { display: block; text-decoration: none; text-align: center; padding: 13px 14px; background: var(--amber); color: var(--on-dark); font-family: var(--ui); font-weight: 700; font-size: .92rem; letter-spacing: .02em; border-radius: 8px; box-shadow: 0 2px 8px rgba(192,115,40,.35); transition: background .2s, transform .15s; }
+    a.pass-btn:hover { background: var(--amber-deep); transform: translateY(-1px); }
+    a.pass-btn small { display: block; font-weight: 600; font-size: .72rem; margin-top: 2px; opacity: .92; }
+    .pass-fine { font-size: .7rem; color: var(--muted); line-height: 1.55; margin-top: 12px; }
+    .pass-fine a { color: var(--amber-text); text-decoration: none; }
+    .pass-fine a:hover { text-decoration: underline; }
 
     /* ── PROGRAM DETAILS ── */
     /* FIX: was minmax(200px,1fr) — too wide at ~700px viewport causing overflow */
@@ -891,13 +914,24 @@
     </div>
     <div class="form-body">
 
-      <div class="success-msg" id="noConsentMsg" role="status" tabindex="-1">
-        <p>No text alerts selected</p>
-        <span>You didn't tick the consent box, so we saved nothing and will not text you. You can still read the free tracker anytime. To join the alert list, tick the box and submit again.</span>
-      </div>
       <div class="success-msg" id="successMsg">
         <p>✓ You're on the waitlist!</p>
         <span>We'll text you once when alerts go live, with the final price. Nothing is charged now, and you're free to pass. Standard message &amp; data rates apply.</span>
+      </div>
+      <div class="pass-block" id="passBlock" aria-live="polite">
+        <h3>Choose your pass</h3>
+        <p class="pass-sub">Your daily texts will go to the number ending <strong id="passLast4"></strong>.</p>
+        <div class="pass-row">
+          <a class="pass-btn" id="pass30" rel="noopener noreferrer" referrerpolicy="no-referrer">30-day pass<small>$8 &middot; one-time</small></a>
+          <a class="pass-btn" id="passYear" rel="noopener noreferrer" referrerpolicy="no-referrer">1-year pass<small>$24 &middot; one-time</small></a>
+        </div>
+        <p class="pass-fine">
+          One-time payments through Stripe. Nothing renews. <strong>Refunds:</strong> the 30-day pass is not
+          refundable. If you buy the 1-year pass and want out early, email
+          <a href="mailto:brian@616labs.net">brian@616labs.net</a> and we will refund the unused part, prorated by
+          the days remaining from the day you ask. See the <a href="/terms/">Terms</a>. You must be 21 or older,
+          in the US. Reply STOP to any text to end alerts.
+        </p>
       </div>
 
       <form id="smsOptInForm" novalidate>
@@ -972,23 +1006,26 @@
             </p>
           </div>
 
-          <!-- Consent checkbox — OPTIONAL and unchecked by default. The form can be submitted without it;
-               in that case nothing is saved and no texts are ever sent (Twilio A2P rules 30923/30931). -->
+          <!-- Consent checkbox: a free choice, unchecked by default, never pre-checked. This form signs people up for
+               text alerts, so the tick is how they join. Submitting without it saves nothing and sends no texts;
+               the free tracker never depends on it (carrier consent rules: not a condition of service).
+               The lead-in and inline message sit OUTSIDE .consent-text, which is the stored consent snapshot. -->
           <div class="consent-block" id="consentBlock" style="position:relative;">
-            <span class="req-badge">OPTIONAL</span>
+            <p class="consent-lead">Tick the box below if you wish to receive paid text alerts. The website tracker is free and never needs a tick. Nothing is charged to join the waitlist, and nothing is saved unless you tick.</p>
             <label class="consent-label" for="consentCheck">
               <input class="consent-check" type="checkbox" id="consentCheck" name="consent">
               <span class="consent-text">
                 By checking this box, I give <strong>616 Labs, LLC, doing business as Buffalo Trace Bottle Drops</strong> (buffalotracebottledrops.com), express
                 written consent to send me recurring automated SMS text message alerts about bourbon
-                availability at the Buffalo Trace Distillery gift shop in Frankfort, KY. I understand I will receive approximately
+                availability at the Buffalo Trace Distillery gift shop in Frankfort, KY. These alerts are a paid service, sold as a one-time pass, and I will be told the price before I pay. I understand I will receive approximately
                 <strong>1 message per day, 7 days per week</strong>. Message &amp; data rates may apply.
                 Reply STOP to cancel and HELP for help.
-                Consent is not a condition of any purchase or use of this website.
+                Consent is not a condition of using this website; the free tracker works without it.
               </span>
             </label>
+            <p class="consent-err" id="consentErr" role="alert">Tick the box if you wish to receive paid text alerts. The website tracker stays free either way, and nothing has been saved.</p>
             <p class="consent-note">
-              This box is optional and unchecked: it must be selected by you and is never pre-checked on your behalf. Leave it unchecked and you can still submit this form; we will save nothing and send you no texts. Consent is not a condition of using the tracker website or of any purchase.
+              This box is unchecked and is never pre-checked on your behalf: only you can select it. Leave it unchecked and we save nothing and send you no texts. Consent is not a condition of using the tracker website.
               To stop receiving messages at any time, reply <strong>STOP</strong> to any alert.
               For help, reply <strong>HELP</strong> or email
               <a href="mailto:brian@616labs.net">brian@616labs.net</a>.
@@ -1244,12 +1281,37 @@
 
   // Bump this whenever the consent wording below changes. Stored with every record
   // so you can always prove exactly what a given subscriber agreed to.
-  var CONSENT_VERSION = '2026-12-17';
+  var CONSENT_VERSION = '2026-12-20';
+
+  // PAYMENTS SWITCH. Leave false until the toll-free number is verified and the Worker is live:
+  // while false, this page behaves exactly as before (waitlist only, no buy buttons).
+  var PAYMENTS_OPEN = false;
+
+  // Stripe Payment Links (live account). The signup's phone is attached as client_reference_id so the
+  // payment can be matched to this signup even if the buyer types a different phone at checkout.
+  // Stripe only accepts letters, digits, dashes and underscores there, so it is the 11 digits, no "+".
+  var PASS_LINKS = {
+    pass30: 'https://buy.stripe.com/4gM9AT9sGe4Tbmq3Cr48000',   // 30-day pass, $8
+    annual: 'https://buy.stripe.com/28E3cvawK8Kzaima0P48001'    // 1-year pass, $24
+  };
+
+  // Shows the two pass buttons for this phone (E.164, e.g. +13175550100). Returns false if payments are off.
+  function showPasses(e164) {
+    if (!PAYMENTS_OPEN) return false;
+    var digits = String(e164 || '').replace(/\D/g, '');
+    if (digits.length !== 11 || digits.charAt(0) !== '1') return false;
+    var ref = '?client_reference_id=' + digits;
+    document.getElementById('pass30').href   = PASS_LINKS.pass30 + ref;
+    document.getElementById('passYear').href = PASS_LINKS.annual + ref;
+    document.getElementById('passLast4').textContent = digits.slice(-4);
+    document.getElementById('passBlock').classList.add('show');
+    return true;
+  }
 
   var form    = document.getElementById('smsOptInForm');
   var banner  = document.getElementById('formError');
   var success = document.getElementById('successMsg');
-  var noConsentMsg = document.getElementById('noConsentMsg');
+  var consentErr = document.getElementById('consentErr');
   var stack   = document.querySelector('.field-stack');
   var button  = form.querySelector('.btn-submit');
 
@@ -1337,7 +1399,7 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     clearErrors();
-    noConsentMsg.classList.remove('show');
+    consentErr.classList.remove('show');
 
     var firstEl = document.getElementById('firstName');
     var lastEl  = document.getElementById('lastName');
@@ -1349,12 +1411,13 @@
     var consentBlock = document.getElementById('consentBlock');
     var dobBlock = document.getElementById('dobBlock');
 
-    // Consent is optional. Unchecked: the form still "submits" and succeeds, but
-    // nothing is stored, nothing is sent to the Worker, and no texts are ever sent.
+    // The tick is how a person joins the text alerts, and it is their free choice. Unchecked:
+    // nothing is stored, nothing is sent to the Worker, and no texts are ever sent. Point at the box.
     if (!consentEl.checked) {
-      noConsentMsg.classList.add('show');
-      noConsentMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      try { noConsentMsg.focus({ preventScroll: true }); } catch (x) {}
+      consentBlock.classList.add('err');
+      consentErr.classList.add('show');
+      consentBlock.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      try { consentEl.focus({ preventScroll: true }); } catch (x) {}
       return;
     }
 
@@ -1431,6 +1494,10 @@
       })
       .then(function (res) {
         if (res.ok && res.body.ok) {
+          if (showPasses(phone)) {
+            success.querySelector('p').textContent = '\u2713 You\u2019re signed up!';
+            success.querySelector('span').textContent = 'Choose a pass below to start your daily texts. Standard message & data rates apply.';
+          }
           success.classList.add('show');
           stack.style.display = 'none';
           success.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -1439,7 +1506,11 @@
         button.disabled = false;
         button.textContent = original;
         if (res.status === 409) {
-          showBanner('That number is already on the waitlist — you’re all set.');
+          if (showPasses(phone)) {
+            showBanner('That number is already signed up. Choose a pass below to start your texts.');
+          } else {
+            showBanner('That number is already on the waitlist — you’re all set.');
+          }
         } else if (res.status === 429) {
           showBanner('Too many sign-ups from this connection. Please try again in a few minutes.');
         } else {
@@ -1483,7 +1554,7 @@
   })();
 
   document.getElementById('consentCheck').addEventListener('change', function () {
-    if (this.checked) noConsentMsg.classList.remove('show');
+    if (this.checked) consentErr.classList.remove('show');
   });
 
   // clear a field's error state as soon as the user edits it
