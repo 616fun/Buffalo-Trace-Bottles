@@ -58,7 +58,6 @@ DATA_JSON_PATH    = REPO_ROOT / "data.json"
 SCRAPER_SCRIPT          = SCRIPTS_DIR / "scrape_availability.py"
 UPDATE_TRACKER_SCRIPT   = SCRIPTS_DIR / "update_tracker_data.py"
 BUILD_DATA_JSON_SCRIPT  = SCRIPTS_DIR / "build_data_json.py"
-REDDIT_SCRAPER_SCRIPT   = SCRIPTS_DIR / "scrape_reddit.py"
 
 BOTTLE_KEYS = ["blantons", "weller107", "ehtaylor_sb", "eagle_rare"]
 BOTTLE_DISPLAY = {
@@ -375,44 +374,6 @@ def _availability_diff(prev: dict | None, cur: dict) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Reddit community intel
-# ---------------------------------------------------------------------------
-
-def fetch_reddit_posts(dry_run: bool = False) -> list:
-    """
-    Call scrape_reddit.py as a subprocess and return the posts list.
-    Non-critical — returns [] on any failure so the pipeline is never blocked.
-    """
-    try:
-        cmd = [sys.executable, str(REDDIT_SCRAPER_SCRIPT), "--days", "7", "--max-posts", "8"]
-        if dry_run:
-            cmd.append("--dry-run")
-        result = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
-        if result.stderr:
-            log(result.stderr.strip())
-        data = json.loads(result.stdout)
-        if data.get("success"):
-            posts = data.get("posts", [])
-            log(f"  Reddit: {len(posts)} post(s) found")
-            return posts
-        else:
-            log(f"  Reddit scrape returned success=false: {data.get('reason', 'unknown')}")
-            return []
-    except subprocess.TimeoutExpired as exc:
-        # Keep the partial stderr — without it a timeout is undiagnosable
-        # (2026-07-25: a guaranteed-timeout bug hid behind this blind spot).
-        err = exc.stderr or b""
-        if isinstance(err, bytes):
-            err = err.decode(errors="replace")
-        log(f"  Reddit scrape timed out (non-fatal). Partial stderr: "
-            f"{err.strip()[-600:] or '(none)'}")
-        return []
-    except Exception as exc:
-        log(f"  Reddit scrape failed (non-fatal): {exc}")
-        return []
-
-
-# ---------------------------------------------------------------------------
 # Daily price + gift-shop announcement monitoring (added 2026-07-24)
 #
 # Both piggyback on data the availability scraper already extracted from the
@@ -654,87 +615,6 @@ def process_prices_and_announcements(scrape_data: dict, today_str: str,
         log(f"  Price/announcement monitoring failed (non-fatal): {exc}")
 
 
-# Canonical special-release names → match patterns for Reddit retro-detection
-_REDDIT_BOTTLE_PATTERNS = {
-    "Weller 12 Year":           ["weller 12"],
-    "Weller Single Barrel":     ["weller single barrel", "single barrel weller", "weller sib"],
-    "Weller C.Y.P.B.":          ["cypb", "c.y.p.b"],
-    "Weller Full Proof":        ["weller full proof"],
-    "Single Oak Rye Bourbon":   ["single oak"],
-    "Stagg":                    ["stagg"],
-    "E.H. Taylor Four Grain":   ["four grain"],
-    "E.H. Taylor Straight Rye": ["taylor straight rye"],
-    "Sazerac Rye Full Proof":   ["sazerac rye full proof", "sazerac full proof"],
-    "Blanton's Gold":           ["blanton's gold", "blantons gold"],
-    "Blanton's SFTB":           ["straight from the barrel", "sftb"],
-}
-
-_REDDIT_PURCHASE_CUES = ("gift shop", "giftshop", "visitor center", "picked up",
-                         "pick up", "scored", "grabbed", "lucked into", "haul",
-                         "they had", "was available", "snagged")
-
-
-def process_reddit_specials(posts: list, today_str: str, dry_run: bool = False) -> None:
-    """
-    Retrospective auto-population (per Brian, 2026-07-24): when Reddit intel
-    identifies a gift-shop drop we missed, log it upon identification.
-    Conservative matching: review posts are excluded; a post must name a
-    known limited bottle AND carry a purchase/gift-shop cue. Date = the
-    post's date (approximate — noted on the entry). 14-day window dedupe
-    against existing log entries. Non-fatal; never blocks the pipeline.
-    """
-    if not posts:
-        return
-    try:
-        tracker = json.loads(TRACKER_DATA_PATH.read_text())
-        sr_log = tracker.setdefault("special_releases_log", [])
-        changed = False
-        for p in posts:
-            title = p.get("title", "") or ""
-            if re.search(r'\breview\b', title, re.IGNORECASE):
-                continue        # reviews list bottle names without a drop
-            text = f"{title} {p.get('snippet','')}".lower()
-            if not any(c in text for c in _REDDIT_PURCHASE_CUES):
-                continue
-            post_date = today_str
-            try:
-                post_date = datetime.date.fromtimestamp(
-                    p.get("created_utc", 0)).isoformat()
-            except Exception:
-                pass
-            for canon, pats in _REDDIT_BOTTLE_PATTERNS.items():
-                if not any(pat in text for pat in pats):
-                    continue
-                dup = False
-                for s in sr_log:
-                    if s.get("name", "").lower() != canon.lower():
-                        continue
-                    try:
-                        gap = abs((datetime.date.fromisoformat(post_date)
-                                   - datetime.date.fromisoformat(s.get("date", "1970-01-01"))).days)
-                    except ValueError:
-                        gap = 9999
-                    if gap <= 14:
-                        dup = True
-                        break
-                if dup:
-                    continue
-                sr_log.append({
-                    "date": post_date, "name": canon, "source": "reddit_report",
-                    "announcement": f"{title[:150]} — {p.get('url','')}",
-                    "notes": "Auto-identified from Reddit; date is the post date (approximate).",
-                })
-                sr_log.sort(key=lambda s: s.get("date", ""))
-                changed = True
-                log(f"  ⭐ Reddit retro-log: {canon} (~{post_date}) — {title[:70]}")
-        if changed and not dry_run:
-            TRACKER_DATA_PATH.write_text(json.dumps(tracker, indent=2) + "\n")
-            log("  tracker_data.json updated (Reddit retro specials — "
-                "publishes with this run's commit)")
-    except Exception as exc:
-        log(f"  Reddit retro-log failed (non-fatal): {exc}")
-
-
 # ---------------------------------------------------------------------------
 # Git operations
 # ---------------------------------------------------------------------------
@@ -810,56 +690,7 @@ def _age_label(hours: float) -> str:
         return f"{int(hours / 24)}d ago"
 
 
-def _build_reddit_section(reddit_posts: list) -> str:
-    """Return the Community Intel HTML section, or '' if no posts."""
-    if not reddit_posts:
-        return ""
-
-    rows = ""
-    for post in reddit_posts:
-        age     = _age_label(post.get("age_hours", 0))
-        sub     = post.get("subreddit", "")
-        title   = post.get("title", "").replace("<", "&lt;").replace(">", "&gt;")
-        url     = post.get("url", "#")
-        score   = post.get("score", 0)
-        n_cmts  = post.get("num_comments", 0)
-        snippet = post.get("snippet", "").replace("<", "&lt;").replace(">", "&gt;")
-        author  = post.get("author", "")
-
-        snippet_html = (
-            f'<br><span style="font-size: 12px; color: #666; font-style: italic;">'
-            f'{snippet}'
-            f'</span>'
-        ) if snippet else ""
-
-        rows += f"""
-    <tr style="border-bottom: 1px solid #e8dfc8;">
-        <td style="padding: 10px 12px;">
-            <a href="{url}" style="color: #2c1810; font-weight: 600; font-size: 13px; text-decoration: none;"
-               target="_blank">{title}</a>
-            {snippet_html}
-            <br>
-            <span style="font-size: 11px; color: #888;">{author} · {sub} · {age} · ▲{score} · {n_cmts} comments</span>
-        </td>
-    </tr>"""
-
-    return f"""
-<div style="padding: 16px 32px;">
-    <h2 style="color: #2c1810; font-size: 18px; border-bottom: 2px solid #d4c5a0; padding-bottom: 8px;">
-        🗨️ Community Intel <span style="font-size: 13px; font-weight: normal; color: #888;">(r/bourbon · r/whiskeybuds · last 7 days)</span>
-    </h2>
-    <table style="width: 100%; border-collapse: collapse;">
-        <tbody>{rows}
-        </tbody>
-    </table>
-    <p style="font-size: 11px; color: #aaa; margin: 8px 0 0;">
-        Unverified community reports — always confirm at the gift shop.
-    </p>
-</div>"""
-
-
-def generate_email_html(data: dict, today: datetime.date,
-                        reddit_posts: list = None) -> str:
+def generate_email_html(data: dict, today: datetime.date) -> str:
     """Build HTML report from data.json content."""
 
     today_info  = data.get("today", {})
@@ -1010,9 +841,6 @@ def generate_email_html(data: dict, today: datetime.date,
     </table>
 </div>"""
 
-    # Community Intel (Reddit) — optional
-    reddit_section = _build_reddit_section(reddit_posts or [])
-
     # Prediction accuracy
     total_days  = accuracy.get("total_days", 0)
     correct     = accuracy.get("correct", 0)
@@ -1079,8 +907,6 @@ def generate_email_html(data: dict, today: datetime.date,
 {history_section}
 
 {accuracy_section}
-
-{reddit_section}
 
 <!-- Footer -->
 <div style="background-color: #2c1810; color: #d4b896; padding: 16px 32px; text-align: center; font-size: 12px;">
@@ -1243,19 +1069,6 @@ def main() -> None:
     process_prices_and_announcements(scrape_data, today_str, mon_dd, dry_run)
 
     # -----------------------------------------------------------------------
-    # Step 2.7 — Reddit community intel (non-critical)
-    # -----------------------------------------------------------------------
-    # Must run BEFORE Step 3 (build data.json) and Step 4 (git push): the
-    # Actions runner is ephemeral, so a tracker write made after the push is
-    # discarded when the job ends. Running here lets any Reddit retro-logged
-    # special flow into data.json and publish in this run's commit.
-    # (Bug found 2026-07-25: this used to run as Step 4.5, after the push —
-    # auto-detected drops were silently lost every run.)
-    log("\n=== Step 2.7: Reddit community intel ===")
-    reddit_posts = fetch_reddit_posts(dry_run=dry_run)
-    process_reddit_specials(reddit_posts, today_str, dry_run)
-
-    # -----------------------------------------------------------------------
     # Step 3 — Build data.json
     # -----------------------------------------------------------------------
     log("\n=== Step 3: Build data.json ===")
@@ -1307,7 +1120,7 @@ def main() -> None:
     log("\n=== Step 5: Send email ===")
     try:
         resend_creds = get_resend_creds()
-        html_body    = generate_email_html(data, today, reddit_posts=reddit_posts)
+        html_body    = generate_email_html(data, today)
 
         msg = email.message.EmailMessage()
         msg["Subject"] = f"Buffalo Trace Bottle Drops — {today.strftime('%A, %B %-d, %Y')}"
@@ -1439,15 +1252,11 @@ def _run_closure_day(today: datetime.date, today_str: str, mon_dd: str,
         msg = f"⚠️ BT {mon_dd}: GitHub push failed. Spreadsheet+data.json OK. Site may be stale."
         send_failure_alert(msg)
 
-    # Step C7.5: Reddit community intel (non-critical)
-    log("\n=== Step C4.5: Reddit community intel ===")
-    reddit_posts = fetch_reddit_posts(dry_run=dry_run)
-
     # Step C8: Closure email
     log("\n=== Step C5: Send closure email ===")
     try:
         resend_creds = get_resend_creds()
-        html_body    = generate_email_html(data, today, reddit_posts=reddit_posts)
+        html_body    = generate_email_html(data, today)
 
         msg = email.message.EmailMessage()
         msg["Subject"] = f"Buffalo Trace Bottle Drops — {today.strftime('%A, %B %-d, %Y')}"
