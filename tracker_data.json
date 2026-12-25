@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
   "meta": {
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "last_run_by": "update_tracker_data.py",
-    "total_days_tracked": 287
+    "total_days_tracked": 288
   },
   "config": {
     "bayesian_priors": {
@@ -3475,6 +3475,18 @@
       "eagle_rare": 0,
       "special_release": null,
       "notes": "Gift shop closed \u2014 Christmas Eve",
+      "last_site_update": null,
+      "is_closure": true
+    },
+    {
+      "date": "2026-12-25",
+      "day_of_week": "Friday",
+      "blantons": 0,
+      "weller107": 0,
+      "ehtaylor_sb": 0,
+      "eagle_rare": 0,
+      "special_release": null,
+      "notes": "Gift shop closed \u2014 Christmas Day",
       "last_site_update": null,
       "is_closure": true
     }
@@ -10629,6 +10641,28 @@
     },
     {
       "date": "2026-12-25",
+      "predicted_bottles": [
+        "ehtaylor_sb",
+        "blantons",
+        "weller107"
+      ],
+      "overall_confidence_pct": 88.7,
+      "per_bottle_pct": {
+        "blantons": 86.8,
+        "weller107": 82.7,
+        "ehtaylor_sb": 96.6,
+        "eagle_rare": 28.9
+      },
+      "confidence": "High",
+      "actual_bottles": [],
+      "correct": "N/A",
+      "result": "Gift shop closed",
+      "model_used": "Bayesian Markov",
+      "notes": "",
+      "missing_prediction": false
+    },
+    {
+      "date": "2026-12-26",
       "predicted_bottles": [
         "ehtaylor_sb",
         "blantons",

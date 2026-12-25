@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_updated": "2026-12-24",
-    "days_tracked": 287,
+    "last_updated": "2026-12-25",
+    "days_tracked": 288,
     "site_version": "1.0",
     "data_source": "https://www.buffalotracebottledrops.com",
     "prediction_accuracy": {
-      "total_days": 285,
+      "total_days": 286,
       "correct": 138,
       "partial": 141,
       "incorrect": 2,
@@ -22,10 +22,10 @@
     "prices_as_of": "2026-03-18"
   },
   "today": {
-    "date": "2026-12-24",
-    "day_of_week": "Thursday",
+    "date": "2026-12-25",
+    "day_of_week": "Friday",
     "last_site_update": "",
-    "notes": "Gift shop closed \u2014 Christmas Eve",
+    "notes": "Gift shop closed \u2014 Christmas Day",
     "is_closure": true
   },
   "bottles": [
@@ -2677,6 +2677,15 @@
       "eagle_rare": 0,
       "is_closure": true,
       "notes": "Christmas Eve"
+    },
+    {
+      "date": "2026-12-25",
+      "blantons": 0,
+      "weller107": 0,
+      "ehtaylor_sb": 0,
+      "eagle_rare": 0,
+      "is_closure": true,
+      "notes": "Christmas Day"
     }
   ]
 }
