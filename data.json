@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_updated": "2026-12-31",
-    "days_tracked": 294,
+    "last_updated": "2027-01-01",
+    "days_tracked": 295,
     "site_version": "1.0",
     "data_source": "https://www.buffalotracebottledrops.com",
     "prediction_accuracy": {
-      "total_days": 292,
+      "total_days": 293,
       "correct": 141,
       "partial": 144,
       "incorrect": 2,
@@ -22,17 +22,17 @@
     "prices_as_of": "2026-03-18"
   },
   "today": {
-    "date": "2026-12-31",
-    "day_of_week": "Thursday",
-    "last_site_update": "7:26am EST",
-    "notes": "",
-    "is_closure": false
+    "date": "2027-01-01",
+    "day_of_week": "Friday",
+    "last_site_update": "",
+    "notes": "Gift shop closed \u2014 New Year's Day",
+    "is_closure": true
   },
   "bottles": [
     {
       "name": "Blanton's Single Barrel",
       "key": "blantons",
-      "available_today": 1,
+      "available_today": 0,
       "streak": 48,
       "streak_direction": "available",
       "overall_pct": 84.0,
@@ -48,7 +48,7 @@
     {
       "name": "Weller Antique 107",
       "key": "weller107",
-      "available_today": 1,
+      "available_today": 0,
       "streak": 22,
       "streak_direction": "available",
       "overall_pct": 78.0,
@@ -64,7 +64,7 @@
     {
       "name": "E.H. Taylor Small Batch",
       "key": "ehtaylor_sb",
-      "available_today": 1,
+      "available_today": 0,
       "streak": 47,
       "streak_direction": "available",
       "overall_pct": 97.0,
@@ -2740,6 +2740,15 @@
       "eagle_rare": 0,
       "is_closure": false,
       "notes": null
+    },
+    {
+      "date": "2027-01-01",
+      "blantons": 0,
+      "weller107": 0,
+      "ehtaylor_sb": 0,
+      "eagle_rare": 0,
+      "is_closure": true,
+      "notes": "New Year's Day"
     }
   ]
 }
